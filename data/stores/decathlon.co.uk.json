@@ -54,17 +54,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/decathlon.co.uk",
       "addedAt": "2026-09-16T20:47:49.537Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-11-28T18:07:35.920Z"
     },
     {
       "code": "BLOOM10",
@@ -285,17 +286,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/decathlon.co.uk",
       "addedAt": "2026-09-16T20:47:49.537Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-11-28T18:07:35.920Z"
     },
     {
       "code": "HOT15",
@@ -1069,17 +1071,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/decathlon.co.uk",
       "addedAt": "2026-11-02T14:17:38.953Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-11-28T18:07:35.920Z"
     },
     {
       "code": "SPORT-FG30DX",
@@ -1111,17 +1114,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/decathlon.co.uk",
       "addedAt": "2026-11-04T13:41:24.576Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-11-28T18:07:35.920Z"
     },
     {
       "code": "SAVE15",
@@ -1285,17 +1289,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/decathlon.co.uk",
       "addedAt": "2026-11-17T15:12:09.578Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-11-28T18:07:35.920Z"
     },
     {
       "code": "WELCOME15",
@@ -1340,6 +1345,321 @@
       },
       "verified": false,
       "listedAt": null
+    },
+    {
+      "code": "BFSAVE",
+      "description": "Save up to £25 on your order at Decathlon with code BFSAVE.",
+      "type": "fixed",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/decathlon.co.uk",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "XX3HP3CD",
+      "description": "20% off Women’s Simond Items",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/decathlon.co.uk",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "JJAUG10",
+      "description": "Save on your order at decathlonuk with discount code JJAUG10.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/decathlon.co.uk",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "GET25",
+      "description": "3.5% off everything",
+      "type": "percentage",
+      "value": 3.5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/decathlon.co.uk",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "ACLSR10",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/decathlon.co.uk",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "PAYDAY15",
+      "description": "Save £15 on your order at Decathlon with code PAYDAY15 when you spend £120 on full-priced products.",
+      "type": "fixed",
+      "value": 15,
+      "minSpend": 120,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/decathlon.co.uk",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "PAYLESS15",
+      "description": "Save £15 on your order at Decathlon with code PAYLESS15 when you spend £120 on full-priced products.",
+      "type": "fixed",
+      "value": 15,
+      "minSpend": 120,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/decathlon.co.uk",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "AUTUMN15",
+      "description": "Save £15 off your next shop at Decathlon with code AUTUMN15 when you spend £120 on full priced products.",
+      "type": "fixed",
+      "value": 15,
+      "minSpend": 120,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/decathlon.co.uk",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "JJCOACH10",
+      "description": "10% off in the online store on select items",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/decathlon.co.uk",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "FIT15",
+      "description": "Save 15% on selected fitness gear at Decathlon with code FIT15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/decathlon.co.uk",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "BLUEMONDAY",
+      "description": "20% off selected products",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/decathlon.co.uk",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "JJJAN10",
+      "description": "Decathlon discount for January",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/decathlon.co.uk",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "DECATHLONBF30",
+      "description": "30% off Decathlon Playground bookings",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/decathlon.co.uk",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "NNPW50",
+      "description": "50% off registration",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/decathlon.co.uk",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "JOY10",
+      "description": "£10 off £80+ walking and outdoor gear",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/decathlon.co.uk",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
     }
   ]
 }

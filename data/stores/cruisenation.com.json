@@ -603,6 +603,69 @@
       },
       "verified": false,
       "listedAt": "2026-11-24T16:33:07.720Z"
+    },
+    {
+      "code": "VIRGIN10M",
+      "description": "Save 10% on your order at Cruise Nation with code VIRGIN10M.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cruisenation.com",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "VIRGIN50M",
+      "description": "Save £50 on your order at Cruise Nation with code VIRGIN50M.",
+      "type": "fixed",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cruisenation.com",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "VIR50M",
+      "description": "Save £50 on Virgin Voyages Cruise & Stay packages at Cruise Nation with code VIR50M.",
+      "type": "fixed",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cruisenation.com",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
     }
   ]
 }

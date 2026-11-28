@@ -432,18 +432,19 @@
       "source": "savoo",
       "sources": [
         "savoo",
-        "knoji"
+        "knoji",
+        "wethrift"
       ],
       "url": "https://www.savoo.co.uk/brands/dotty-fish-discount-codes",
       "addedAt": "2026-11-02T14:17:38.953Z",
-      "lastSeen": "2026-11-27T15:50:24.942Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-27T15:50:24.942Z"
+      "listedAt": "2026-11-28T18:07:35.920Z"
     },
     {
       "code": "TOASTYTOES",
@@ -454,18 +455,19 @@
       "expiry": null,
       "source": "knoji",
       "sources": [
-        "knoji"
+        "knoji",
+        "wethrift"
       ],
       "url": "https://dottyfish.knoji.com/",
       "addedAt": "2026-11-09T14:41:34.419Z",
-      "lastSeen": "2026-11-20T14:44:37.428Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-20T14:44:37.428Z"
+      "listedAt": "2026-11-28T18:07:35.920Z"
     },
     {
       "code": "TOASTYTOES10",
@@ -652,17 +654,60 @@
       "expiry": null,
       "source": "savoo",
       "sources": [
-        "savoo"
+        "savoo",
+        "wethrift"
       ],
       "url": "https://www.savoo.co.uk/brands/dotty-fish-discount-codes",
       "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-11-27T15:50:24.942Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T15:50:24.942Z"
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "BFDOTTYVIP",
+      "description": "Get an extra special Black Friday discount at Dotty Fish with code BFDOTTYVIP.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dottyfish.com",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "HAPPYFEET",
+      "description": "Get 10% off all leather Baby & Toddler soft sole shoes at Dotty Fish with code HAPPYFEET.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dottyfish.com",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
     }
   ]
 }

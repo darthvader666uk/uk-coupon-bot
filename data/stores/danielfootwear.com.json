@@ -14,18 +14,19 @@
       "sources": [
         "knoji",
         "caramel",
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://danielfootwear.knoji.com/",
       "addedAt": "2026-10-15T10:52:45.812Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-11-28T18:07:35.920Z"
     },
     {
       "code": "ABAN5",
@@ -38,18 +39,19 @@
       "sources": [
         "knoji",
         "caramel",
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://danielfootwear.knoji.com/",
       "addedAt": "2026-10-15T10:52:45.812Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-11-28T18:07:35.920Z"
     },
     {
       "code": "REVEAL",
@@ -61,18 +63,19 @@
       "source": "knoji",
       "sources": [
         "knoji",
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://danielfootwear.knoji.com/",
       "addedAt": "2026-10-15T10:52:45.812Z",
-      "lastSeen": "2026-11-26T15:57:54.561Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-26T15:57:54.561Z"
+      "listedAt": "2026-11-28T18:07:35.920Z"
     },
     {
       "code": "EM20",
@@ -84,18 +87,19 @@
       "source": "knoji",
       "sources": [
         "knoji",
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://danielfootwear.knoji.com/",
       "addedAt": "2026-10-15T10:52:45.812Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-11-28T18:07:35.920Z"
     },
     {
       "code": "SMS20",
@@ -154,18 +158,19 @@
       "sources": [
         "knoji",
         "caramel",
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://danielfootwear.knoji.com/",
       "addedAt": "2026-10-15T10:52:45.812Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-11-28T18:07:35.920Z"
     },
     {
       "code": "FLATS15",
@@ -474,11 +479,12 @@
       "expiry": "2026-11-30T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://www.hotukdeals.com/vouchers/danielfootwear.com",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-11-26T15:57:54.561Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -486,7 +492,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-05T01:30:01.398Z",
-      "listedAt": "2026-11-26T15:57:54.561Z"
+      "listedAt": "2026-11-28T18:07:35.920Z"
     },
     {
       "code": "SALE10",
@@ -613,6 +619,90 @@
         "lastTested": null
       },
       "listedAt": "2026-11-26T15:57:54.561Z"
+    },
+    {
+      "code": "SOPHIE10",
+      "description": "Get an extra 10% off sale prices at danielfootwear with code SOPHIE10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/danielfootwear.com",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "ALS20",
+      "description": "20% off full-priced styles",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/danielfootwear.com",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "SOPHIE20",
+      "description": "20% off all items",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/danielfootwear.com",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "ALS10",
+      "description": "10% off sale prices",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/danielfootwear.com",
+      "addedAt": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T18:07:35.920Z"
     }
   ]
 }
