@@ -85,7 +85,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-26T18:14:26.690Z"
+      "listedAt": null
     },
     {
       "code": "CHARLIES30",
@@ -106,7 +106,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-26T18:14:26.690Z"
+      "listedAt": null
     },
     {
       "code": "FIRST20",
@@ -127,7 +127,49 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-26T18:14:26.690Z"
+      "listedAt": null
+    },
+    {
+      "code": "IVYC5",
+      "description": "Enjoy 5% off on chosen products",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/charlies-co-uk",
+      "addedAt": "2026-11-28T16:42:27.397Z",
+      "lastSeen": "2026-11-28T16:42:27.397Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T16:42:27.397Z"
+    },
+    {
+      "code": "VOUCHER15",
+      "description": "Save 15% off your order",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/charlies-co-uk",
+      "addedAt": "2026-11-28T16:42:27.397Z",
+      "lastSeen": "2026-11-28T16:42:27.397Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-28T16:42:27.397Z"
     }
   ]
 }
