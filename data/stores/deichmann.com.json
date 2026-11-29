@@ -74,20 +74,23 @@
       "type": "percentage",
       "value": 25,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-04T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "hukd"
       ],
       "url": "https://www.wethrift.com/codes/deichmann.com",
       "addedAt": "2026-11-28T18:07:35.920Z",
-      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-29T14:59:08.832Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T18:07:35.920Z"
+      "listedAt": "2026-11-29T14:59:08.832Z",
+      "verified": true,
+      "lastWorkedAt": "2026-11-27T17:34:20.788Z"
     },
     {
       "code": "ZAKUPY40",
@@ -319,6 +322,27 @@
         "lastTested": null
       },
       "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "WEEKEND25",
+      "description": "Enjoy 25% off selected orders at Deichmann",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": "2026-11-30T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/deichmann.com",
+      "addedAt": "2026-11-29T14:59:08.832Z",
+      "lastSeen": "2026-11-29T14:59:08.832Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-29T14:59:08.832Z"
     }
   ]
 }

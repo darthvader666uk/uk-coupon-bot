@@ -1,0 +1,30 @@
+{
+  "domain": "character.com",
+  "name": "Character.com",
+  "category": "general",
+  "codes": [
+    {
+      "code": "BF20",
+      "description": "Get 20% off full-priced items this Black Friday",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": "2026-11-30T23:59:00.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/character.com",
+      "addedAt": "2026-11-29T14:59:08.832Z",
+      "lastSeen": "2026-11-29T14:59:08.832Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-26T17:30:23.388Z",
+      "listedAt": "2026-11-29T14:59:08.832Z"
+    }
+  ]
+}

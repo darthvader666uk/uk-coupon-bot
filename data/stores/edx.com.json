@@ -45,7 +45,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-23T16:49:22.916Z"
+      "listedAt": null
     },
     {
       "code": "30OFFGOALS2026",
@@ -148,14 +148,14 @@
       ],
       "url": "https://edx.knoji.com/",
       "addedAt": "2026-09-26T10:28:42.866Z",
-      "lastSeen": "2026-11-23T16:49:22.916Z",
+      "lastSeen": "2026-11-29T14:59:08.832Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-23T16:49:22.916Z"
+      "listedAt": "2026-11-29T14:59:08.832Z"
     },
     {
       "code": "CURVE2026",
@@ -611,14 +611,14 @@
       ],
       "url": "https://edx.knoji.com/",
       "addedAt": "2026-10-24T16:19:46.607Z",
-      "lastSeen": "2026-11-23T16:49:22.916Z",
+      "lastSeen": "2026-11-29T14:59:08.832Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-23T16:49:22.916Z"
+      "listedAt": "2026-11-29T14:59:08.832Z"
     },
     {
       "code": "SIMPLYCODES40",
@@ -839,6 +839,27 @@
       },
       "verified": false,
       "listedAt": "2026-11-23T16:49:22.916Z"
+    },
+    {
+      "code": "CYBERMONTH26",
+      "description": "Up to 20% off Courses at edX",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/edx-discount-codes",
+      "addedAt": "2026-11-29T14:59:08.832Z",
+      "lastSeen": "2026-11-29T14:59:08.832Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-11-29T14:59:08.832Z"
     }
   ]
 }

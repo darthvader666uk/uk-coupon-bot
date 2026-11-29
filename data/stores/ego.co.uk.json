@@ -500,13 +500,15 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/ego.co.uk",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-11-26T15:57:54.561Z",
+      "lastSeen": "2026-11-29T14:59:08.832Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-26T15:57:54.561Z"
+      "listedAt": "2026-11-29T14:59:08.832Z",
+      "verified": true,
+      "lastWorkedAt": "2026-11-27T11:36:59.377Z"
     },
     {
       "code": "GUESTLIST",
@@ -612,13 +614,13 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/ego.co.uk",
       "addedAt": "2026-11-20T14:44:37.428Z",
-      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-11-29T14:59:08.832Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T18:07:35.920Z"
+      "listedAt": "2026-11-29T14:59:08.832Z"
     },
     {
       "code": "SALE20",
@@ -809,6 +811,29 @@
         "lastTested": null
       },
       "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "BF40",
+      "description": "Black Friday: 40% off with this EGO discount code",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": "2026-11-30T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/ego.co.uk",
+      "addedAt": "2026-11-29T14:59:08.832Z",
+      "lastSeen": "2026-11-29T14:59:08.832Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-27T11:59:18.009Z",
+      "listedAt": "2026-11-29T14:59:08.832Z"
     }
   ]
 }

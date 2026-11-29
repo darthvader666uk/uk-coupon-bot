@@ -65,6 +65,29 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "BF10OFF26",
+      "description": "Take 10% off your next order over £25 with this code",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": 25,
+      "expiry": "2026-11-30T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/hive.co.uk",
+      "addedAt": "2026-11-29T14:59:08.832Z",
+      "lastSeen": "2026-11-29T14:59:08.832Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-27T11:21:48.777Z",
+      "listedAt": "2026-11-29T14:59:08.832Z"
     }
   ]
 }
