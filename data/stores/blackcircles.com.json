@@ -71,7 +71,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-27T11:17:53.678Z",
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-11-26T19:38:04.695Z"
     },
     {
       "code": "BF10",
@@ -93,7 +93,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z",
+      "listedAt": "2026-11-26T19:38:04.695Z",
       "verified": true,
       "lastWorkedAt": "2026-11-27T15:01:47.838Z"
     },
@@ -187,20 +187,23 @@
       "type": "percentage",
       "value": 15,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-02T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "hukd"
       ],
       "url": "https://www.wethrift.com/codes/blackcircles.com",
       "addedAt": "2026-11-21T17:22:36.565Z",
-      "lastSeen": "2026-11-26T19:38:04.695Z",
+      "lastSeen": "2026-12-02T00:35:44.303Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-26T19:38:04.695Z"
+      "listedAt": "2026-12-02T00:35:44.303Z",
+      "verified": true,
+      "lastWorkedAt": "2026-11-30T07:25:07.087Z"
     },
     {
       "code": "LOVE15",
@@ -327,6 +330,29 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "CM10",
+      "description": "Save 10% off Kumho, Vredestein and Pace tyres with this Cyber Monday code",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2026-12-07T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/blackcircles.com",
+      "addedAt": "2026-12-02T00:35:44.303Z",
+      "lastSeen": "2026-12-02T00:35:44.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-01T14:03:05.064Z",
+      "listedAt": "2026-12-02T00:35:44.303Z"
     }
   ]
 }

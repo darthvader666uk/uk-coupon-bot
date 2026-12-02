@@ -22,7 +22,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T15:50:24.942Z"
+      "listedAt": null
     },
     {
       "code": "UNCOMFY",
@@ -529,6 +529,27 @@
       },
       "verified": true,
       "listedAt": null
+    },
+    {
+      "code": "BF20",
+      "description": "£20 off orders at Sihoo UK",
+      "type": "fixed",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/sihoo-discount-codes",
+      "addedAt": "2026-12-02T00:35:44.303Z",
+      "lastSeen": "2026-12-02T00:35:44.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-02T00:35:44.303Z"
     }
   ]
 }

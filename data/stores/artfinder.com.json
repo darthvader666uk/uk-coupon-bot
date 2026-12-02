@@ -683,17 +683,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "savoo"
       ],
       "url": "https://www.wethrift.com/codes/artfinder.com",
       "addedAt": "2026-11-21T17:22:36.565Z",
-      "lastSeen": "2026-11-26T19:38:04.695Z",
+      "lastSeen": "2026-12-02T00:35:44.303Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-26T19:38:04.695Z"
+      "listedAt": "2026-12-02T00:35:44.303Z"
     },
     {
       "code": "GLOWBRACLETS5OFF",
@@ -738,6 +739,27 @@
       },
       "verified": false,
       "listedAt": "2026-11-23T16:49:22.916Z"
+    },
+    {
+      "code": "BF15",
+      "description": "Black Friday: 15% off orders over £495 at Art Finder",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": 495,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/art-finder-discount-codes",
+      "addedAt": "2026-12-02T00:35:44.303Z",
+      "lastSeen": "2026-12-02T00:35:44.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-02T00:35:44.303Z"
     }
   ]
 }

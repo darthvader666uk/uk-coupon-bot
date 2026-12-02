@@ -544,7 +544,7 @@
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-26T15:57:54.561Z"
+      "listedAt": "2026-11-23T16:49:22.916Z"
     },
     {
       "code": "ADBM1",
@@ -867,7 +867,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-26T15:57:54.561Z"
+      "listedAt": null
     },
     {
       "code": "LIMITEDEXTRA15",
@@ -888,7 +888,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-26T15:57:54.561Z"
+      "listedAt": null
     },
     {
       "code": "DEALONE",
@@ -909,7 +909,49 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-26T15:57:54.561Z"
+      "listedAt": null
+    },
+    {
+      "code": "BFEXTRA10",
+      "description": "Extra 10% off Black Friday at Spotlight Oral Care",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/spotlight-oral-care-discount-codes",
+      "addedAt": "2026-12-02T00:35:44.303Z",
+      "lastSeen": "2026-12-02T00:35:44.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-02T00:35:44.303Z"
+    },
+    {
+      "code": "BFEXTRACARE10",
+      "description": "Extra 10% off Black Friday Sale Prices at Spotlight Oral Care",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/spotlight-oral-care-discount-codes",
+      "addedAt": "2026-12-02T00:35:44.303Z",
+      "lastSeen": "2026-12-02T00:35:44.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-02T00:35:44.303Z"
     }
   ]
 }

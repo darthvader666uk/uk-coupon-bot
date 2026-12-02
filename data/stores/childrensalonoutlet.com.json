@@ -17,13 +17,13 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/childrensalonoutlet.com",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-11-19T15:07:13.847Z",
+      "lastSeen": "2026-12-02T00:35:44.303Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-19T15:07:13.847Z"
+      "listedAt": "2026-12-02T00:35:44.303Z"
     },
     {
       "code": "CSOUTLET10",
@@ -39,13 +39,13 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/childrensalonoutlet.com",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-11-30T17:43:12.233Z",
+      "lastSeen": "2026-12-02T00:35:44.303Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-30T17:43:12.233Z",
+      "listedAt": "2026-12-02T00:35:44.303Z",
       "verified": true,
       "lastWorkedAt": "2026-11-17T00:00:00Z"
     },
@@ -91,7 +91,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-16T00:00:00Z",
-      "listedAt": "2026-11-19T15:07:13.847Z"
+      "listedAt": null
     },
     {
       "code": "ICECREAM15",
@@ -133,7 +133,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-19T15:07:13.847Z"
+      "listedAt": null
     },
     {
       "code": "EXTRA25",
@@ -144,11 +144,12 @@
       "expiry": "2026-12-08T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "coupert"
       ],
       "url": "https://www.hotukdeals.com/vouchers/childrensalonoutlet.com",
       "addedAt": "2026-11-24T16:33:07.720Z",
-      "lastSeen": "2026-11-30T17:43:12.233Z",
+      "lastSeen": "2026-12-02T00:35:44.303Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -156,7 +157,76 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-24T11:55:39.650Z",
-      "listedAt": "2026-11-30T17:43:12.233Z"
+      "listedAt": "2026-12-02T00:35:44.303Z"
+    },
+    {
+      "code": "CYBER25",
+      "description": "25% Off Everything for Cyber Week",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/childrensalonoutlet.com",
+      "addedAt": "2026-12-02T00:35:44.303Z",
+      "lastSeen": "2026-12-02T00:35:44.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-01T00:00:00Z",
+      "listedAt": "2026-12-02T00:35:44.303Z"
+    },
+    {
+      "code": "CHILDSALON30",
+      "description": "Enjoy 30% Off at Childrensalon Outlet",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/childrensalonoutlet.com",
+      "addedAt": "2026-12-02T00:35:44.303Z",
+      "lastSeen": "2026-12-02T00:35:44.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-01T00:00:00Z",
+      "listedAt": "2026-12-02T00:35:44.303Z"
+    },
+    {
+      "code": "COUT9",
+      "description": "Special savings now available at childrensalonoutlet.com",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/childrensalonoutlet.com",
+      "addedAt": "2026-12-02T00:35:44.303Z",
+      "lastSeen": "2026-12-02T00:35:44.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-01T00:00:00Z",
+      "listedAt": "2026-12-02T00:35:44.303Z"
     }
   ]
 }
