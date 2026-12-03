@@ -49,7 +49,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-28T10:00:49.365Z",
-      "listedAt": "2026-11-30T17:43:12.233Z"
+      "listedAt": "2026-11-25T16:23:21.938Z"
     },
     {
       "code": "DEVONFOODIE",
@@ -1320,7 +1320,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-30T17:43:12.233Z"
+      "listedAt": null
     },
     {
       "code": "FRESH20",
@@ -1901,6 +1901,27 @@
         "lastTested": null
       },
       "listedAt": "2026-11-30T17:43:12.233Z"
+    },
+    {
+      "code": "CYBERWEEK",
+      "description": "Get 5% off when you use the Kenwood discount code on Cyber Monday deals",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": "2026-12-06T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/kenwoodworld.com",
+      "addedAt": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T05:49:52.303Z"
     }
   ]
 }

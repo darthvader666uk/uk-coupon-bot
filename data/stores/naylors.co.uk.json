@@ -24,7 +24,7 @@
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-23T16:49:22.916Z"
+      "listedAt": "2026-10-27T11:28:20.543Z"
     },
     {
       "code": "SPRING15",
@@ -45,7 +45,70 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-23T16:49:22.916Z"
+      "listedAt": null
+    },
+    {
+      "code": "SAVE20",
+      "description": "Black Friday: £20 off orders over £150 at Naylors",
+      "type": "fixed",
+      "value": 20,
+      "minSpend": 150,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/naylors-discount-codes",
+      "addedAt": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T05:49:52.303Z"
+    },
+    {
+      "code": "SAVE30",
+      "description": "Black Friday: £30 off orders over £200 at Naylors",
+      "type": "fixed",
+      "value": 30,
+      "minSpend": 200,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/naylors-discount-codes",
+      "addedAt": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T05:49:52.303Z"
+    },
+    {
+      "code": "SAVE15",
+      "description": "Black Friday: £15 off orders over £100 at Naylors",
+      "type": "fixed",
+      "value": 15,
+      "minSpend": 100,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/naylors-discount-codes",
+      "addedAt": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T05:49:52.303Z"
     }
   ]
 }

@@ -80,7 +80,7 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/blindsbypost.co.uk",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-11-30T17:43:12.233Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -88,7 +88,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-27T07:13:07.032Z",
-      "listedAt": "2026-11-30T17:43:12.233Z"
+      "listedAt": "2026-12-03T05:49:52.303Z"
     },
     {
       "code": "BUY5",
@@ -185,17 +185,39 @@
       "expiry": "2026-12-04T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "savoo"
       ],
       "url": "https://www.hotukdeals.com/vouchers/blindsbypost.co.uk",
       "addedAt": "2026-11-28T14:54:58.517Z",
-      "lastSeen": "2026-12-02T00:35:44.303Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-02T00:35:44.303Z"
+      "listedAt": "2026-12-03T05:49:52.303Z"
+    },
+    {
+      "code": "CM20",
+      "description": "Cyber Monday: 20% off orders at Blindsbypost",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/blinds-by-post-discount-codes",
+      "addedAt": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T05:49:52.303Z"
     }
   ]
 }

@@ -459,7 +459,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-29T14:59:08.832Z"
+      "listedAt": null
     },
     {
       "code": "BOO20",
@@ -480,7 +480,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-29T14:59:08.832Z"
+      "listedAt": null
     },
     {
       "code": "BOO15",
@@ -501,7 +501,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-29T14:59:08.832Z"
+      "listedAt": null
     },
     {
       "code": "15ITSTHISERIC",
@@ -722,6 +722,27 @@
       },
       "verified": true,
       "listedAt": "2026-11-20T14:44:37.428Z"
+    },
+    {
+      "code": "ESR25CB",
+      "description": "25% off Everything Cyber Weekend at ESR",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/esr-discount-codes",
+      "addedAt": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T05:49:52.303Z"
     }
   ]
 }

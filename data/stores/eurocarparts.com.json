@@ -45,15 +45,15 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/eurocarparts.com",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-02T00:35:44.303Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-12-01T00:00:00Z",
-      "listedAt": "2026-12-02T00:35:44.303Z"
+      "lastWorkedAt": "2026-12-01T12:48:44.985Z",
+      "listedAt": "2026-12-03T05:49:52.303Z"
     },
     {
       "code": "SAVE25",
@@ -61,20 +61,24 @@
       "type": "percentage",
       "value": 25,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-08T23:59:00.000Z",
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "caramel",
+        "hukd"
       ],
       "url": "https://www.wethrift.com/codes/eurocarparts.com",
       "addedAt": "2026-11-19T18:57:17.354Z",
-      "lastSeen": "2026-11-25T19:56:11.480Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-25T19:56:11.480Z"
+      "listedAt": "2026-12-03T05:49:52.303Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-02T21:01:20.059Z"
     },
     {
       "code": "PAYDAY30",
@@ -177,7 +181,7 @@
       ],
       "url": "https://www.coupert.com/store/eurocarparts.com",
       "addedAt": "2026-11-22T14:01:39.395Z",
-      "lastSeen": "2026-12-02T00:35:44.303Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -185,7 +189,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-10T00:00:00Z",
-      "listedAt": "2026-12-02T00:35:44.303Z"
+      "listedAt": "2026-12-03T05:49:52.303Z"
     },
     {
       "code": "PAYDAYAFF31",
@@ -254,6 +258,29 @@
       "verified": true,
       "lastWorkedAt": "2026-11-30T00:00:00Z",
       "listedAt": "2026-12-02T00:35:44.303Z"
+    },
+    {
+      "code": "AUTOGLYM",
+      "description": "Get 3 for 2 on selected Autoglym products with this code",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": "2026-12-24T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/eurocarparts.com",
+      "addedAt": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-01T11:00:23.802Z",
+      "listedAt": "2026-12-03T05:49:52.303Z"
     }
   ]
 }

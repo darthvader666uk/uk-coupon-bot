@@ -304,7 +304,7 @@
       ],
       "url": "https://www.savoo.co.uk/brands/high-street-tv-discount-codes",
       "addedAt": "2026-10-24T16:19:46.607Z",
-      "lastSeen": "2026-11-30T17:43:12.233Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -312,7 +312,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-20T08:05:27.843Z",
-      "listedAt": "2026-11-30T17:43:12.233Z"
+      "listedAt": "2026-12-03T05:49:52.303Z"
     },
     {
       "code": "MORE10",
@@ -520,13 +520,13 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/highstreettv.com",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-11-30T17:43:12.233Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-30T17:43:12.233Z"
+      "listedAt": "2026-12-03T05:49:52.303Z"
     },
     {
       "code": "PRE10",
@@ -734,21 +734,24 @@
       "type": "percentage",
       "value": 10,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-03T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "savoo"
+        "savoo",
+        "hukd"
       ],
       "url": "https://www.wethrift.com/codes/highstreettv.com",
       "addedAt": "2026-11-12T18:07:21.916Z",
-      "lastSeen": "2026-11-23T16:49:22.916Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-23T16:49:22.916Z"
+      "listedAt": "2026-12-03T05:49:52.303Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-02T12:32:28.824Z"
     },
     {
       "code": "SHOP10",
@@ -791,7 +794,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-30T17:43:12.233Z",
+      "listedAt": "2026-11-18T18:46:14.061Z",
       "verified": true,
       "lastWorkedAt": "2026-11-28T01:35:49.607Z"
     },
@@ -989,7 +992,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-30T17:43:12.233Z"
+      "listedAt": null
     },
     {
       "code": "SIMPLY25",
@@ -1056,7 +1059,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-28T10:44:32.032Z",
-      "listedAt": "2026-11-30T17:43:12.233Z"
+      "listedAt": null
     },
     {
       "code": "CYBER10",
@@ -1079,7 +1082,30 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-30T12:01:53.368Z",
-      "listedAt": "2026-11-30T17:43:12.233Z"
+      "listedAt": null
+    },
+    {
+      "code": "CYBER12",
+      "description": "Take 12% off your next order with this High Street TV promo code",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": "2026-12-04T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/highstreettv.com",
+      "addedAt": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-01T10:13:29.251Z",
+      "listedAt": "2026-12-03T05:49:52.303Z"
     }
   ]
 }

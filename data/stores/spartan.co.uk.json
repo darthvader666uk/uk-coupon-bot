@@ -22,7 +22,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-29T14:59:08.832Z"
+      "listedAt": null
     },
     {
       "code": "MOM40",
@@ -148,14 +148,14 @@
       ],
       "url": "https://spartan.knoji.com/",
       "addedAt": "2026-09-26T10:28:42.866Z",
-      "lastSeen": "2026-11-29T14:59:08.832Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-29T14:59:08.832Z"
+      "listedAt": "2026-12-03T05:49:52.303Z"
     },
     {
       "code": "SPOOKY31",
@@ -290,28 +290,6 @@
       "listedAt": "2026-11-20T14:44:37.428Z"
     },
     {
-      "code": "TRIFECTA1021",
-      "description": "20% off",
-      "type": "percentage",
-      "value": 20,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji"
-      ],
-      "url": "https://spartan.knoji.com/",
-      "addedAt": "2026-09-26T10:28:42.866Z",
-      "lastSeen": "2026-11-02T14:17:38.953Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
-      "listedAt": null
-    },
-    {
       "code": "EMPLOYEE50",
       "description": "50% off",
       "type": "percentage",
@@ -346,13 +324,13 @@
       ],
       "url": "https://www.savoo.co.uk/brands/spartan-discount-codes",
       "addedAt": "2026-09-28T12:17:26.677Z",
-      "lastSeen": "2026-11-29T14:59:08.832Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-29T14:59:08.832Z"
+      "listedAt": "2026-12-03T05:49:52.303Z"
     },
     {
       "code": "JULY40",
@@ -683,6 +661,27 @@
       },
       "verified": false,
       "listedAt": "2026-11-20T14:44:37.428Z"
+    },
+    {
+      "code": "BLACKFRIDAY",
+      "description": "Black Friday: 35% off Every Start Line at Spartan",
+      "type": "percentage",
+      "value": 35,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/spartan-discount-codes",
+      "addedAt": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T05:49:52.303Z"
     }
   ]
 }

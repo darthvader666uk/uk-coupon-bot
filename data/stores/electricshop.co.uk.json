@@ -468,7 +468,7 @@
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-27T15:50:24.942Z"
+      "listedAt": "2026-11-19T15:07:13.847Z"
     },
     {
       "code": "KNOCK20",
@@ -643,7 +643,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T15:50:24.942Z"
+      "listedAt": null
     },
     {
       "code": "SAVE150",
@@ -664,7 +664,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T15:50:24.942Z"
+      "listedAt": null
     },
     {
       "code": "SAVE10",
@@ -706,7 +706,49 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T15:50:24.942Z"
+      "listedAt": null
+    },
+    {
+      "code": "SAVE100",
+      "description": "Extra £100 off Selected Products at Electricshop",
+      "type": "fixed",
+      "value": 100,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/electricshop-discount-codes",
+      "addedAt": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T05:49:52.303Z"
+    },
+    {
+      "code": "SAVE80",
+      "description": "Extra £80 off Selected orders at Electricshop",
+      "type": "fixed",
+      "value": 80,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/electricshop-discount-codes",
+      "addedAt": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T05:49:52.303Z"
     }
   ]
 }

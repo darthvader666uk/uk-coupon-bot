@@ -135,7 +135,7 @@
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-29T14:59:08.832Z"
+      "listedAt": "2026-11-23T16:49:22.916Z"
     },
     {
       "code": "WEMBLEYFREEDEL",
@@ -534,50 +534,6 @@
       "listedAt": "2026-11-23T16:49:22.916Z"
     },
     {
-      "code": "TITLEBELT",
-      "description": "",
-      "type": "unknown",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji"
-      ],
-      "url": "https://englandstore.knoji.com/",
-      "addedAt": "2026-11-02T14:17:38.953Z",
-      "lastSeen": "2026-11-02T14:17:38.953Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
-      "listedAt": null
-    },
-    {
-      "code": "FUEL39",
-      "description": "",
-      "type": "unknown",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji"
-      ],
-      "url": "https://englandstore.knoji.com/",
-      "addedAt": "2026-11-02T14:17:38.953Z",
-      "lastSeen": "2026-11-02T14:17:38.953Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
-      "listedAt": null
-    },
-    {
       "code": "EMPLOY15",
       "description": "",
       "type": "unknown",
@@ -679,14 +635,14 @@
       ],
       "url": "https://englandstore.knoji.com/",
       "addedAt": "2026-11-16T14:24:39.411Z",
-      "lastSeen": "2026-11-29T14:59:08.832Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-29T14:59:08.832Z"
+      "listedAt": "2026-12-03T05:49:52.303Z"
     },
     {
       "code": "THANKFUL",
@@ -921,13 +877,76 @@
       ],
       "url": "https://www.savoo.co.uk/brands/england-store-discount-codes",
       "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-11-29T14:59:08.832Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-29T14:59:08.832Z"
+      "listedAt": "2026-12-03T05:49:52.303Z"
+    },
+    {
+      "code": "CYBERMONDAY",
+      "description": "Cyber Monday: Up to 50% off plus 20% off Clearance at England Store",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/england-store-discount-codes",
+      "addedAt": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T05:49:52.303Z"
+    },
+    {
+      "code": "ENGLANDCM",
+      "description": "Cyber Monday: Up to 40% off plus Free UK Shipping at England Store",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/england-store-discount-codes",
+      "addedAt": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T05:49:52.303Z"
+    },
+    {
+      "code": "ENGLANDBF",
+      "description": "Black Friday: Up to 40% off + Extra 10% off Clearance at England Store",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/england-store-discount-codes",
+      "addedAt": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T05:49:52.303Z"
     }
   ]
 }

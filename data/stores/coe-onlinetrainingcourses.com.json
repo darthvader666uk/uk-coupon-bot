@@ -24,7 +24,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-12T03:24:52.668Z",
-      "listedAt": "2026-11-30T17:43:12.233Z"
+      "listedAt": null
     },
     {
       "code": "SOURDOUGH",
@@ -47,7 +47,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-28T09:42:00.575Z",
-      "listedAt": "2026-11-30T17:43:12.233Z"
+      "listedAt": null
     },
     {
       "code": "BF26",
@@ -70,7 +70,53 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-02T02:59:24.516Z",
-      "listedAt": "2026-11-30T17:43:12.233Z"
+      "listedAt": null
+    },
+    {
+      "code": "CYBERMONDAY",
+      "description": "Enjoy £25 British Sign Language course during this Cyber Monday week",
+      "type": "fixed",
+      "value": 25,
+      "minSpend": null,
+      "expiry": "2026-12-07T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/coe-onlinetrainingcourses.com",
+      "addedAt": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-02T04:29:59.923Z",
+      "listedAt": "2026-12-03T05:49:52.303Z"
+    },
+    {
+      "code": "FESTIVETREAT",
+      "description": "Buy any other course and get the Christmas Crafts and Baking Diploma Course free",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/coe-onlinetrainingcourses.com",
+      "addedAt": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-02T04:11:58.963Z",
+      "listedAt": "2026-12-03T05:49:52.303Z"
     }
   ]
 }
