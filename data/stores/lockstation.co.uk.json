@@ -22,7 +22,28 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T07:12:09.864Z"
+      "listedAt": null
+    },
+    {
+      "code": "NEW10",
+      "description": "Discount Code: Get 10% Off at Lockstation",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/lockstation-co-uk",
+      "addedAt": "2026-12-03T20:43:13.096Z",
+      "lastSeen": "2026-12-03T20:43:13.096Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T20:43:13.096Z"
     }
   ]
 }
