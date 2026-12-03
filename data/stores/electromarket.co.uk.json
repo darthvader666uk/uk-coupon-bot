@@ -54,11 +54,12 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "wethrift"
       ],
       "url": "https://www.coupert.com/store/electromarket.co.uk",
       "addedAt": "2026-10-08T12:52:52.863Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-03T12:20:24.221Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -66,7 +67,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-13T00:00:00Z",
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-12-03T12:20:24.221Z"
     },
     {
       "code": "BA5",
@@ -148,13 +149,13 @@
       ],
       "url": "https://www.wethrift.com/codes/electromarket.co.uk",
       "addedAt": "2026-11-25T19:56:11.480Z",
-      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-12-03T12:20:24.221Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T18:07:35.920Z"
+      "listedAt": "2026-12-03T12:20:24.221Z"
     },
     {
       "code": "BF5",
@@ -188,11 +189,12 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "wethrift"
       ],
       "url": "https://www.coupert.com/store/electromarket.co.uk",
       "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-03T12:20:24.221Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -200,7 +202,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-26T00:00:00Z",
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-12-03T12:20:24.221Z"
     },
     {
       "code": "BF10",
@@ -211,11 +213,12 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "wethrift"
       ],
       "url": "https://www.coupert.com/store/electromarket.co.uk",
       "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-03T12:20:24.221Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -223,7 +226,70 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-16T00:00:00Z",
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-12-03T12:20:24.221Z"
+    },
+    {
+      "code": "CM75",
+      "description": "Save 8% on your order at ElectroMarket with code CM75, minimum £150 spend.",
+      "type": "percentage",
+      "value": 8,
+      "minSpend": 150,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/electromarket.co.uk",
+      "addedAt": "2026-12-03T12:20:24.221Z",
+      "lastSeen": "2026-12-03T12:20:24.221Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T12:20:24.221Z"
+    },
+    {
+      "code": "CM5",
+      "description": "Save 5% on your order at ElectroMarket with code CM5.",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/electromarket.co.uk",
+      "addedAt": "2026-12-03T12:20:24.221Z",
+      "lastSeen": "2026-12-03T12:20:24.221Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T12:20:24.221Z"
+    },
+    {
+      "code": "CM10",
+      "description": "Save 10% on your order at ElectroMarket with code CM10, minimum order £250.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": 250,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/electromarket.co.uk",
+      "addedAt": "2026-12-03T12:20:24.221Z",
+      "lastSeen": "2026-12-03T12:20:24.221Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T12:20:24.221Z"
     }
   ]
 }

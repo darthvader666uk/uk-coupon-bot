@@ -295,7 +295,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-25T19:56:11.480Z"
+      "listedAt": null
     },
     {
       "code": "RUBBERHB24",
@@ -316,7 +316,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-25T19:56:11.480Z"
+      "listedAt": null
     },
     {
       "code": "CHRISTMAS10",
@@ -401,6 +401,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-03T09:06:42.917Z"
+    },
+    {
+      "code": "6QZJYFMD",
+      "description": "50% off sessions",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/forestryengland.uk",
+      "addedAt": "2026-12-03T12:20:24.221Z",
+      "lastSeen": "2026-12-03T12:20:24.221Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T12:20:24.221Z"
     }
   ]
 }
