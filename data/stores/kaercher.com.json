@@ -22,7 +22,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T07:12:09.864Z"
+      "listedAt": null
     },
     {
       "code": "ECOBONUS",
@@ -628,7 +628,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T07:12:09.864Z"
+      "listedAt": null
     },
     {
       "code": "NEWSLETTER20",
@@ -1039,7 +1039,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-06T00:00:00Z",
-      "listedAt": "2026-11-27T07:12:09.864Z"
+      "listedAt": "2026-11-25T16:23:21.938Z"
     },
     {
       "code": "BONIA30",
@@ -1318,7 +1318,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T07:12:09.864Z"
+      "listedAt": null
     },
     {
       "code": "WELCOME10",
@@ -1358,7 +1358,7 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/kaercher.com",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-11-30T17:43:12.233Z",
+      "lastSeen": "2026-12-03T09:06:42.917Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -1366,7 +1366,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-10T08:54:50.382Z",
-      "listedAt": "2026-11-27T07:12:09.864Z"
+      "listedAt": "2026-12-03T09:06:42.917Z"
     },
     {
       "code": "KAR-BIR-10J8KF",
@@ -1431,7 +1431,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T07:12:09.864Z"
+      "listedAt": null
     },
     {
       "code": "NATHABREU",
@@ -1582,7 +1582,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T07:12:09.864Z",
+      "listedAt": "2026-11-25T16:23:21.938Z",
       "verified": true,
       "lastWorkedAt": "2026-11-24T00:00:00Z"
     },
@@ -1626,7 +1626,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T07:12:09.864Z",
+      "listedAt": "2026-11-25T16:23:21.938Z",
       "verified": true,
       "lastWorkedAt": "2026-11-23T00:00:00Z"
     },
@@ -1937,7 +1937,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T07:12:09.864Z"
+      "listedAt": null
     },
     {
       "code": "JOHNS15",
@@ -1992,11 +1992,12 @@
       "expiry": "2026-12-19T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "coupert"
       ],
       "url": "https://www.hotukdeals.com/vouchers/kaercher.com",
       "addedAt": "2026-12-03T05:49:52.303Z",
-      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-03T09:06:42.917Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -2004,7 +2005,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-01T14:33:23.423Z",
-      "listedAt": "2026-12-03T05:49:52.303Z"
+      "listedAt": "2026-12-03T09:06:42.917Z"
     },
     {
       "code": "GIFT20",
@@ -2028,6 +2029,153 @@
       "verified": true,
       "lastWorkedAt": "2026-12-01T14:30:29.107Z",
       "listedAt": "2026-12-03T05:49:52.303Z"
+    },
+    {
+      "code": "LARCHFR20",
+      "description": "Enjoy 20% off in-store",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kaercher",
+      "addedAt": "2026-12-03T09:06:42.917Z",
+      "lastSeen": "2026-12-03T09:06:42.917Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T09:06:42.917Z"
+    },
+    {
+      "code": "ZELLOX20",
+      "description": "Redeem Promo Codes: Get 20% Off at Kaercher",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kaercher",
+      "addedAt": "2026-12-03T09:06:42.917Z",
+      "lastSeen": "2026-12-03T09:06:42.917Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T09:06:42.917Z"
+    },
+    {
+      "code": "XINDOX20",
+      "description": "Save 20% with Kaercher Promo Codes today",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kaercher",
+      "addedAt": "2026-12-03T09:06:42.917Z",
+      "lastSeen": "2026-12-03T09:06:42.917Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T09:06:42.917Z"
+    },
+    {
+      "code": "TPRINH15",
+      "description": "Apply Kaercher Discount Codes to save 15%",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kaercher",
+      "addedAt": "2026-12-03T09:06:42.917Z",
+      "lastSeen": "2026-12-03T09:06:42.917Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T09:06:42.917Z"
+    },
+    {
+      "code": "BLACK5",
+      "description": "Get 5% off with Kaercher Discount Codes",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kaercher",
+      "addedAt": "2026-12-03T09:06:42.917Z",
+      "lastSeen": "2026-12-03T09:06:42.917Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T09:06:42.917Z"
+    },
+    {
+      "code": "LWOW41",
+      "description": "Enjoy a discount with Kaercher Discount Codes",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kaercher",
+      "addedAt": "2026-12-03T09:06:42.917Z",
+      "lastSeen": "2026-12-03T09:06:42.917Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T09:06:42.917Z"
+    },
+    {
+      "code": "KWOW25",
+      "description": "Secure 25% Off Your Total Purchase with This Special Offer",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kaercher",
+      "addedAt": "2026-12-03T09:06:42.917Z",
+      "lastSeen": "2026-12-03T09:06:42.917Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-03T09:06:42.917Z"
     }
   ]
 }
