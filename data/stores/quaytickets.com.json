@@ -149,6 +149,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-03T20:43:13.096Z"
+    },
+    {
+      "code": "ROBBIE20",
+      "description": "Save 20% on all remaining tickets at QuayTickets with code ROBBIE20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/quaytickets.com",
+      "addedAt": "2026-12-04T18:43:07.773Z",
+      "lastSeen": "2026-12-04T18:43:07.773Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-04T18:43:07.773Z"
     }
   ]
 }

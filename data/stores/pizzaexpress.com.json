@@ -69,6 +69,27 @@
       "verified": true,
       "lastWorkedAt": "2026-11-24T12:58:56.874Z",
       "listedAt": "2026-11-27T15:50:24.942Z"
+    },
+    {
+      "code": "DOUBLE12",
+      "description": "Get 24% off à la carte items at Pizza Express with promo code DOUBLE12.",
+      "type": "percentage",
+      "value": 24,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pizzaexpress.com",
+      "addedAt": "2026-12-04T18:43:07.773Z",
+      "lastSeen": "2026-12-04T18:43:07.773Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-04T18:43:07.773Z"
     }
   ]
 }

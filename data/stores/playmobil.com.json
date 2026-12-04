@@ -33,18 +33,19 @@
       "expiry": null,
       "source": "knoji",
       "sources": [
-        "knoji"
+        "knoji",
+        "wethrift"
       ],
       "url": "https://playmobil.knoji.com/",
       "addedAt": "2026-09-23T10:34:34.457Z",
-      "lastSeen": "2026-11-23T16:49:22.916Z",
+      "lastSeen": "2026-12-04T18:43:07.773Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-23T16:49:22.916Z"
+      "listedAt": "2026-12-04T18:43:07.773Z"
     },
     {
       "code": "USB2A3NL1",
@@ -55,18 +56,19 @@
       "expiry": null,
       "source": "knoji",
       "sources": [
-        "knoji"
+        "knoji",
+        "wethrift"
       ],
       "url": "https://playmobil.knoji.com/",
       "addedAt": "2026-09-23T10:34:34.457Z",
-      "lastSeen": "2026-11-23T16:49:22.916Z",
+      "lastSeen": "2026-12-04T18:43:07.773Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-23T16:49:22.916Z"
+      "listedAt": "2026-12-04T18:43:07.773Z"
     },
     {
       "code": "PLAY25",
@@ -99,18 +101,19 @@
       "expiry": null,
       "source": "knoji",
       "sources": [
-        "knoji"
+        "knoji",
+        "wethrift"
       ],
       "url": "https://playmobil.knoji.com/",
       "addedAt": "2026-09-23T10:34:34.457Z",
-      "lastSeen": "2026-11-23T16:49:22.916Z",
+      "lastSeen": "2026-12-04T18:43:07.773Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-23T16:49:22.916Z"
+      "listedAt": "2026-12-04T18:43:07.773Z"
     },
     {
       "code": "BLACKFRIDAY40",
@@ -209,18 +212,19 @@
       "expiry": null,
       "source": "knoji",
       "sources": [
-        "knoji"
+        "knoji",
+        "wethrift"
       ],
       "url": "https://playmobil.knoji.com/",
       "addedAt": "2026-09-23T10:34:34.457Z",
-      "lastSeen": "2026-11-23T16:49:22.916Z",
+      "lastSeen": "2026-12-04T18:43:07.773Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-23T16:49:22.916Z"
+      "listedAt": "2026-12-04T18:43:07.773Z"
     },
     {
       "code": "SINGLES22",
@@ -253,18 +257,19 @@
       "expiry": null,
       "source": "knoji",
       "sources": [
-        "knoji"
+        "knoji",
+        "wethrift"
       ],
       "url": "https://playmobil.knoji.com/",
       "addedAt": "2026-09-23T10:34:34.457Z",
-      "lastSeen": "2026-11-23T16:49:22.916Z",
+      "lastSeen": "2026-12-04T18:43:07.773Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-23T16:49:22.916Z"
+      "listedAt": "2026-12-04T18:43:07.773Z"
     },
     {
       "code": "HONEY26",
@@ -683,6 +688,48 @@
       },
       "verified": false,
       "listedAt": "2026-11-23T16:49:22.916Z"
+    },
+    {
+      "code": "BLACKFRIDAY30",
+      "description": "Get 30% off sitewide at playmobil.com with code BLACKFRIDAY30.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/playmobil.com",
+      "addedAt": "2026-12-04T18:43:07.773Z",
+      "lastSeen": "2026-12-04T18:43:07.773Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-04T18:43:07.773Z"
+    },
+    {
+      "code": "CYBER30",
+      "description": "30% off toys",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/playmobil.com",
+      "addedAt": "2026-12-04T18:43:07.773Z",
+      "lastSeen": "2026-12-04T18:43:07.773Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-04T18:43:07.773Z"
     }
   ]
 }
