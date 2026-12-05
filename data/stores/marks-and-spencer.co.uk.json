@@ -350,17 +350,20 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "coupert"
       ],
       "url": "https://grabcaramel.com/coupons/marksandspencer.com",
       "addedAt": "2026-11-07T12:22:06.183Z",
-      "lastSeen": "2026-12-02T00:35:44.303Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-05T15:03:02.714Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-01T00:00:00Z"
     },
     {
       "code": "FLW10",
@@ -565,13 +568,13 @@
       ],
       "url": "https://grabcaramel.com/coupons/marksandspencer.com",
       "addedAt": "2026-11-07T12:22:06.183Z",
-      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-22T14:01:39.395Z",
+      "listedAt": "2026-12-05T15:03:02.714Z",
       "verified": true,
       "lastWorkedAt": "2026-11-08T00:00:00Z"
     },
@@ -589,15 +592,15 @@
       ],
       "url": "https://grabcaramel.com/coupons/marksandspencer.com",
       "addedAt": "2026-11-08T12:30:54.216Z",
-      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-22T14:01:39.395Z",
+      "listedAt": "2026-12-05T15:03:02.714Z",
       "verified": true,
-      "lastWorkedAt": "2026-11-18T00:00:00Z"
+      "lastWorkedAt": "2026-11-22T00:00:00Z"
     },
     {
       "code": "LANDALE26",
@@ -1034,13 +1037,13 @@
       ],
       "url": "https://grabcaramel.com/coupons/marksandspencer.com",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-11-22T14:01:39.395Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-22T14:01:39.395Z",
+      "listedAt": "2026-12-05T15:03:02.714Z",
       "verified": true,
       "lastWorkedAt": "2026-11-08T00:00:00Z"
     },
@@ -1151,7 +1154,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-20T00:00:00Z",
-      "listedAt": "2026-11-22T14:01:39.395Z"
+      "listedAt": null
     },
     {
       "code": "T28",
@@ -1174,7 +1177,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-20T00:00:00Z",
-      "listedAt": "2026-11-22T14:01:39.395Z"
+      "listedAt": null
     },
     {
       "code": "P627C4XG",
@@ -1197,7 +1200,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-20T00:00:00Z",
-      "listedAt": "2026-11-22T14:01:39.395Z"
+      "listedAt": null
     },
     {
       "code": "MS671AF",
@@ -1220,7 +1223,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-18T00:00:00Z",
-      "listedAt": "2026-11-22T14:01:39.395Z"
+      "listedAt": null
     },
     {
       "code": "SORRY35",
@@ -1243,7 +1246,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-18T00:00:00Z",
-      "listedAt": "2026-11-22T14:01:39.395Z"
+      "listedAt": null
     },
     {
       "code": "20OFF",
@@ -1258,7 +1261,7 @@
       ],
       "url": "https://www.coupert.com/store/marks-and-spencer.co.uk",
       "addedAt": "2026-11-22T14:01:39.395Z",
-      "lastSeen": "2026-11-22T14:01:39.395Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -1266,7 +1269,122 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-08T00:00:00Z",
-      "listedAt": "2026-11-22T14:01:39.395Z"
+      "listedAt": "2026-12-05T15:03:02.714Z"
+    },
+    {
+      "code": "BAMBOO10",
+      "description": "Recently saved £25",
+      "type": "fixed",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/marks-and-spencer.co.uk",
+      "addedAt": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-04T00:00:00Z",
+      "listedAt": "2026-12-05T15:03:02.714Z"
+    },
+    {
+      "code": "THANKYOU24",
+      "description": "Recently saved £6",
+      "type": "fixed",
+      "value": 6,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/marks-and-spencer.co.uk",
+      "addedAt": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-01T00:00:00Z",
+      "listedAt": "2026-12-05T15:03:02.714Z"
+    },
+    {
+      "code": "HOLIDAY10",
+      "description": "Recently saved £45",
+      "type": "fixed",
+      "value": 45,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/marks-and-spencer.co.uk",
+      "addedAt": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-01T00:00:00Z",
+      "listedAt": "2026-12-05T15:03:02.714Z"
+    },
+    {
+      "code": "SPARKS20",
+      "description": "Recently saved £54.00",
+      "type": "fixed",
+      "value": 54,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/marks-and-spencer.co.uk",
+      "addedAt": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-22T00:00:00Z",
+      "listedAt": "2026-12-05T15:03:02.714Z"
+    },
+    {
+      "code": "Z0RB8YIJ",
+      "description": "Recently saved £54.00",
+      "type": "fixed",
+      "value": 54,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/marks-and-spencer.co.uk",
+      "addedAt": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-22T00:00:00Z",
+      "listedAt": "2026-12-05T15:03:02.714Z"
     }
   ]
 }

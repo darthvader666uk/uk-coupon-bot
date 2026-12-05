@@ -486,7 +486,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-30T17:43:12.233Z"
+      "listedAt": null
     },
     {
       "code": "UNI30",
@@ -507,7 +507,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-30T17:43:12.233Z"
+      "listedAt": null
     },
     {
       "code": "FD30",
@@ -528,7 +528,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-30T17:43:12.233Z"
+      "listedAt": null
     },
     {
       "code": "OHPM50",
@@ -831,13 +831,13 @@
       ],
       "url": "https://www.savoo.co.uk/brands/firmoo-discount-codes",
       "addedAt": "2026-11-13T13:56:08.358Z",
-      "lastSeen": "2026-11-30T17:43:12.233Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-30T17:43:12.233Z"
+      "listedAt": "2026-12-05T15:03:02.714Z"
     },
     {
       "code": "SAVESZN",
@@ -1418,11 +1418,12 @@
       "expiry": "2026-12-08T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "savoo"
       ],
       "url": "https://www.hotukdeals.com/vouchers/firmoo.co.uk",
       "addedAt": "2026-11-24T16:33:07.720Z",
-      "lastSeen": "2026-11-30T17:43:12.233Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -1430,7 +1431,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-30T04:26:20.513Z",
-      "listedAt": null
+      "listedAt": "2026-12-05T15:03:02.714Z"
     },
     {
       "code": "FREE20",
@@ -2723,6 +2724,48 @@
         "lastTested": null
       },
       "listedAt": "2026-12-03T12:20:24.221Z"
+    },
+    {
+      "code": "X7020",
+      "description": "Up to 70% off Frames plus 20% off Lenses at Firmoo",
+      "type": "percentage",
+      "value": 70,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/firmoo-discount-codes",
+      "addedAt": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-05T15:03:02.714Z"
+    },
+    {
+      "code": "EARLY30",
+      "description": "Black Friday Offer: 2 for 1 plus 30% off Lenses at Firmoo",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/firmoo-discount-codes",
+      "addedAt": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-05T15:03:02.714Z"
     }
   ]
 }

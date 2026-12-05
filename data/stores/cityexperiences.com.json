@@ -246,18 +246,19 @@
       "source": "knoji",
       "sources": [
         "knoji",
-        "wethrift"
+        "wethrift",
+        "savoo"
       ],
       "url": "https://cityexperiences.knoji.com/",
       "addedAt": "2026-11-02T14:17:38.953Z",
-      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-28T18:07:35.920Z"
+      "listedAt": "2026-12-05T15:03:02.714Z"
     },
     {
       "code": "HOLIDAY15",
@@ -769,17 +770,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "savoo"
       ],
       "url": "https://www.wethrift.com/codes/cityexperiences.com",
       "addedAt": "2026-11-28T18:07:35.920Z",
-      "lastSeen": "2026-11-28T18:07:35.920Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T18:07:35.920Z"
+      "listedAt": "2026-12-05T15:03:02.714Z"
     },
     {
       "code": "SAVE25",
@@ -801,6 +803,48 @@
         "lastTested": null
       },
       "listedAt": "2026-11-28T18:07:35.920Z"
+    },
+    {
+      "code": "BF25",
+      "description": "25% off Fish and Chips Cruise at City Experiences",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/city-experiences-discount-codes",
+      "addedAt": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-05T15:03:02.714Z"
+    },
+    {
+      "code": "BF50",
+      "description": "Up to 50% off Selected York River Cruises at City Experiences",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/city-experiences-discount-codes",
+      "addedAt": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-05T15:03:02.714Z"
     }
   ]
 }

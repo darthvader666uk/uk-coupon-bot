@@ -131,7 +131,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-03T12:09:30.527Z",
-      "listedAt": "2026-11-27T15:50:24.942Z"
+      "listedAt": null
     },
     {
       "code": "WARMUP",
@@ -168,13 +168,13 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/perriconemd.co.uk",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-11-27T15:50:24.942Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T15:50:24.942Z"
+      "listedAt": "2026-12-05T15:03:02.714Z"
     },
     {
       "code": "DECIEMCHATROOM",
@@ -636,7 +636,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T15:50:24.942Z"
+      "listedAt": null
     },
     {
       "code": "ALISON30",
@@ -700,6 +700,29 @@
         "lastTested": null
       },
       "listedAt": "2026-12-04T18:43:07.773Z"
+    },
+    {
+      "code": "PMD15",
+      "description": "Save 15% with this promo code",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": "2026-12-07T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/perriconemd.co.uk",
+      "addedAt": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-05T05:30:13.841Z",
+      "listedAt": "2026-12-05T15:03:02.714Z"
     }
   ]
 }

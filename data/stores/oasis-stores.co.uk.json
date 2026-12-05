@@ -90,7 +90,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-07T11:37:53.752Z",
-      "listedAt": "2026-11-27T15:50:24.942Z"
+      "listedAt": null
     },
     {
       "code": "FUOAS10",
@@ -113,7 +113,30 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-26T04:26:37.840Z",
-      "listedAt": "2026-11-27T15:50:24.942Z"
+      "listedAt": null
+    },
+    {
+      "code": "BEAUTY",
+      "description": "5% off on orders over £20 when you use this Oasis promo code",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": 20,
+      "expiry": "2026-12-31T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/oasis-stores.co.uk",
+      "addedAt": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-04T03:05:36.131Z",
+      "listedAt": "2026-12-05T15:03:02.714Z"
     }
   ]
 }
