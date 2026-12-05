@@ -69,7 +69,13 @@ jobs:
       # Merge onto the newest database, as the merge job in scrape.yml does.
       # The collapse guard in index.js refuses to save if the code count
       # drops by half, so a blocked or empty scrape can't wipe anything.
+      # The env lets the merge close store-request issues (#2) whose store
+      # now has codes. --local still loads the DB from disk.
       - name: Merge onto latest main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPO: darthvader666uk/uk-coupon-bot
+          GITHUB_BRANCH: main
         run: |
           git pull --rebase --autostash origin main
           cd scraper && node index.js --merge-dir=artifacts --local --no-push
