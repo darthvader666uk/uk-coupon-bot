@@ -1,7 +1,7 @@
 {
   "meta": {
     "lastUpdated": "2026-12-05T18:45:06.055Z",
-    "totalCodes": 95616,
+    "totalCodes": 95617,
     "version": "2.0",
     "sources": []
   },
@@ -2447708,6 +2447708,34 @@
       "checked": {
         "coupert": "2026-12-05T16:54:29.673Z"
       }
+    },
+    "nanoleaf.me": {
+      "domain": "nanoleaf.me",
+      "name": "Nanoleaf",
+      "category": "general",
+      "codes": [
+        {
+          "code": "NANOLEAFAFF",
+          "description": "10% off, worked at checkout (added by hand)",
+          "type": "percentage",
+          "value": 10,
+          "minSpend": null,
+          "expiry": null,
+          "source": "manual",
+          "sources": [
+            "manual"
+          ],
+          "url": "https://nanoleaf.me/en-gb/",
+          "addedAt": "2026-12-05T20:13:33.683Z",
+          "lastSeen": "2026-12-05T20:13:33.683Z",
+          "listedAt": "2026-12-05T20:13:33.683Z",
+          "testResults": {
+            "total": 1,
+            "worked": 1,
+            "lastTested": "2026-12-05T20:13:33.683Z"
+          }
+        }
+      ]
     }
   }
 }

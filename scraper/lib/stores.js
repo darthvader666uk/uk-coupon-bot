@@ -175,6 +175,7 @@ export const DISPLAY_NAMES = {
   "marks-and-spencer.co.uk": "Marks & Spencer",
   "morrisons.co.uk": "Morrisons",
   "myprotein.co.uk": "Myprotein",
+  "nanoleaf.me": "Nanoleaf",
   "newlook.com": "New Look",
   "next.co.uk": "Next",
   "nike.com": "Nike",
