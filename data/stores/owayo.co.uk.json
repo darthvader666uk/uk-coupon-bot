@@ -23,6 +23,27 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "26TEN",
+      "description": "Discount Code Gives 10% Off at Owayo",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/owayo",
+      "addedAt": "2026-12-05T16:54:29.673Z",
+      "lastSeen": "2026-12-05T16:54:29.673Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-05T16:54:29.673Z"
     }
   ]
 }
