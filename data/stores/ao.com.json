@@ -35,11 +35,12 @@
       "expiry": "2026-12-01T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://www.hotukdeals.com/vouchers/ao.com",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-05T18:45:05.796Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -47,7 +48,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-26T10:10:10.736Z",
-      "listedAt": null
+      "listedAt": "2026-12-05T18:45:05.796Z"
     },
     {
       "code": "SONY150",
@@ -221,11 +222,12 @@
       "expiry": "2026-12-08T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://www.hotukdeals.com/vouchers/ao.com",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-12-02T00:35:44.303Z",
+      "lastSeen": "2026-12-05T18:45:05.796Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -233,7 +235,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-26T10:13:47.285Z",
-      "listedAt": "2026-12-02T00:35:44.303Z"
+      "listedAt": "2026-12-05T18:45:05.796Z"
     },
     {
       "code": "CLEAR50",
@@ -1904,7 +1906,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-26T19:38:04.695Z"
+      "listedAt": null
     },
     {
       "code": "SMEG20",

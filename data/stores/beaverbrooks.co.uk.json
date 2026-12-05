@@ -57,17 +57,18 @@
       "sources": [
         "caramel",
         "hukd",
-        "savoo"
+        "savoo",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/beaverbrooks.co.uk",
       "addedAt": "2026-09-16T20:47:49.537Z",
-      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-05T18:45:05.796Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-05T15:03:02.714Z",
+      "listedAt": "2026-12-05T18:45:05.796Z",
       "verified": true,
       "lastWorkedAt": "2026-11-27T19:25:28.320Z"
     },
@@ -239,13 +240,13 @@
       ],
       "url": "https://www.wethrift.com/codes/beaverbrooks.co.uk",
       "addedAt": "2026-11-16T20:10:17.525Z",
-      "lastSeen": "2026-11-26T19:38:04.695Z",
+      "lastSeen": "2026-12-05T18:45:05.796Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-26T19:38:04.695Z",
+      "listedAt": "2026-12-05T18:45:05.796Z",
       "verified": true,
       "lastWorkedAt": "2026-11-26T14:44:24.506Z"
     },
@@ -268,7 +269,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-26T19:38:04.695Z"
+      "listedAt": null
     },
     {
       "code": "HEART20",
@@ -292,6 +293,27 @@
       "verified": true,
       "lastWorkedAt": "2026-11-24T14:37:51.525Z",
       "listedAt": null
+    },
+    {
+      "code": "50CHS26",
+      "description": "Save £50 on your order at Beaverbrooks when you spend £200 with code 50CHS26.",
+      "type": "fixed",
+      "value": 50,
+      "minSpend": 200,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/beaverbrooks.co.uk",
+      "addedAt": "2026-12-05T18:45:05.796Z",
+      "lastSeen": "2026-12-05T18:45:05.796Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-05T18:45:05.796Z"
     }
   ]
 }

@@ -23,6 +23,48 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "JULY10",
+      "description": "10% off orders over £60",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": 60,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/belle-lingerie.co.uk",
+      "addedAt": "2026-12-05T18:45:05.796Z",
+      "lastSeen": "2026-12-05T18:45:05.796Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-05T18:45:05.796Z"
+    },
+    {
+      "code": "WOMAN10",
+      "description": "10% off orders over £30",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": 30,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/belle-lingerie.co.uk",
+      "addedAt": "2026-12-05T18:45:05.796Z",
+      "lastSeen": "2026-12-05T18:45:05.796Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-05T18:45:05.796Z"
     }
   ]
 }
