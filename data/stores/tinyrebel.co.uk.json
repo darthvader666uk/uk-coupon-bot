@@ -12,11 +12,12 @@
       "expiry": "2026-12-08T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://www.hotukdeals.com/vouchers/tinyrebel.co.uk",
       "addedAt": "2026-11-25T16:23:21.938Z",
-      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-06T18:31:40.368Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -24,7 +25,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-24T12:36:03.860Z",
-      "listedAt": "2026-12-05T15:03:02.714Z"
+      "listedAt": "2026-12-06T18:31:40.368Z"
     },
     {
       "code": "EXTRA10",
@@ -35,11 +36,12 @@
       "expiry": "2026-12-07T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://www.hotukdeals.com/vouchers/tinyrebel.co.uk",
       "addedAt": "2026-12-02T00:35:44.303Z",
-      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-06T18:31:40.368Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -47,7 +49,49 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-30T03:37:38.140Z",
-      "listedAt": "2026-12-05T15:03:02.714Z"
+      "listedAt": "2026-12-06T18:31:40.368Z"
+    },
+    {
+      "code": "TINYCODE",
+      "description": "Get free shipping at Tiny Rebel with code TINYCODE.",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/tinyrebel.co.uk",
+      "addedAt": "2026-12-06T18:31:40.368Z",
+      "lastSeen": "2026-12-06T18:31:40.368Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-06T18:31:40.368Z"
+    },
+    {
+      "code": "REBELU",
+      "description": "Save 15% on your order at Tiny Rebel with code REBELU.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/tinyrebel.co.uk",
+      "addedAt": "2026-12-06T18:31:40.368Z",
+      "lastSeen": "2026-12-06T18:31:40.368Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-06T18:31:40.368Z"
     }
   ]
 }

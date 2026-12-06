@@ -35,17 +35,18 @@
       "expiry": "2026-12-31T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://www.hotukdeals.com/vouchers/swiftdirectblinds.co.uk",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-06T18:31:40.368Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-05T15:03:02.714Z"
+      "listedAt": "2026-12-06T18:31:40.368Z"
     },
     {
       "code": "SAVE5",
@@ -150,13 +151,13 @@
       ],
       "url": "https://www.wethrift.com/codes/swiftdirectblinds.co.uk",
       "addedAt": "2026-11-22T17:43:06.620Z",
-      "lastSeen": "2026-11-22T17:43:06.620Z",
+      "lastSeen": "2026-12-06T18:31:40.368Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-22T17:43:06.620Z"
+      "listedAt": "2026-12-06T18:31:40.368Z"
     },
     {
       "code": "BLACKFRI10",
@@ -259,11 +260,12 @@
       "expiry": "2026-12-07T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://www.hotukdeals.com/vouchers/swiftdirectblinds.co.uk",
       "addedAt": "2026-12-05T15:03:02.714Z",
-      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-06T18:31:40.368Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -271,7 +273,70 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-05T06:03:20.351Z",
-      "listedAt": "2026-12-05T15:03:02.714Z"
+      "listedAt": "2026-12-06T18:31:40.368Z"
+    },
+    {
+      "code": "EXTRA10",
+      "description": "Save 10% on your order at Swift Direct Blinds with code EXTRA10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/swiftdirectblinds.co.uk",
+      "addedAt": "2026-12-06T18:31:40.368Z",
+      "lastSeen": "2026-12-06T18:31:40.368Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-06T18:31:40.368Z"
+    },
+    {
+      "code": "SEPT15",
+      "description": "Save 15% on curtains at Swift Direct Blinds with code SEPT15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/swiftdirectblinds.co.uk",
+      "addedAt": "2026-12-06T18:31:40.368Z",
+      "lastSeen": "2026-12-06T18:31:40.368Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-06T18:31:40.368Z"
+    },
+    {
+      "code": "CURTAIN5",
+      "description": "Save 5% on made to measure curtains at Swift Direct Blinds with code CURTAIN5.",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/swiftdirectblinds.co.uk",
+      "addedAt": "2026-12-06T18:31:40.368Z",
+      "lastSeen": "2026-12-06T18:31:40.368Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-06T18:31:40.368Z"
     }
   ]
 }

@@ -114,7 +114,7 @@
       ],
       "url": "https://www.coupert.com/store/stuartslondon.com",
       "addedAt": "2026-09-18T10:23:42.347Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-06T18:31:40.368Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -122,7 +122,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-18T05:52:26.603Z",
-      "listedAt": "2026-11-22T17:43:06.620Z"
+      "listedAt": "2026-12-06T18:31:40.368Z"
     },
     {
       "code": "BONDLIFE15",
@@ -378,18 +378,19 @@
       "expiry": null,
       "source": "knoji",
       "sources": [
-        "knoji"
+        "knoji",
+        "wethrift"
       ],
       "url": "https://stuartslondon.knoji.com/",
       "addedAt": "2026-11-16T14:24:39.411Z",
-      "lastSeen": "2026-11-25T16:23:21.938Z",
+      "lastSeen": "2026-12-06T18:31:40.368Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-25T16:23:21.938Z"
+      "listedAt": "2026-12-06T18:31:40.368Z"
     },
     {
       "code": "EXTRA10",
@@ -654,6 +655,69 @@
       },
       "verified": false,
       "listedAt": "2026-11-25T16:23:21.938Z"
+    },
+    {
+      "code": "WELCOME10",
+      "description": "Get 10% off select items at Stuarts London with code WELCOME10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/stuartslondon.com",
+      "addedAt": "2026-12-06T18:31:40.368Z",
+      "lastSeen": "2026-12-06T18:31:40.368Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-06T18:31:40.368Z"
+    },
+    {
+      "code": "5OFF",
+      "description": "Save £7 on Cargo Overshirt at Stuarts London with code 5off.",
+      "type": "fixed",
+      "value": 7,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/stuartslondon.com",
+      "addedAt": "2026-12-06T18:31:40.368Z",
+      "lastSeen": "2026-12-06T18:31:40.368Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-06T18:31:40.368Z"
+    },
+    {
+      "code": "10OFF",
+      "description": "Save £60 on your order at Stuarts London with code 10OFF.",
+      "type": "fixed",
+      "value": 60,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/stuartslondon.com",
+      "addedAt": "2026-12-06T18:31:40.368Z",
+      "lastSeen": "2026-12-06T18:31:40.368Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-06T18:31:40.368Z"
     }
   ]
 }
