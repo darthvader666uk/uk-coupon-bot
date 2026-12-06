@@ -24,7 +24,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-30T06:38:15.808Z",
-      "listedAt": "2026-12-02T00:35:44.303Z"
+      "listedAt": null
     },
     {
       "code": "HUKD10",
@@ -48,6 +48,27 @@
       "listedAt": null,
       "verified": true,
       "lastWorkedAt": "2026-11-24T05:12:45.611Z"
+    },
+    {
+      "code": "CYBER15",
+      "description": "Enjoy an extra 15% off everything when you use this Yumi voucher code",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": "2026-12-07T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/yumidirect.co.uk",
+      "addedAt": "2026-12-06T15:08:30.897Z",
+      "lastSeen": "2026-12-06T15:08:30.897Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-06T15:08:30.897Z"
     }
   ]
 }

@@ -356,28 +356,6 @@
       "listedAt": null
     },
     {
-      "code": "CALDEAL",
-      "description": "30% off",
-      "type": "percentage",
-      "value": 30,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji"
-      ],
-      "url": "https://snapfish.knoji.com/",
-      "addedAt": "2026-09-25T10:47:14.050Z",
-      "lastSeen": "2026-11-06T13:48:54.663Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": true,
-      "listedAt": null
-    },
-    {
       "code": "APP30",
       "description": "30% off",
       "type": "percentage",
@@ -863,28 +841,6 @@
       "url": "https://snapfish.knoji.com/",
       "addedAt": "2026-11-06T13:48:54.663Z",
       "lastSeen": "2026-11-10T14:12:41.909Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
-      "listedAt": null
-    },
-    {
-      "code": "JOINPIX",
-      "description": "",
-      "type": "unknown",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji"
-      ],
-      "url": "https://snapfish.knoji.com/",
-      "addedAt": "2026-11-06T13:48:54.663Z",
-      "lastSeen": "2026-11-06T13:48:54.663Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -1527,7 +1483,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-20T08:54:24.356Z",
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": null
     },
     {
       "code": "CS1126",
@@ -1853,11 +1809,12 @@
       "expiry": "2026-12-04T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "savoo"
       ],
       "url": "https://www.hotukdeals.com/vouchers/snapfish.co.uk",
       "addedAt": "2026-11-28T14:54:58.517Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-06T15:08:30.897Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -1865,7 +1822,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-27T06:43:00.039Z",
-      "listedAt": null
+      "listedAt": "2026-12-06T15:08:30.897Z"
     },
     {
       "code": "BOOK1126",
@@ -1886,7 +1843,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": null
     },
     {
       "code": "CNV1126",
@@ -1907,7 +1864,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": null
     },
     {
       "code": "CSALE26",
@@ -1928,7 +1885,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": null
     },
     {
       "code": "PB1126",
@@ -1949,7 +1906,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": null
     },
     {
       "code": "PTX26",
@@ -2098,11 +2055,12 @@
       "expiry": "2026-12-06T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "savoo"
       ],
       "url": "https://www.hotukdeals.com/vouchers/snapfish.co.uk",
       "addedAt": "2026-12-05T15:03:02.714Z",
-      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-06T15:08:30.897Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -2110,7 +2068,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-04T11:41:54.438Z",
-      "listedAt": "2026-12-05T15:03:02.714Z"
+      "listedAt": "2026-12-06T15:08:30.897Z"
     },
     {
       "code": "CLX26",
@@ -2203,6 +2161,69 @@
       "verified": true,
       "lastWorkedAt": "2026-12-02T08:21:33.515Z",
       "listedAt": "2026-12-05T15:03:02.714Z"
+    },
+    {
+      "code": "DAY226",
+      "description": "55% off Mugs & Drinkware at Snapfish",
+      "type": "percentage",
+      "value": 55,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/snapfish-discount-codes",
+      "addedAt": "2026-12-06T15:08:30.897Z",
+      "lastSeen": "2026-12-06T15:08:30.897Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-06T15:08:30.897Z"
+    },
+    {
+      "code": "DAY126",
+      "description": "55% off Calendars at Snapfish",
+      "type": "percentage",
+      "value": 55,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/snapfish-discount-codes",
+      "addedAt": "2026-12-06T15:08:30.897Z",
+      "lastSeen": "2026-12-06T15:08:30.897Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-06T15:08:30.897Z"
+    },
+    {
+      "code": "BFP26",
+      "description": "Cyber Deal: 70% off 6x4\" Prints at Snapfish",
+      "type": "percentage",
+      "value": 70,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/snapfish-discount-codes",
+      "addedAt": "2026-12-06T15:08:30.897Z",
+      "lastSeen": "2026-12-06T15:08:30.897Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-06T15:08:30.897Z"
     }
   ]
 }

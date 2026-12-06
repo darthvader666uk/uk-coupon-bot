@@ -508,7 +508,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-14T12:52:43.546Z"
+      "listedAt": null
     },
     {
       "code": "NEW10",
@@ -663,6 +663,27 @@
       },
       "verified": false,
       "listedAt": "2026-11-24T16:33:07.720Z"
+    },
+    {
+      "code": "BF10",
+      "description": "10% off Black Friday Deals at Spa Seekers",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/spa-seekers-discount-codes",
+      "addedAt": "2026-12-06T15:08:30.897Z",
+      "lastSeen": "2026-12-06T15:08:30.897Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-06T15:08:30.897Z"
     }
   ]
 }

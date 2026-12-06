@@ -1276,7 +1276,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": null
     },
     {
       "code": "42SF",
@@ -1297,7 +1297,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": null
     },
     {
       "code": "TY62",
@@ -1405,7 +1405,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-26T19:44:06.653Z",
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": null
     },
     {
       "code": "5P2V",
@@ -1420,13 +1420,13 @@
       ],
       "url": "https://www.savoo.co.uk/brands/lands-end-discount-codes",
       "addedAt": "2026-11-28T14:54:58.517Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-06T15:08:30.897Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-12-06T15:08:30.897Z"
     },
     {
       "code": "N2S6",
@@ -1460,11 +1460,12 @@
       "expiry": "2026-11-30T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "savoo"
       ],
       "url": "https://www.hotukdeals.com/vouchers/landsend.co.uk",
       "addedAt": "2026-11-30T17:43:12.233Z",
-      "lastSeen": "2026-11-30T17:43:12.233Z",
+      "lastSeen": "2026-12-06T15:08:30.897Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -1472,7 +1473,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-30T02:38:35.944Z",
-      "listedAt": null
+      "listedAt": "2026-12-06T15:08:30.897Z"
     },
     {
       "code": "HD30",
@@ -1494,6 +1495,48 @@
         "lastTested": null
       },
       "listedAt": "2026-12-04T06:44:57.759Z"
+    },
+    {
+      "code": "4G7S",
+      "description": "Black Friday Sale: 40% off Flannel at Lands' End",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/lands-end-discount-codes",
+      "addedAt": "2026-12-06T15:08:30.897Z",
+      "lastSeen": "2026-12-06T15:08:30.897Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-06T15:08:30.897Z"
+    },
+    {
+      "code": "6T3W",
+      "description": "Black Friday Sale: 40% off Fleece plus 30% off all New Arrival at Lands' End",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/lands-end-discount-codes",
+      "addedAt": "2026-12-06T15:08:30.897Z",
+      "lastSeen": "2026-12-06T15:08:30.897Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-06T15:08:30.897Z"
     }
   ]
 }

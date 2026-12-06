@@ -506,6 +506,27 @@
       },
       "verified": false,
       "listedAt": "2026-11-25T16:23:21.938Z"
+    },
+    {
+      "code": "10AFFNOV",
+      "description": "Exclusive £10 off orders over £100 at Govee",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": 100,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/govee-discount-codes",
+      "addedAt": "2026-12-06T15:08:30.897Z",
+      "lastSeen": "2026-12-06T15:08:30.897Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-06T15:08:30.897Z"
     }
   ]
 }

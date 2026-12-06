@@ -178,6 +178,52 @@
       "verified": true,
       "lastWorkedAt": "2026-11-27T18:30:14.190Z",
       "listedAt": null
+    },
+    {
+      "code": "HUKDBFB100OFF1000DEC",
+      "description": "Save £100 when you spend £1,000 using our exclusive coupon",
+      "type": "fixed",
+      "value": 100,
+      "minSpend": 1,
+      "expiry": "2026-12-08T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/bensonsforbeds.co.uk",
+      "addedAt": "2026-12-06T15:08:30.897Z",
+      "lastSeen": "2026-12-06T15:08:30.897Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-02T10:59:21.654Z",
+      "listedAt": "2026-12-06T15:08:30.897Z"
+    },
+    {
+      "code": "HUKDBFB5DEC",
+      "description": "Take 5% off your next order with this exclusive code",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": "2026-12-08T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/bensonsforbeds.co.uk",
+      "addedAt": "2026-12-06T15:08:30.897Z",
+      "lastSeen": "2026-12-06T15:08:30.897Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-02T10:56:24.456Z",
+      "listedAt": "2026-12-06T15:08:30.897Z"
     }
   ]
 }

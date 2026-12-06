@@ -4,28 +4,6 @@
   "category": "general",
   "codes": [
     {
-      "code": "GO2ATT",
-      "description": "25% off",
-      "type": "percentage",
-      "value": 25,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji"
-      ],
-      "url": "https://fanatics.knoji.com/",
-      "addedAt": "2026-09-15T10:50:48.606Z",
-      "lastSeen": "2026-11-06T13:48:54.663Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": true,
-      "listedAt": null
-    },
-    {
       "code": "FOXONE",
       "description": "25% off",
       "type": "percentage",
@@ -312,28 +290,6 @@
       "listedAt": "2026-11-20T14:44:37.428Z"
     },
     {
-      "code": "49SHIP",
-      "description": "Free Shipping",
-      "type": "free_shipping",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji"
-      ],
-      "url": "https://fanatics.knoji.com/",
-      "addedAt": "2026-10-19T11:44:11.574Z",
-      "lastSeen": "2026-11-06T13:48:54.663Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": true,
-      "listedAt": null
-    },
-    {
       "code": "GOALPOST",
       "description": "25% off",
       "type": "percentage",
@@ -464,28 +420,6 @@
       },
       "verified": false,
       "listedAt": "2026-11-20T14:44:37.428Z"
-    },
-    {
-      "code": "SHIP99",
-      "description": "",
-      "type": "unknown",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji"
-      ],
-      "url": "https://fanatics.knoji.com/",
-      "addedAt": "2026-10-24T16:19:46.607Z",
-      "lastSeen": "2026-11-06T13:48:54.663Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
-      "listedAt": null
     },
     {
       "code": "DFBAFF35",
@@ -900,7 +834,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-29T14:59:08.832Z"
+      "listedAt": null
     },
     {
       "code": "FAN39",
@@ -936,13 +870,34 @@
       ],
       "url": "https://www.savoo.co.uk/brands/fanatics-discount-codes",
       "addedAt": "2026-11-29T14:59:08.832Z",
-      "lastSeen": "2026-11-29T14:59:08.832Z",
+      "lastSeen": "2026-12-06T15:08:30.897Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-29T14:59:08.832Z"
+      "listedAt": "2026-12-06T15:08:30.897Z"
+    },
+    {
+      "code": "CYBERMONDAY",
+      "description": "Black Friday/Cyber Monday: Up to 60% off Selected orders plus An Extra 15% Off Clearance at Fanatics",
+      "type": "percentage",
+      "value": 60,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/fanatics-discount-codes",
+      "addedAt": "2026-12-06T15:08:30.897Z",
+      "lastSeen": "2026-12-06T15:08:30.897Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-06T15:08:30.897Z"
     }
   ]
 }
