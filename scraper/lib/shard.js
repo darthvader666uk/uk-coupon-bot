@@ -110,3 +110,15 @@ export function writeShards(dataDir, database) {
     codes: index.meta.totalCodes,
   };
 }
+
+/**
+ * The aggregate database as text, one store per line. Pretty-printing put
+ * ~29MB of whitespace into a file heading for GitHub's 100MB push limit, while
+ * fully minified would make every change one giant line in a diff.
+ */
+export function serialiseDatabase(database) {
+  const { stores = {}, ...rest } = database;
+  const head = JSON.stringify(rest).slice(0, -1);
+  const lines = Object.entries(stores).map(([k, v]) => `${JSON.stringify(k)}:${JSON.stringify(v)}`);
+  return `${head}${head.length > 1 ? "," : ""}\n"stores":{\n${lines.join(",\n")}\n}}\n`;
+}

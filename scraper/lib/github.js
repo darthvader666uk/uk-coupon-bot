@@ -4,6 +4,7 @@
  */
 import { readFileSync, existsSync } from "fs";
 import { fileURLToPath } from "url";
+import { serialiseDatabase } from "./shard.js";
 
 const API_BASE = "https://api.github.com";
 
@@ -48,10 +49,9 @@ export async function readJSON() {
 
   const res = await fetch(url, { headers });
   if (!res.ok) {
-    if (res.status === 404) {
-      console.log("[GitHub] JSON file not found, starting fresh");
-      return { json: { meta: { lastUpdated: new Date().toISOString(), totalCodes: 0, version: "1.0", sources: [] }, stores: {} }, sha: null };
-    }
+    // A 404 used to mean "start fresh", which wiped the database whenever the
+    // path or branch was wrong. Throw instead: index.js falls back to the local
+    // file, and --fresh is the deliberate way to start empty.
     throw new Error(`GitHub read failed: ${res.status} ${res.statusText}`);
   }
 
@@ -106,7 +106,7 @@ export async function writeJSON(jsonData, commitMessage) {
 
   const repo = getRepo();
   const branch = getBranch();
-  const content = JSON.stringify(jsonData, null, 2);
+  const content = serialiseDatabase(jsonData);
 
   // Metadata-only SHA lookup. Parsing the whole file just to learn its SHA
   // meant a file too large to parse produced sha=null and a 422.

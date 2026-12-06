@@ -75,7 +75,9 @@ export function extractVouchers(html, slug) {
   // Flight data is a JS string: its quotes arrive escaped.
   const text = html.replace(/\\"/g, '"');
   const from = text.indexOf('"RlpListing2Offers"');
-  if (from < 0) return [];
+  // null, not []: a page without the listing (layout change, interstitial)
+  // must not count as "checked, no codes", or every stored code is judged gone.
+  if (from < 0) return null;
   const next = text.indexOf('"Rlp', from + 20);
   const block = text.slice(from, next > 0 ? next : undefined);
 
@@ -176,8 +178,13 @@ export async function scrape(slugs = null) {
       anySuccess = true;
       consecutiveFailures = 0;
       if (!html) continue;
+      const vouchers = extractVouchers(html, slug);
+      if (!vouchers) {
+        errors.push(`${slug}: no voucher listing on page`);
+        continue;
+      }
       checked.push(domain);
-      const found = extractVouchers(html, slug).map((v) => toEntry(v, domain, slug)).filter(Boolean);
+      const found = vouchers.map((v) => toEntry(v, domain, slug)).filter(Boolean);
       entries.push(...found);
       if (found.length) console.log(`[HUKD] ${slug}: ${found.length} codes -> ${domain}`);
     } catch (err) {

@@ -35,7 +35,7 @@ import { mergeCodes, pruneStaleCodes, pruneExpiredCodes, normalizeCode, removeCo
 import { canonicalDomain } from "./lib/stores.js";
 import { isEmptyScrape, hasCollapsed } from "./lib/guards.js";
 import { loadDeadCodes, saveDeadCodes, addDeadCode, isDeadCode, pruneDeadCodes, purgeDeadFromStores } from "./lib/deadcodes.js";
-import { writeShards } from "./lib/shard.js";
+import { writeShards, serialiseDatabase } from "./lib/shard.js";
 import { logRun } from "./lib/logger.js";
 import { readJSON, writeJSON, pushFiles, fetchFailedCodeIssues, fetchStoreRequestIssues, closeIssue } from "./lib/github.js";
 
@@ -94,17 +94,25 @@ async function main() {
       console.log(`  ⚠ Could not load existing data: ${err.message}`);
       // Never start from an empty database while a populated local file exists
       // — the run would end by writing its handful of fresh codes over the lot.
+      // Starting empty here would also switch off the collapse guard (it has
+      // nothing to compare against), so the run would save only tonight's
+      // codes and writeShards would delete every other store file. Stop.
       try {
         database = JSON.parse(readFileSync(LOCAL_JSON, "utf8"));
         const recovered = Object.values(database.stores || {}).reduce((n, s) => n + (s.codes?.length || 0), 0);
         console.log(`  ↩ Fell back to local file (${recovered} codes)`);
-      } catch {
-        database = { meta: { lastUpdated: new Date().toISOString(), totalCodes: 0, version: "1.0", sources: [] }, stores: {} };
+      } catch (localErr) {
+        console.error(`\n🛑 Could not load the database (${localErr.message}). Nothing saved. Use --fresh to rebuild from empty.`);
+        process.exit(1);
       }
     }
   }
 
   if (!database || typeof database !== "object" || !database.stores) {
+    if (!fresh) {
+      console.error("\n🛑 Loaded database has no stores. Nothing saved. Use --fresh to rebuild from empty.");
+      process.exit(1);
+    }
     database = { meta: { lastUpdated: new Date().toISOString(), totalCodes: 0, version: "1.0", sources: [] }, stores: {} };
   }
   database.meta = database.meta || { version: "1.0", sources: [] };
@@ -128,7 +136,7 @@ async function main() {
     saveDeadCodes(DEAD_CODES_JSON, deadCodes);
     database.meta.lastUpdated = new Date().toISOString();
     database.meta.totalCodes = Object.values(database.stores).reduce((sum, s) => sum + s.codes.length, 0);
-    writeFileSync(LOCAL_JSON, JSON.stringify(database, null, 2));
+    writeFileSync(LOCAL_JSON, serialiseDatabase(database));
     console.log(`  ✅ Removed: ${removed} code(s) from ${matchedDomains.length ? matchedDomains.join(", ") : "no stores"}`);
     console.log(`  📈 Total codes in database: ${database.meta.totalCodes}`);
     if (process.env.GITHUB_TOKEN) {
@@ -353,7 +361,7 @@ async function main() {
     return;
   }
 
-  writeFileSync(LOCAL_JSON, JSON.stringify(database, null, 2));
+  writeFileSync(LOCAL_JSON, serialiseDatabase(database));
   console.log(`💾 Saved to ${LOCAL_JSON}`);
 
   saveDeadCodes(DEAD_CODES_JSON, deadCodes);
@@ -373,7 +381,7 @@ async function main() {
       // Push the shards, not just the aggregate — the userscript reads the
       // shards, so pushing the aggregate alone would leave them stale.
       const files = [
-        { path: "data/uk-coupons.json", content: JSON.stringify(database, null, 2) },
+        { path: "data/uk-coupons.json", content: serialiseDatabase(database) },
         { path: "data/dead-codes.json", content: readFileSync(DEAD_CODES_JSON, "utf8") },
         ...shards.changedPaths.map((p) => ({
           path: p,

@@ -24,12 +24,10 @@ function keyFor(code, storeDomain) {
 
 export function loadDeadCodes(path) {
   if (!existsSync(path)) return { meta: { version: 1 }, codes: {} };
-  try {
-    const parsed = JSON.parse(readFileSync(path, "utf8"));
-    return { meta: parsed.meta || { version: 1 }, codes: parsed.codes || {} };
-  } catch {
-    return { meta: { version: 1 }, codes: {} };
-  }
+  // No catch: a damaged file used to come back empty and was then saved over
+  // the real one, so every reported code returned on the next scrape.
+  const parsed = JSON.parse(readFileSync(path, "utf8"));
+  return { meta: parsed.meta || { version: 1 }, codes: parsed.codes || {} };
 }
 
 export function saveDeadCodes(path, deadCodes) {

@@ -589,16 +589,21 @@ export function sanitizeStores(stores) {
 /**
  * Remove codes older than maxAgeDays that haven't been seen recently
  */
-export function pruneStaleCodes(stores, maxAgeDays = 90) {
+export function pruneStaleCodes(stores, maxAgeDays = 90, manualMaxAgeDays = 90) {
   const cutoff = new Date();
   cutoff.setDate(cutoff.getDate() - maxAgeDays);
+  // Hand-added codes are never re-seen by a scraper, so the scraper cutoff
+  // would delete them after 30 days.
+  const manualCutoff = new Date();
+  manualCutoff.setDate(manualCutoff.getDate() - manualMaxAgeDays);
   let pruned = 0;
 
   for (const domain of Object.keys(stores)) {
     const before = stores[domain].codes.length;
     stores[domain].codes = stores[domain].codes.filter((c) => {
       const lastSeen = new Date(c.lastSeen || c.addedAt);
-      return lastSeen > cutoff;
+      const manualOnly = (c.sources || [c.source]).every((s) => s === "manual");
+      return lastSeen > (manualOnly ? manualCutoff : cutoff);
     });
     pruned += before - stores[domain].codes.length;
 
