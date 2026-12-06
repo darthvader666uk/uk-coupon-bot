@@ -325,11 +325,17 @@ console.log("\nThumbs-down reports with a token");
   check("files the issue through the API", posted.length === 1 && posted[0].url.endsWith("/issues")
     && posted[0].data.labels[0] === "failed-code" && posted[0].data.title.startsWith("❌ Code failed: "), JSON.stringify(posted));
   check("no GitHub page opened", !(await page.evaluate(() => window.__ukcpOpened)));
+  // A quick second 👎 lands on the next code after the re-sort: ignored.
+  await page.locator('.ukcp-item .ukcp-vote[data-vote="down"]').first().click();
+  await page.waitForTimeout(100);
+  check("a double-click does not report a second code", (await page.evaluate(() => window.__ukcpPosted || [])).length === 1);
   // Clearing the vote and thumbing down again must not file a second report.
   const code = /Code failed: (\S+) @/.exec(posted[0]?.data.title || "")?.[1];
   const item = () => page.locator(".ukcp-item", { has: page.locator(".ukcp-code", { hasText: code }) }).first();
+  // Waits clear the 600ms double-click guard, so these clicks really land.
+  await page.waitForTimeout(700);
   await item().locator('.ukcp-vote[data-vote="down"]').click();
-  await page.waitForTimeout(100);
+  await page.waitForTimeout(700);
   await item().locator('.ukcp-vote[data-vote="down"]').click();
   await page.waitForTimeout(100);
   check("the same code is reported once", (await page.evaluate(() => window.__ukcpPosted || [])).length === 1);

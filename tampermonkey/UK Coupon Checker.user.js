@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         UK Coupon Checker
 // @namespace    https://github.com/darthvader666uk/uk-coupon-bot
-// @version      2.6.0
+// @version      2.6.1
 // @description  Shows available UK coupon codes for the current store. Copies a code and fills the promo box for you — you press Apply.
 // @updateURL    https://raw.githubusercontent.com/darthvader666uk/uk-coupon-bot/main/tampermonkey/UK%20Coupon%20Checker.user.js
 // @downloadURL  https://raw.githubusercontent.com/darthvader666uk/uk-coupon-bot/main/tampermonkey/UK%20Coupon%20Checker.user.js
@@ -79,7 +79,8 @@
   function escapeHtml(str) {
     const div = document.createElement("div");
     div.textContent = str == null ? "" : String(str);
-    return div.innerHTML;
+    // innerHTML escapes & < > only, and this also goes into title="…".
+    return div.innerHTML.replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
 
   function daysAgo(dateString) {
@@ -247,6 +248,16 @@
    */
   function fetchJSON(url, { cacheKey, timeKey, ttl, force }) {
     return new Promise((resolve, reject) => {
+      // On a failed fetch, old data beats no panel at all.
+      const fail = (err) => {
+        const stale = cacheKey ? GM_getValue(cacheKey, null) : null;
+        if (!stale) return reject(err);
+        try {
+          resolve(typeof stale === "string" ? JSON.parse(stale) : stale);
+        } catch {
+          reject(err);
+        }
+      };
       if (!force && cacheKey) {
         const cached = GM_getValue(cacheKey, null);
         const cachedAt = GM_getValue(timeKey, 0);
@@ -263,9 +274,10 @@
       GM_xmlhttpRequest({
         method: "GET",
         url,
+        timeout: 15000,
         onload: (res) => {
           if (res.status !== 200) {
-            reject(new Error(`HTTP ${res.status}`));
+            fail(new Error(`HTTP ${res.status}`));
             return;
           }
           try {
@@ -276,10 +288,11 @@
             }
             resolve(data);
           } catch {
-            reject(new Error("Invalid JSON"));
+            fail(new Error("Invalid JSON"));
           }
         },
-        onerror: () => reject(new Error("Network error")),
+        onerror: () => fail(new Error("Network error")),
+        ontimeout: () => fail(new Error("Timed out")),
       });
     });
   }
@@ -578,10 +591,12 @@
     }
   }
 
+  const reportsInFlight = new Set();
+
   function reportFailedCode(code) {
     const reported = readObject(REPORTED_KEY);
     const key = `${state.domain}::${code}`;
-    if (reported[key]) {
+    if (reported[key] || reportsInFlight.has(key)) {
       setStatus(`"${code}" was already reported. It goes on the next nightly run.`);
       return;
     }
@@ -607,6 +622,7 @@
       openPage();
       return;
     }
+    reportsInFlight.add(key);
     GM_xmlhttpRequest({
       method: "POST",
       url: `https://api.github.com/repos/${REPO}/issues`,
@@ -617,15 +633,20 @@
       },
       data: JSON.stringify({ title, body, labels: ["failed-code"] }),
       onload: (res) => {
+        reportsInFlight.delete(key);
         if (res.status === 201) {
           GM_setValue(REPORTED_KEY, { ...readObject(REPORTED_KEY), [key]: new Date().toISOString() });
           setStatus(`"${code}" reported. It's removed on the next nightly run.`, true);
+        } else if ([401, 403, 429].includes(res.status)) {
+          // Bad token or rate limit: a tab per click would not help.
+          setStatus(`Report failed (HTTP ${res.status}): check the GitHub token, or wait a minute and try again.`);
         } else {
           setStatus(`Report failed (HTTP ${res.status}), opening GitHub instead.`);
           openPage();
         }
       },
       onerror: () => {
+        reportsInFlight.delete(key);
         setStatus("Report failed, opening GitHub instead.");
         openPage();
       },
@@ -813,6 +834,10 @@
   }
 
   function handleVote(codeObj, vote) {
+    // After a 👎 the list re-sorts and the next code slides under the same
+    // button, so a double-click would report two codes. Ignore a second 👎
+    // that quickly.
+    if (vote === "down" && Date.now() < (state.downLockUntil || 0)) return;
     const current = getVote(state.domain, codeObj.code);
     const next = current === vote ? null : vote;
     setVote(state.domain, codeObj.code, next);
@@ -823,6 +848,7 @@
     renderList();
 
     if (next === "down") {
+      state.downLockUntil = Date.now() + 600;
       // A thumbs-down is the report: one click, not two.
       setStatus(`"${codeObj.code}" moved to the bottom, reporting it…`);
       reportFailedCode(codeObj.code);
