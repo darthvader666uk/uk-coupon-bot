@@ -77,11 +77,12 @@
       "expiry": "2026-11-25T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://www.hotukdeals.com/vouchers/webuyanyphone.com",
       "addedAt": "2026-11-25T16:23:21.938Z",
-      "lastSeen": "2026-11-25T16:23:21.938Z",
+      "lastSeen": "2026-12-07T23:35:33.768Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -89,7 +90,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-24T04:27:32.875Z",
-      "listedAt": null
+      "listedAt": "2026-12-07T23:35:33.768Z"
     },
     {
       "code": "CM10",
@@ -113,6 +114,69 @@
       "verified": true,
       "lastWorkedAt": "2026-12-07T11:03:58.994Z",
       "listedAt": "2026-12-07T17:48:53.471Z"
+    },
+    {
+      "code": "CRYSTAL5",
+      "description": "Save on Sell My Phone at We Buy Any Phone with code CRYSTAL5.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/webuyanyphone.com",
+      "addedAt": "2026-12-07T23:35:33.768Z",
+      "lastSeen": "2026-12-07T23:35:33.768Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-07T23:35:33.768Z"
+    },
+    {
+      "code": "UPGRADE10",
+      "description": "Use code UPGRADE10 to save on Sell Phone at We Buy Any Phone.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/webuyanyphone.com",
+      "addedAt": "2026-12-07T23:35:33.768Z",
+      "lastSeen": "2026-12-07T23:35:33.768Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-07T23:35:33.768Z"
+    },
+    {
+      "code": "XTRA5",
+      "description": "Use code XTRA5 to save on your order at We Buy Any Phone.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/webuyanyphone.com",
+      "addedAt": "2026-12-07T23:35:33.768Z",
+      "lastSeen": "2026-12-07T23:35:33.768Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-07T23:35:33.768Z"
     }
   ]
 }
