@@ -289,7 +289,7 @@
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-30T17:43:12.233Z"
+      "listedAt": "2026-11-23T16:49:22.916Z"
     },
     {
       "code": "SCENT10",
@@ -312,7 +312,7 @@
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-30T17:43:12.233Z"
+      "listedAt": "2026-11-23T16:49:22.916Z"
     },
     {
       "code": "BONUS12",
@@ -429,29 +429,6 @@
       "listedAt": null
     },
     {
-      "code": "GBP9",
-      "description": "£9 off orders over £69 at Parfumdreams",
-      "type": "fixed",
-      "value": 9,
-      "minSpend": 69,
-      "expiry": null,
-      "source": "savoo",
-      "sources": [
-        "savoo",
-        "knoji"
-      ],
-      "url": "https://www.savoo.co.uk/brands/parfumdreams-discount-codes",
-      "addedAt": "2026-11-02T14:17:38.953Z",
-      "lastSeen": "2026-11-07T12:22:06.183Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": true,
-      "listedAt": null
-    },
-    {
       "code": "COZY11",
       "description": "11% off",
       "type": "percentage",
@@ -472,28 +449,6 @@
         "lastTested": null
       },
       "verified": true,
-      "listedAt": null
-    },
-    {
-      "code": "BTMV20",
-      "description": "",
-      "type": "unknown",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji"
-      ],
-      "url": "https://parfumdreams.knoji.com/",
-      "addedAt": "2026-11-07T12:22:06.183Z",
-      "lastSeen": "2026-11-07T12:22:06.183Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
       "listedAt": null
     },
     {
@@ -874,7 +829,7 @@
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-30T17:43:12.233Z"
+      "listedAt": "2026-11-23T16:49:22.916Z"
     },
     {
       "code": "TSPECD5",
@@ -961,7 +916,49 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-30T17:43:12.233Z"
+      "listedAt": null
+    },
+    {
+      "code": "FESTIVE12",
+      "description": "Advent Weekend Special: Save on Almost Everything at Parfumdreams",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/parfumdreams-discount-codes",
+      "addedAt": "2026-12-07T17:48:53.471Z",
+      "lastSeen": "2026-12-07T17:48:53.471Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-07T17:48:53.471Z"
+    },
+    {
+      "code": "GIFT2026",
+      "description": "£5 off orders over £40 at Parfumdreams",
+      "type": "fixed",
+      "value": 5,
+      "minSpend": 40,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/parfumdreams-discount-codes",
+      "addedAt": "2026-12-07T17:48:53.471Z",
+      "lastSeen": "2026-12-07T17:48:53.471Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-07T17:48:53.471Z"
     }
   ]
 }

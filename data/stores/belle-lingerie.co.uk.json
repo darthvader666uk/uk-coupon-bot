@@ -65,6 +65,29 @@
         "lastTested": null
       },
       "listedAt": "2026-12-05T18:45:05.796Z"
+    },
+    {
+      "code": "PREMIUM25",
+      "description": "Claim an extra £25 off Prima Donna Marie Jo Empreinte orders over £250",
+      "type": "fixed",
+      "value": 25,
+      "minSpend": 250,
+      "expiry": "2026-12-14T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/belle-lingerie.co.uk",
+      "addedAt": "2026-12-07T17:48:53.471Z",
+      "lastSeen": "2026-12-07T17:48:53.471Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-07T06:32:41.707Z",
+      "listedAt": "2026-12-07T17:48:53.471Z"
     }
   ]
 }

@@ -120,17 +120,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "caramel"
       ],
       "url": "https://www.wethrift.com/codes/routledge.com",
       "addedAt": "2026-12-04T18:43:07.773Z",
-      "lastSeen": "2026-12-04T18:43:07.773Z",
+      "lastSeen": "2026-12-07T17:48:53.471Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-04T18:43:07.773Z"
+      "listedAt": "2026-12-07T17:48:53.471Z"
     },
     {
       "code": "25PARMESAN",
@@ -404,6 +405,69 @@
         "lastTested": null
       },
       "listedAt": "2026-12-04T18:43:07.773Z"
+    },
+    {
+      "code": "AFFJAN265",
+      "description": "25% Off Storewide, Excludes: Books and Ebooks at Routledge",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/routledge.com",
+      "addedAt": "2026-12-07T17:48:53.471Z",
+      "lastSeen": "2026-12-07T17:48:53.471Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-07T17:48:53.471Z"
+    },
+    {
+      "code": "SIGNUP23",
+      "description": "routledge.com coupon",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/routledge.com",
+      "addedAt": "2026-12-07T17:48:53.471Z",
+      "lastSeen": "2026-12-07T17:48:53.471Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-07T17:48:53.471Z"
+    },
+    {
+      "code": "DGBWELCOME20",
+      "description": "routledge.com coupon",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/routledge.com",
+      "addedAt": "2026-12-07T17:48:53.471Z",
+      "lastSeen": "2026-12-07T17:48:53.471Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-07T17:48:53.471Z"
     }
   ]
 }

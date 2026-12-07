@@ -632,6 +632,29 @@
         "lastTested": null
       },
       "listedAt": "2026-12-05T18:45:05.796Z"
+    },
+    {
+      "code": "DEC15",
+      "description": "Spend £150 and get 15% off when you apply this discount code",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": 150,
+      "expiry": "2026-12-16T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/atkinandthyme.co.uk",
+      "addedAt": "2026-12-07T17:48:53.471Z",
+      "lastSeen": "2026-12-07T17:48:53.471Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-07T13:24:22.910Z",
+      "listedAt": "2026-12-07T17:48:53.471Z"
     }
   ]
 }

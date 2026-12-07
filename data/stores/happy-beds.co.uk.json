@@ -22,7 +22,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": null
     },
     {
       "code": "SOCIAL5",
@@ -89,7 +89,7 @@
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-11-24T16:33:07.720Z"
     },
     {
       "code": "MATTRESS10",
@@ -258,13 +258,13 @@
       ],
       "url": "https://www.savoo.co.uk/brands/happy-beds-discount-codes",
       "addedAt": "2026-10-22T10:44:37.881Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-07T17:48:53.471Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-12-07T17:48:53.471Z"
     },
     {
       "code": "FEB10",
@@ -375,7 +375,7 @@
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-11-24T16:33:07.720Z"
     },
     {
       "code": "TENOFF",
@@ -529,7 +529,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z",
+      "listedAt": "2026-11-24T16:33:07.720Z",
       "verified": false
     },
     {
@@ -553,6 +553,48 @@
       },
       "verified": true,
       "listedAt": "2026-11-24T16:33:07.720Z"
+    },
+    {
+      "code": "CYBER15",
+      "description": "Cyber Monday: 15% off Selected Lines at Happy Beds",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/happy-beds-discount-codes",
+      "addedAt": "2026-12-07T17:48:53.471Z",
+      "lastSeen": "2026-12-07T17:48:53.471Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-07T17:48:53.471Z"
+    },
+    {
+      "code": "BF15",
+      "description": "Black Friday: Extra 15% off Selected Mattresses at Happy Beds",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/happy-beds-discount-codes",
+      "addedAt": "2026-12-07T17:48:53.471Z",
+      "lastSeen": "2026-12-07T17:48:53.471Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-07T17:48:53.471Z"
     }
   ]
 }
