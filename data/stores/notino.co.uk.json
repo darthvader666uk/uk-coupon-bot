@@ -155,7 +155,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-05T16:54:29.673Z"
+      "listedAt": null
     },
     {
       "code": "WOMANDAY",
@@ -320,18 +320,19 @@
       "source": "caramel",
       "sources": [
         "caramel",
-        "knoji"
+        "knoji",
+        "coupert"
       ],
       "url": "https://grabcaramel.com/coupons/notino.co.uk",
       "addedAt": "2026-10-21T10:58:47.715Z",
-      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-07T21:22:47.788Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-25T16:23:21.938Z"
+      "listedAt": "2026-12-07T21:22:47.788Z"
     },
     {
       "code": "NICHE15",
@@ -421,7 +422,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-05T16:54:29.673Z"
+      "listedAt": "2026-11-25T07:26:47.666Z"
     },
     {
       "code": "SHOPPINGDAYS",
@@ -443,7 +444,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-05T16:54:29.673Z"
+      "listedAt": null
     },
     {
       "code": "EB13XB-CQJ",
@@ -734,7 +735,7 @@
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-12-05T16:54:29.673Z"
+      "listedAt": "2026-11-25T16:23:21.938Z"
     },
     {
       "code": "15NICHE",
@@ -1881,7 +1882,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-05T16:54:29.673Z"
+      "listedAt": null
     },
     {
       "code": "FACE15",
@@ -1902,7 +1903,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-05T16:54:29.673Z"
+      "listedAt": null
     },
     {
       "code": "GEO0004",
@@ -1917,13 +1918,13 @@
       ],
       "url": "https://uk.coupert.com/promo-code/notino-uk",
       "addedAt": "2026-12-05T16:54:29.673Z",
-      "lastSeen": "2026-12-05T16:54:29.673Z",
+      "lastSeen": "2026-12-07T21:22:47.788Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-05T16:54:29.673Z"
+      "listedAt": "2026-12-07T21:22:47.788Z"
     },
     {
       "code": "GIO0045",
@@ -1944,7 +1945,49 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-05T16:54:29.673Z"
+      "listedAt": null
+    },
+    {
+      "code": "CHRISTMAS",
+      "description": "15% Off – Save Instantly on Every Order",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/notino-uk",
+      "addedAt": "2026-12-07T21:22:47.788Z",
+      "lastSeen": "2026-12-07T21:22:47.788Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-07T21:22:47.788Z"
+    },
+    {
+      "code": "SCW2404",
+      "description": "Take £2.80 off using Notino Promo Code",
+      "type": "fixed",
+      "value": 2.8,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/notino-uk",
+      "addedAt": "2026-12-07T21:22:47.788Z",
+      "lastSeen": "2026-12-07T21:22:47.788Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-07T21:22:47.788Z"
     }
   ]
 }
