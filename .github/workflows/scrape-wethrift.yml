@@ -1,7 +1,7 @@
 name: Scrape Wethrift (self-hosted)
 
 # Wethrift answers plain requests with 403, so like Coupert it needs a headful
-# browser, and runs on the same self-hosted WSL runner (see
+# browser, and runs on the same self-hosted NAS runner (see
 # scrape-coupert.yml for how that runner is set up). A separate workflow so a
 # blocked Wethrift run can't hold up or fail the Coupert one.
 
@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   wethrift:
-    runs-on: [self-hosted, wsl]
+    runs-on: [self-hosted, nas]
     # The scraper stops starting stores at 55 minutes (RUN_DEADLINE_MS in
     # sources/wethrift.js), which leaves room to merge, shard and push.
     timeout-minutes: 75

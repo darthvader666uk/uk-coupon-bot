@@ -9,13 +9,13 @@ name: Scrape Coupert (self-hosted)
 # a job that needs a self-hosted runner sits queued indefinitely when the
 # machine is off, which would hold up the merge job in the main run.
 #
-# The runner is a Linux one, inside WSL on the same machine, registered with
-# the label `wsl` and managed by the systemd *user* unit
-# `github-runner-uk-coupon-bot.service` (see ~/actions-runner). It was moved
-# there from a Windows registration on 2026-09-10: installing the Windows
-# runner as a service puts it in Session 0, which has no desktop, and the
-# scrape needs a headful browser. WSL shares the host's residential IP, so
-# Cloudflare still lets it through.
+# The runner is a Docker container on the NAS (always on, same home
+# connection), registered as `nas` with the label `nas`. Its Dockerfile and
+# compose file live in ~/NAS/uk-coupon-runner (D:\uk-coupon-runner on the
+# NAS). Moved there from WSL on deathstar on 2026-12-07, because that only
+# ran while the PC was on and runs died whenever it was shut down. It uses
+# the normal Docker network, never the VPN, so Cloudflare still sees the
+# residential IP.
 #
 # The Linux runner is headless, so the scrape runs under `xvfb-run`, exactly
 # as the cloud jobs in scrape.yml do.
@@ -37,7 +37,7 @@ concurrency:
 
 jobs:
   coupert:
-    runs-on: [self-hosted, wsl]
+    runs-on: [self-hosted, nas]
     # The scraper stops starting stores at 55 minutes (RUN_DEADLINE_MS in
     # sources/coupert.js), which leaves room to merge, shard and push.
     timeout-minutes: 75
