@@ -56,11 +56,12 @@
       "expiry": "2026-11-13T23:59:00.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://www.hotukdeals.com/vouchers/mancaveinc.com",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-11-13T13:56:08.358Z",
+      "lastSeen": "2026-12-08T21:57:46.037Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -68,7 +69,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-11T12:07:28.039Z",
-      "listedAt": null
+      "listedAt": "2026-12-08T21:57:46.037Z"
     },
     {
       "code": "NATURAL5",
@@ -79,17 +80,18 @@
       "expiry": "2026-12-31T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://www.hotukdeals.com/vouchers/mancaveinc.com",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-04T06:44:57.759Z",
+      "lastSeen": "2026-12-08T21:57:46.037Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-04T06:44:57.759Z"
+      "listedAt": "2026-12-08T21:57:46.037Z"
     },
     {
       "code": "F&F25",
@@ -113,6 +115,195 @@
       "verified": true,
       "lastWorkedAt": "2026-11-19T08:20:31.396Z",
       "listedAt": null
+    },
+    {
+      "code": "SAVE5",
+      "description": "Save 5% on your order at ManCave with code save5.",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/mancaveinc.com",
+      "addedAt": "2026-12-08T21:57:46.037Z",
+      "lastSeen": "2026-12-08T21:57:46.037Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-08T21:57:46.037Z"
+    },
+    {
+      "code": "SHOWER5",
+      "description": "Save £5 on a Shower Bundle at ManCave with code SHOWER5 for your first subscription.",
+      "type": "fixed",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/mancaveinc.com",
+      "addedAt": "2026-12-08T21:57:46.037Z",
+      "lastSeen": "2026-12-08T21:57:46.037Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-08T21:57:46.037Z"
+    },
+    {
+      "code": "RICH40",
+      "description": "Save 40% on your order at ManCave with code RICH40.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/mancaveinc.com",
+      "addedAt": "2026-12-08T21:57:46.037Z",
+      "lastSeen": "2026-12-08T21:57:46.037Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-08T21:57:46.037Z"
+    },
+    {
+      "code": "PHIL20",
+      "description": "Get 20% off Spf 20 Protective Moisturiser 100ml at ManCave with code PHIL20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/mancaveinc.com",
+      "addedAt": "2026-12-08T21:57:46.037Z",
+      "lastSeen": "2026-12-08T21:57:46.037Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-08T21:57:46.037Z"
+    },
+    {
+      "code": "HOLIDAY20",
+      "description": "Save 20% on your order at ManCave with code HOLIDAY20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/mancaveinc.com",
+      "addedAt": "2026-12-08T21:57:46.037Z",
+      "lastSeen": "2026-12-08T21:57:46.037Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-08T21:57:46.037Z"
+    },
+    {
+      "code": "SUMMER50",
+      "description": "Get 50% off at ManCave with code SUMMER50.",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/mancaveinc.com",
+      "addedAt": "2026-12-08T21:57:46.037Z",
+      "lastSeen": "2026-12-08T21:57:46.037Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-08T21:57:46.037Z"
+    },
+    {
+      "code": "MC30",
+      "description": "Save 30% on individual products at Mancave with code MC30.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/mancaveinc.com",
+      "addedAt": "2026-12-08T21:57:46.037Z",
+      "lastSeen": "2026-12-08T21:57:46.037Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-08T21:57:46.037Z"
+    },
+    {
+      "code": "MC10",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/mancaveinc.com",
+      "addedAt": "2026-12-08T21:57:46.037Z",
+      "lastSeen": "2026-12-08T21:57:46.037Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-08T21:57:46.037Z"
+    },
+    {
+      "code": "SKIN30",
+      "description": "Save 30% on skincare at ManCave with code SKIN30.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/mancaveinc.com",
+      "addedAt": "2026-12-08T21:57:46.037Z",
+      "lastSeen": "2026-12-08T21:57:46.037Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-08T21:57:46.037Z"
     }
   ]
 }

@@ -44,6 +44,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-08T17:30:03.340Z"
+    },
+    {
+      "code": "MM15APP",
+      "description": "£15 off orders of £200 in APP",
+      "type": "fixed",
+      "value": 15,
+      "minSpend": 200,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/manomano.co.uk",
+      "addedAt": "2026-12-08T21:57:46.037Z",
+      "lastSeen": "2026-12-08T21:57:46.037Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-08T21:57:46.037Z"
     }
   ]
 }
