@@ -47,7 +47,7 @@
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-27T17:59:02.675Z"
+      "listedAt": null
     },
     {
       "code": "BACKTOSPORT-10",
@@ -142,7 +142,7 @@
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-27T17:59:02.675Z"
+      "listedAt": null
     },
     {
       "code": "ISO-3",
@@ -258,7 +258,7 @@
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-27T17:59:02.675Z"
+      "listedAt": null
     },
     {
       "code": "MM-2",
@@ -319,14 +319,14 @@
       ],
       "url": "https://uk.coupert.com/promo-code/sportpursuit",
       "addedAt": "2026-10-04T13:47:11.815Z",
-      "lastSeen": "2026-12-06T18:31:40.368Z",
+      "lastSeen": "2026-12-08T07:00:07.055Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-12-06T18:31:40.368Z"
+      "listedAt": "2026-12-08T07:00:07.055Z"
     },
     {
       "code": "SP-10",
@@ -454,13 +454,13 @@
       ],
       "url": "https://www.wethrift.com/codes/sportpursuit.com",
       "addedAt": "2026-11-03T17:41:39.039Z",
-      "lastSeen": "2026-12-06T18:31:40.368Z",
+      "lastSeen": "2026-12-08T07:00:07.055Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-06T18:31:40.368Z",
+      "listedAt": "2026-12-08T07:00:07.055Z",
       "verified": true
     },
     {
@@ -478,13 +478,13 @@
       ],
       "url": "https://www.wethrift.com/codes/sportpursuit.com",
       "addedAt": "2026-11-03T17:41:39.039Z",
-      "lastSeen": "2026-12-06T18:31:40.368Z",
+      "lastSeen": "2026-12-08T07:00:07.055Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-06T18:31:40.368Z",
+      "listedAt": "2026-12-08T07:00:07.055Z",
       "verified": true
     },
     {
@@ -550,7 +550,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T17:59:02.675Z"
+      "listedAt": null
     },
     {
       "code": "ISOBAA",
@@ -856,7 +856,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T17:59:02.675Z"
+      "listedAt": null
     },
     {
       "code": "HALLOWEEN-10",
@@ -1115,13 +1115,13 @@
       ],
       "url": "https://uk.coupert.com/promo-code/sportpursuit",
       "addedAt": "2026-11-13T08:07:32.444Z",
-      "lastSeen": "2026-11-27T17:59:02.675Z",
+      "lastSeen": "2026-12-08T07:00:07.055Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T17:59:02.675Z"
+      "listedAt": "2026-12-08T07:00:07.055Z"
     },
     {
       "code": "BF241",
@@ -1301,7 +1301,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T17:59:02.675Z",
+      "listedAt": "2026-11-24T16:33:07.720Z",
       "verified": true
     },
     {
@@ -1431,7 +1431,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T17:59:02.675Z"
+      "listedAt": null
     },
     {
       "code": "WINTER10",
@@ -1442,17 +1442,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "coupert"
       ],
       "url": "https://www.wethrift.com/codes/sportpursuit.com",
       "addedAt": "2026-12-06T18:31:40.368Z",
-      "lastSeen": "2026-12-06T18:31:40.368Z",
+      "lastSeen": "2026-12-08T07:00:07.055Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-06T18:31:40.368Z"
+      "listedAt": "2026-12-08T07:00:07.055Z"
     },
     {
       "code": "SUPER20",
@@ -1537,6 +1538,48 @@
         "lastTested": null
       },
       "listedAt": "2026-12-06T18:31:40.368Z"
+    },
+    {
+      "code": "XMAS20",
+      "description": "Up to 20% off is available on sportpursuit.com Items",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/sportpursuit",
+      "addedAt": "2026-12-08T07:00:07.055Z",
+      "lastSeen": "2026-12-08T07:00:07.055Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-08T07:00:07.055Z"
+    },
+    {
+      "code": "25-SP-9544",
+      "description": "Secure 25% Off SportPursuit using Discount Code",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/sportpursuit",
+      "addedAt": "2026-12-08T07:00:07.055Z",
+      "lastSeen": "2026-12-08T07:00:07.055Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-08T07:00:07.055Z"
     }
   ]
 }
