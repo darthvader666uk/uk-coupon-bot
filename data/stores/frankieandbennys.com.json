@@ -67,6 +67,27 @@
       "verified": true,
       "lastWorkedAt": "2026-11-24T12:11:34.725Z",
       "listedAt": null
+    },
+    {
+      "code": "10OFF",
+      "description": "Redeem £10 off when you claim this Frankie and Bennys discount code",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2026-12-09T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/frankieandbennys.com",
+      "addedAt": "2026-12-08T17:30:03.340Z",
+      "lastSeen": "2026-12-08T17:30:03.340Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-08T17:30:03.340Z"
     }
   ]
 }

@@ -16,7 +16,7 @@
       ],
       "url": "https://www.coupert.com/store/tummy-tox.com",
       "addedAt": "2026-09-29T12:01:38.582Z",
-      "lastSeen": "2026-11-20T14:44:37.428Z",
+      "lastSeen": "2026-12-08T17:30:03.340Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -24,7 +24,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-19T00:00:00Z",
-      "listedAt": "2026-10-23T13:10:32.892Z"
+      "listedAt": "2026-12-08T17:30:03.340Z"
     },
     {
       "code": "WOMAN15",
@@ -39,7 +39,7 @@
       ],
       "url": "https://www.coupert.com/store/tummy-tox.com",
       "addedAt": "2026-09-29T12:01:38.582Z",
-      "lastSeen": "2026-11-27T15:50:24.942Z",
+      "lastSeen": "2026-12-08T17:30:03.340Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -47,7 +47,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-10-30T00:00:00Z",
-      "listedAt": "2026-11-27T15:50:24.942Z"
+      "listedAt": "2026-12-08T17:30:03.340Z"
     },
     {
       "code": "XMS25",
@@ -68,7 +68,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T15:50:24.942Z",
+      "listedAt": "2026-10-25T10:33:12.100Z",
       "verified": true,
       "lastWorkedAt": "2026-11-22T00:00:00Z"
     },
@@ -85,13 +85,13 @@
       ],
       "url": "https://www.coupert.com/store/tummy-tox.com",
       "addedAt": "2026-10-25T10:33:12.100Z",
-      "lastSeen": "2026-11-27T15:50:24.942Z",
+      "lastSeen": "2026-12-08T17:30:03.340Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T15:50:24.942Z"
+      "listedAt": "2026-12-08T17:30:03.340Z"
     },
     {
       "code": "WE25",
@@ -154,7 +154,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T15:50:24.942Z",
+      "listedAt": null,
       "verified": true,
       "lastWorkedAt": "2026-11-16T00:00:00Z"
     },
@@ -202,7 +202,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-19T00:00:00Z",
-      "listedAt": "2026-11-27T15:50:24.942Z"
+      "listedAt": null
     },
     {
       "code": "BF15",
@@ -225,7 +225,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-24T00:00:00Z",
-      "listedAt": "2026-11-27T15:50:24.942Z"
+      "listedAt": null
     },
     {
       "code": "4YOU",
@@ -248,7 +248,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-22T00:00:00Z",
-      "listedAt": "2026-11-27T15:50:24.942Z"
+      "listedAt": null
     },
     {
       "code": "SLEEP60",
@@ -271,7 +271,49 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-22T00:00:00Z",
-      "listedAt": "2026-11-27T15:50:24.942Z"
+      "listedAt": null
+    },
+    {
+      "code": "FLASH20",
+      "description": "Up To 20% Discount with Promo Code on Your Order",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/tummy-tox.com",
+      "addedAt": "2026-12-08T17:30:03.340Z",
+      "lastSeen": "2026-12-08T17:30:03.340Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-08T17:30:03.340Z"
+    },
+    {
+      "code": "THANKS20",
+      "description": "Membership promotion TummyTox: vouchercode for 20% discount",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/tummy-tox.com",
+      "addedAt": "2026-12-08T17:30:03.340Z",
+      "lastSeen": "2026-12-08T17:30:03.340Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-08T17:30:03.340Z"
     }
   ]
 }

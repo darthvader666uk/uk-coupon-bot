@@ -843,7 +843,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-02T00:35:44.303Z"
+      "listedAt": null
     },
     {
       "code": "BFEXTRACARE10",
@@ -864,7 +864,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-02T00:35:44.303Z"
+      "listedAt": null
     },
     {
       "code": "RACHEL",
@@ -928,6 +928,48 @@
         "lastTested": null
       },
       "listedAt": "2026-12-06T18:31:40.368Z"
+    },
+    {
+      "code": "DEALKIDS",
+      "description": "30% off Kids Electric Toothbrushes at Spotlight Oral Care",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/spotlight-oral-care-discount-codes",
+      "addedAt": "2026-12-08T17:30:03.340Z",
+      "lastSeen": "2026-12-08T17:30:03.340Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-08T17:30:03.340Z"
+    },
+    {
+      "code": "DEALPRO",
+      "description": "50% off Sonic Pro plus Free Delivery at Spotlight Oral Care",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/spotlight-oral-care-discount-codes",
+      "addedAt": "2026-12-08T17:30:03.340Z",
+      "lastSeen": "2026-12-08T17:30:03.340Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-08T17:30:03.340Z"
     }
   ]
 }

@@ -129,7 +129,7 @@
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-07T17:48:53.471Z"
+      "listedAt": "2026-11-25T16:23:21.938Z"
     },
     {
       "code": "WHITEWOLF",
@@ -478,7 +478,30 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-03T04:13:14.238Z",
-      "listedAt": "2026-12-04T06:44:57.759Z"
+      "listedAt": null
+    },
+    {
+      "code": "LEGO20",
+      "description": "Claim £20 off LEGO purchases",
+      "type": "fixed",
+      "value": 20,
+      "minSpend": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/game.co.uk",
+      "addedAt": "2026-12-08T17:30:03.340Z",
+      "lastSeen": "2026-12-08T17:30:03.340Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-04T02:32:26.780Z",
+      "listedAt": "2026-12-08T17:30:03.340Z"
     }
   ]
 }

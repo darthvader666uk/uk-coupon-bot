@@ -80,7 +80,7 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/dibor.co.uk",
       "addedAt": "2026-11-18T14:58:03.521Z",
-      "lastSeen": "2026-12-06T15:08:30.897Z",
+      "lastSeen": "2026-12-08T17:30:03.340Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -88,7 +88,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-03T14:37:19.087Z",
-      "listedAt": "2026-12-06T15:08:30.897Z"
+      "listedAt": "2026-12-08T17:30:03.340Z"
     },
     {
       "code": "SNOW20",
@@ -343,20 +343,23 @@
       "type": "percentage",
       "value": 15,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-15T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "hukd"
       ],
       "url": "https://www.wethrift.com/codes/dibor.co.uk",
       "addedAt": "2026-12-03T12:20:24.221Z",
-      "lastSeen": "2026-12-03T12:20:24.221Z",
+      "lastSeen": "2026-12-08T17:30:03.340Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-03T12:20:24.221Z"
+      "listedAt": "2026-12-08T17:30:03.340Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-08T09:17:33.638Z"
     },
     {
       "code": "PERKYPLANTS",
@@ -547,7 +550,30 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-06T15:08:30.897Z"
+      "listedAt": null
+    },
+    {
+      "code": "MERRY15",
+      "description": "Claim 15% off full-priced orders with this Dibor promo code",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": "2026-12-10T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/dibor.co.uk",
+      "addedAt": "2026-12-08T17:30:03.340Z",
+      "lastSeen": "2026-12-08T17:30:03.340Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-07T03:53:37.024Z",
+      "listedAt": "2026-12-08T17:30:03.340Z"
     }
   ]
 }

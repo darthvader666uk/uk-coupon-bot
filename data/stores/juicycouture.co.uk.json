@@ -420,50 +420,6 @@
       "listedAt": "2026-11-27T19:31:51.605Z"
     },
     {
-      "code": "AUTHENTIC",
-      "description": "10% off",
-      "type": "percentage",
-      "value": 10,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji"
-      ],
-      "url": "https://juicycouture.knoji.com/",
-      "addedAt": "2026-11-08T12:30:54.216Z",
-      "lastSeen": "2026-11-08T12:30:54.216Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": true,
-      "listedAt": null
-    },
-    {
-      "code": "WEL11-CPT96AHFPG0IF4OJ",
-      "description": "",
-      "type": "unknown",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji"
-      ],
-      "url": "https://juicycouture.knoji.com/",
-      "addedAt": "2026-11-08T12:30:54.216Z",
-      "lastSeen": "2026-11-08T12:30:54.216Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
-      "listedAt": null
-    },
-    {
       "code": "WELCOME10-HEOU-T3OM-LQ4V-SLKV",
       "description": "",
       "type": "unknown",
@@ -921,6 +877,29 @@
         "lastTested": null
       },
       "listedAt": "2026-12-05T15:03:02.714Z"
+    },
+    {
+      "code": "FREESHIPPING",
+      "description": "Get free shipping on orders with this Juicy Couture discount code",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": "2026-12-08T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/juicycouture.co.uk",
+      "addedAt": "2026-12-08T17:30:03.340Z",
+      "lastSeen": "2026-12-08T17:30:03.340Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-07T10:29:14.445Z",
+      "listedAt": "2026-12-08T17:30:03.340Z"
     }
   ]
 }

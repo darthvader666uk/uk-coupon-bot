@@ -65,6 +65,48 @@
         "lastTested": null
       },
       "listedAt": "2026-11-25T07:26:47.666Z"
+    },
+    {
+      "code": "NOBLEFIRST20",
+      "description": "Cyber Week: 20% off First orders at Noble Panacea",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/noble-panacea-discount-codes",
+      "addedAt": "2026-12-08T17:30:03.340Z",
+      "lastSeen": "2026-12-08T17:30:03.340Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-08T17:30:03.340Z"
+    },
+    {
+      "code": "BLACKFRIDAY",
+      "description": "Spend and Save: Up to £200 off orders over £250 at Noble Panacea",
+      "type": "fixed",
+      "value": 200,
+      "minSpend": 250,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/noble-panacea-discount-codes",
+      "addedAt": "2026-12-08T17:30:03.340Z",
+      "lastSeen": "2026-12-08T17:30:03.340Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-08T17:30:03.340Z"
     }
   ]
 }
