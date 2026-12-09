@@ -65,6 +65,27 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "DISCOUNT5",
+      "description": "Kenny's Music Discount Codes: Secure 5% Off",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kennys-music",
+      "addedAt": "2026-12-09T23:06:16.381Z",
+      "lastSeen": "2026-12-09T23:06:16.381Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-09T23:06:16.381Z"
     }
   ]
 }

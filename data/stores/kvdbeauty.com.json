@@ -604,17 +604,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "coupert"
       ],
       "url": "https://www.wethrift.com/codes/kvdbeauty.com",
       "addedAt": "2026-11-23T22:04:47.386Z",
-      "lastSeen": "2026-11-27T19:31:51.605Z",
+      "lastSeen": "2026-12-09T23:06:16.381Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T19:31:51.605Z"
+      "listedAt": "2026-12-09T23:06:16.381Z"
     },
     {
       "code": "1JND1FDV85S8",
@@ -671,13 +672,55 @@
       ],
       "url": "https://uk.coupert.com/promo-code/kvd-beauty",
       "addedAt": "2026-11-27T07:12:09.864Z",
-      "lastSeen": "2026-11-27T07:12:09.864Z",
+      "lastSeen": "2026-12-09T23:06:16.381Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-09T23:06:16.381Z"
+    },
+    {
+      "code": "CHECKMATE15",
+      "description": "Up to 15% off is available on kvdbeauty.com Products",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kvd-beauty",
+      "addedAt": "2026-12-09T23:06:16.381Z",
+      "lastSeen": "2026-12-09T23:06:16.381Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-09T23:06:16.381Z"
+    },
+    {
+      "code": "3KSALE",
+      "description": "Enjoy Sitewide Savings on Every Item Across the Entire Store",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kvd-beauty",
+      "addedAt": "2026-12-09T23:06:16.381Z",
+      "lastSeen": "2026-12-09T23:06:16.381Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-09T23:06:16.381Z"
     }
   ]
 }
