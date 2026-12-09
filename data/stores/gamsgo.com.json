@@ -106,7 +106,7 @@
       ],
       "url": "https://www.coupert.com/store/gamsgo.com",
       "addedAt": "2026-10-06T12:52:03.776Z",
-      "lastSeen": "2026-12-07T09:09:49.373Z",
+      "lastSeen": "2026-12-09T04:45:20.967Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -114,7 +114,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-10-31T00:00:00Z",
-      "listedAt": "2026-12-07T09:09:49.373Z"
+      "listedAt": "2026-12-09T04:45:20.967Z"
     },
     {
       "code": "GRANBELL",
@@ -206,7 +206,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-13T00:00:00Z",
-      "listedAt": "2026-12-07T09:09:49.373Z"
+      "listedAt": "2026-11-13T13:56:08.358Z"
     },
     {
       "code": "WASH2025",
@@ -361,7 +361,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-07T09:09:49.373Z",
+      "listedAt": "2026-11-13T13:56:08.358Z",
       "verified": true,
       "lastWorkedAt": "2026-11-13T00:00:00Z"
     },
@@ -684,7 +684,49 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-07T09:09:49.373Z"
+      "listedAt": null
+    },
+    {
+      "code": "MW6QV",
+      "description": "Save: Get 3% Off Your Purchase",
+      "type": "percentage",
+      "value": 3,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/gamsgo",
+      "addedAt": "2026-12-09T04:45:20.967Z",
+      "lastSeen": "2026-12-09T04:45:20.967Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-09T04:45:20.967Z"
+    },
+    {
+      "code": "BOREAS",
+      "description": "Special savings are available on your must-have items",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/gamsgo",
+      "addedAt": "2026-12-09T04:45:20.967Z",
+      "lastSeen": "2026-12-09T04:45:20.967Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-09T04:45:20.967Z"
     }
   ]
 }
