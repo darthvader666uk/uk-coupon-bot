@@ -38,13 +38,13 @@
       ],
       "url": "https://grabcaramel.com/coupons/diesel.com",
       "addedAt": "2026-11-28T14:54:58.517Z",
-      "lastSeen": "2026-12-08T17:30:03.340Z",
+      "lastSeen": "2026-12-09T19:42:28.964Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-08T17:30:03.340Z"
+      "listedAt": "2026-12-09T19:42:28.964Z"
     },
     {
       "code": "GETWILD25",
@@ -123,13 +123,13 @@
       ],
       "url": "https://www.wethrift.com/codes/diesel.com",
       "addedAt": "2026-12-03T12:20:24.221Z",
-      "lastSeen": "2026-12-08T17:30:03.340Z",
+      "lastSeen": "2026-12-09T19:42:28.964Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-08T17:30:03.340Z"
+      "listedAt": "2026-12-09T19:42:28.964Z"
     },
     {
       "code": "EXTRA30",
@@ -140,17 +140,60 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "caramel"
       ],
       "url": "https://www.wethrift.com/codes/diesel.com",
       "addedAt": "2026-12-03T12:20:24.221Z",
-      "lastSeen": "2026-12-03T12:20:24.221Z",
+      "lastSeen": "2026-12-09T19:42:28.964Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-03T12:20:24.221Z"
+      "listedAt": "2026-12-09T19:42:28.964Z"
+    },
+    {
+      "code": "MONDAY20",
+      "description": "20% Off Select Items at Diesel",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/diesel.com",
+      "addedAt": "2026-12-09T19:42:28.964Z",
+      "lastSeen": "2026-12-09T19:42:28.964Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-09T19:42:28.964Z"
+    },
+    {
+      "code": "BFDAY20",
+      "description": "20% Off Selet Items at Diesel",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/diesel.com",
+      "addedAt": "2026-12-09T19:42:28.964Z",
+      "lastSeen": "2026-12-09T19:42:28.964Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-09T19:42:28.964Z"
     }
   ]
 }

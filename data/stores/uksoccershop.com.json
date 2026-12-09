@@ -435,7 +435,7 @@
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-08T17:30:03.340Z"
+      "listedAt": "2026-11-20T14:44:37.428Z"
     },
     {
       "code": "SHIRT15",
@@ -936,6 +936,27 @@
       },
       "verified": false,
       "listedAt": "2026-11-20T14:44:37.428Z"
+    },
+    {
+      "code": "CYBER10",
+      "description": "Cyber Week: Extra 10% off Sale Items at Uksoccershop",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/uksoccershop-discount-codes",
+      "addedAt": "2026-12-09T19:42:28.964Z",
+      "lastSeen": "2026-12-09T19:42:28.964Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-09T19:42:28.964Z"
     }
   ]
 }

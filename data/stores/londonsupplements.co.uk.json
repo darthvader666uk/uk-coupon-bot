@@ -16,15 +16,15 @@
       ],
       "url": "https://www.coupert.com/store/londonsupplements.co.uk",
       "addedAt": "2026-10-30T12:02:27.438Z",
-      "lastSeen": "2026-11-26T15:57:54.561Z",
+      "lastSeen": "2026-12-09T19:42:28.964Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-11-25T00:00:00Z",
-      "listedAt": "2026-11-26T15:57:54.561Z"
+      "lastWorkedAt": "2026-12-09T00:00:00Z",
+      "listedAt": "2026-12-09T19:42:28.964Z"
     },
     {
       "code": "FIFTEEN",
@@ -39,15 +39,36 @@
       ],
       "url": "https://www.coupert.com/store/londonsupplements.co.uk",
       "addedAt": "2026-11-09T14:41:34.419Z",
-      "lastSeen": "2026-11-26T15:57:54.561Z",
+      "lastSeen": "2026-12-09T19:42:28.964Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-26T15:57:54.561Z",
+      "listedAt": "2026-12-09T19:42:28.964Z",
       "verified": true,
       "lastWorkedAt": "2026-11-11T00:00:00Z"
+    },
+    {
+      "code": "MAX5",
+      "description": "5% Off Orders Over £10",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": 10,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/londonsupplements.co.uk",
+      "addedAt": "2026-12-09T19:42:28.964Z",
+      "lastSeen": "2026-12-09T19:42:28.964Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-09T19:42:28.964Z"
     }
   ]
 }

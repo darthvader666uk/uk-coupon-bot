@@ -478,6 +478,29 @@
         "lastTested": null
       },
       "listedAt": "2026-12-08T17:30:03.340Z"
+    },
+    {
+      "code": "FESTIVE",
+      "description": "Up to 50% off selected items when you use this Kitbag discount",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": "2026-12-09T23:59:00.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/kitbag.com",
+      "addedAt": "2026-12-09T19:42:28.964Z",
+      "lastSeen": "2026-12-09T19:42:28.964Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-07T04:44:46.644Z",
+      "listedAt": "2026-12-09T19:42:28.964Z"
     }
   ]
 }

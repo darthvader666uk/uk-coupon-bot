@@ -1296,7 +1296,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-08T17:30:03.340Z"
+      "listedAt": null
     },
     {
       "code": "CART18",
@@ -1340,6 +1340,69 @@
         "lastTested": null
       },
       "listedAt": "2026-12-03T12:20:24.221Z"
+    },
+    {
+      "code": "FORYOU15",
+      "description": "15% off orders at Ever Pretty",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/ever-pretty-discount-codes",
+      "addedAt": "2026-12-09T19:42:28.964Z",
+      "lastSeen": "2026-12-09T19:42:28.964Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-09T19:42:28.964Z"
+    },
+    {
+      "code": "GR05",
+      "description": "5% off Green Dresses at Ever Pretty",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/ever-pretty-discount-codes",
+      "addedAt": "2026-12-09T19:42:28.964Z",
+      "lastSeen": "2026-12-09T19:42:28.964Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-09T19:42:28.964Z"
+    },
+    {
+      "code": "PSE20",
+      "description": "20% off 4 or More Plus Size Dresses at Ever Pretty",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/ever-pretty-discount-codes",
+      "addedAt": "2026-12-09T19:42:28.964Z",
+      "lastSeen": "2026-12-09T19:42:28.964Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-09T19:42:28.964Z"
     }
   ]
 }
