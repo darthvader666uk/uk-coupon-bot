@@ -450,17 +450,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/homebase.co.uk",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-09T19:42:28.964Z",
+      "lastSeen": "2026-12-10T00:44:28.915Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-09T19:42:28.964Z"
+      "listedAt": "2026-12-10T00:44:28.915Z"
     },
     {
       "code": "TAKE20",
@@ -732,6 +733,48 @@
       "verified": true,
       "lastWorkedAt": "2026-11-20T05:27:27.702Z",
       "listedAt": null
+    },
+    {
+      "code": "SHARKNINJA",
+      "description": "Get 20% off Shark or Ninja items at Homebase with code SHARKNINJA.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/homebase.co.uk",
+      "addedAt": "2026-12-10T00:44:28.915Z",
+      "lastSeen": "2026-12-10T00:44:28.915Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-10T00:44:28.915Z"
+    },
+    {
+      "code": "XMAS25",
+      "description": "Take 25% off select Christmas items at Homebase with code XMAS25.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/homebase.co.uk",
+      "addedAt": "2026-12-10T00:44:28.915Z",
+      "lastSeen": "2026-12-10T00:44:28.915Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-10T00:44:28.915Z"
     }
   ]
 }
