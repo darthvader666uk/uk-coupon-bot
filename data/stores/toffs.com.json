@@ -280,28 +280,6 @@
       "listedAt": null
     },
     {
-      "code": "BARSTOOL",
-      "description": "",
-      "type": "unknown",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji"
-      ],
-      "url": "https://toffs.knoji.com/",
-      "addedAt": "2026-09-28T12:17:26.677Z",
-      "lastSeen": "2026-11-10T14:12:41.909Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
-      "listedAt": null
-    },
-    {
       "code": "FHNATION",
       "description": "",
       "type": "unknown",
@@ -322,28 +300,6 @@
       },
       "verified": false,
       "listedAt": "2026-11-23T16:49:22.916Z"
-    },
-    {
-      "code": "NATIONAL10",
-      "description": "",
-      "type": "unknown",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji"
-      ],
-      "url": "https://toffs.knoji.com/",
-      "addedAt": "2026-09-28T12:17:26.677Z",
-      "lastSeen": "2026-11-10T14:12:41.909Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
-      "listedAt": null
     },
     {
       "code": "CANDYRACK-KJ3D8W8M32",
@@ -500,72 +456,6 @@
       },
       "verified": false,
       "listedAt": "2026-11-23T16:49:22.916Z"
-    },
-    {
-      "code": "FAN25",
-      "description": "",
-      "type": "unknown",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji"
-      ],
-      "url": "https://toffs.knoji.com/",
-      "addedAt": "2026-11-10T14:12:41.909Z",
-      "lastSeen": "2026-11-10T14:12:41.909Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
-      "listedAt": null
-    },
-    {
-      "code": "WWESCOOP10",
-      "description": "",
-      "type": "unknown",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji"
-      ],
-      "url": "https://toffs.knoji.com/",
-      "addedAt": "2026-11-10T14:12:41.909Z",
-      "lastSeen": "2026-11-10T14:12:41.909Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
-      "listedAt": null
-    },
-    {
-      "code": "SPEED50",
-      "description": "",
-      "type": "unknown",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji"
-      ],
-      "url": "https://toffs.knoji.com/",
-      "addedAt": "2026-11-10T14:12:41.909Z",
-      "lastSeen": "2026-11-10T14:12:41.909Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
-      "listedAt": null
     },
     {
       "code": "TREAT15",
@@ -766,7 +656,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-09T19:42:28.964Z",
+      "listedAt": "2026-11-23T16:49:22.916Z",
       "verified": true
     },
     {
@@ -877,6 +767,27 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "COMEBACK10",
+      "description": "10% Off (Storewide) at Toffs",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/toffs.com",
+      "addedAt": "2026-12-10T21:40:17.983Z",
+      "lastSeen": "2026-12-10T21:40:17.983Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-10T21:40:17.983Z"
     }
   ]
 }

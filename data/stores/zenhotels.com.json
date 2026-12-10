@@ -885,21 +885,22 @@
       "type": "unknown",
       "value": null,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "coupert"
+        "coupert",
+        "hukd"
       ],
       "url": "https://www.wethrift.com/codes/zenhotels.com",
       "addedAt": "2026-12-07T23:35:33.768Z",
-      "lastSeen": "2026-12-08T20:07:30.149Z",
+      "lastSeen": "2026-12-10T21:40:17.983Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-08T20:07:30.149Z"
+      "listedAt": "2026-12-10T21:40:17.983Z"
     },
     {
       "code": "ZENFALL26",

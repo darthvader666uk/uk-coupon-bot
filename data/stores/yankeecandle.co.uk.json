@@ -1183,6 +1183,27 @@
       },
       "verified": false,
       "listedAt": "2026-11-23T16:49:22.916Z"
+    },
+    {
+      "code": "HUKDDEC-X7",
+      "description": "Claim 25% off on orders over £45 with this exclusive Yankee Candle discount code",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": 45,
+      "expiry": "2026-12-31T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/yankeecandle.co.uk",
+      "addedAt": "2026-12-10T21:40:17.983Z",
+      "lastSeen": "2026-12-10T21:40:17.983Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-10T21:40:17.983Z"
     }
   ]
 }

@@ -293,7 +293,7 @@
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-25T16:23:21.938Z"
+      "listedAt": null
     },
     {
       "code": "AMERICA",
@@ -316,28 +316,6 @@
       },
       "verified": false,
       "listedAt": "2026-11-23T16:49:22.916Z"
-    },
-    {
-      "code": "WD20",
-      "description": "",
-      "type": "unknown",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji"
-      ],
-      "url": "https://lakelandleather.knoji.com/",
-      "addedAt": "2026-10-25T10:33:12.100Z",
-      "lastSeen": "2026-11-10T14:12:41.909Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
-      "listedAt": null
     },
     {
       "code": "LL-AFF10",
@@ -554,7 +532,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-25T16:23:21.938Z"
+      "listedAt": null
     },
     {
       "code": "SAVE10",
@@ -575,7 +553,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-25T16:23:21.938Z"
+      "listedAt": null
     },
     {
       "code": "TAKE50",
@@ -664,6 +642,27 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "BFEXTRA10",
+      "description": "Extra 10% off Sheepskin at Lakeland Leather",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/lakeland-leather-discount-codes",
+      "addedAt": "2026-12-10T21:40:17.983Z",
+      "lastSeen": "2026-12-10T21:40:17.983Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-10T21:40:17.983Z"
     }
   ]
 }

@@ -316,28 +316,6 @@
       "listedAt": "2026-11-20T14:44:37.428Z"
     },
     {
-      "code": "VISAGLOBAL8",
-      "description": "",
-      "type": "unknown",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji"
-      ],
-      "url": "https://travelup.knoji.com/",
-      "addedAt": "2026-11-06T13:48:54.663Z",
-      "lastSeen": "2026-11-10T14:12:41.909Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
-      "listedAt": null
-    },
-    {
       "code": "WELCOMEAPP",
       "description": "",
       "type": "unknown",
@@ -437,13 +415,13 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/travelup.co.uk",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-07T17:48:53.471Z",
+      "lastSeen": "2026-12-10T21:40:17.983Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-07T17:48:53.471Z",
+      "listedAt": "2026-12-10T21:40:17.983Z",
       "verified": true,
       "lastWorkedAt": "2026-12-02T10:13:39.162Z"
     },
@@ -467,7 +445,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-07T17:48:53.471Z",
+      "listedAt": null,
       "verified": false
     },
     {
@@ -581,6 +559,50 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "CANADA15",
+      "description": "Get up to £15 off on your Canada flights with TravelUp promo code",
+      "type": "fixed",
+      "value": 15,
+      "minSpend": null,
+      "expiry": "2026-12-25T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/travelup.co.uk",
+      "addedAt": "2026-12-10T21:40:17.983Z",
+      "lastSeen": "2026-12-10T21:40:17.983Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-10T21:40:17.983Z"
+    },
+    {
+      "code": "MEX15",
+      "description": "£15 off Mexico breaks over £300 with this TravelUp discount code",
+      "type": "fixed",
+      "value": 15,
+      "minSpend": 300,
+      "expiry": "2026-12-24T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/travelup.co.uk",
+      "addedAt": "2026-12-10T21:40:17.983Z",
+      "lastSeen": "2026-12-10T21:40:17.983Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-08T05:57:56.163Z",
+      "listedAt": "2026-12-10T21:40:17.983Z"
     }
   ]
 }
