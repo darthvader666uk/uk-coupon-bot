@@ -607,17 +607,18 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "knoji"
+        "knoji",
+        "wethrift"
       ],
       "url": "https://www.hotukdeals.com/vouchers/dobell.co.uk",
       "addedAt": "2026-11-18T14:58:03.521Z",
-      "lastSeen": "2026-11-30T17:43:12.233Z",
+      "lastSeen": "2026-12-11T03:15:43.552Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-23T16:49:22.916Z",
+      "listedAt": "2026-12-11T03:15:43.552Z",
       "verified": true,
       "lastWorkedAt": "2026-11-19T07:44:37.178Z"
     },
@@ -637,14 +638,14 @@
       ],
       "url": "https://dobell.knoji.com/",
       "addedAt": "2026-11-23T16:49:22.916Z",
-      "lastSeen": "2026-12-09T19:42:28.964Z",
+      "lastSeen": "2026-12-11T03:15:43.552Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-09T19:42:28.964Z"
+      "listedAt": "2026-12-11T03:15:43.552Z"
     },
     {
       "code": "JUMPER50",
@@ -703,13 +704,34 @@
       ],
       "url": "https://www.wethrift.com/codes/dobell.co.uk",
       "addedAt": "2026-11-28T18:07:35.920Z",
-      "lastSeen": "2026-12-03T12:20:24.221Z",
+      "lastSeen": "2026-12-11T03:15:43.552Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-03T12:20:24.221Z"
+      "listedAt": "2026-12-11T03:15:43.552Z"
+    },
+    {
+      "code": "WINTER10",
+      "description": "Save 10% on suit jackets at Dobell with code WINTER10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dobell.co.uk",
+      "addedAt": "2026-12-11T03:15:43.552Z",
+      "lastSeen": "2026-12-11T03:15:43.552Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-11T03:15:43.552Z"
     }
   ]
 }

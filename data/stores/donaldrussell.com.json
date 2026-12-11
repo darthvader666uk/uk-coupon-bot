@@ -18,13 +18,13 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/donaldrussell.com",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-08T17:30:03.340Z",
+      "lastSeen": "2026-12-11T03:15:43.552Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-08T17:30:03.340Z"
+      "listedAt": "2026-12-11T03:15:43.552Z"
     },
     {
       "code": "NEW10",
@@ -83,13 +83,13 @@
       ],
       "url": "https://grabcaramel.com/coupons/donaldrussell.com",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-03T12:20:24.221Z",
+      "lastSeen": "2026-12-11T03:15:43.552Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-03T12:20:24.221Z"
+      "listedAt": "2026-12-11T03:15:43.552Z"
     },
     {
       "code": "RETURN10",
@@ -100,17 +100,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/donaldrussell.com",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-10T21:40:17.983Z",
+      "lastSeen": "2026-12-11T03:15:43.552Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-10T21:40:17.983Z"
+      "listedAt": "2026-12-11T03:15:43.552Z"
     },
     {
       "code": "COMEBACK20",
@@ -122,17 +123,18 @@
       "source": "caramel",
       "sources": [
         "caramel",
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/donaldrussell.com",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-10T21:40:17.983Z",
+      "lastSeen": "2026-12-11T03:15:43.552Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-10T21:40:17.983Z",
+      "listedAt": "2026-12-11T03:15:43.552Z",
       "verified": true,
       "lastWorkedAt": "2026-11-13T06:05:08.733Z"
     },
@@ -170,13 +172,13 @@
       ],
       "url": "https://www.wethrift.com/codes/donaldrussell.com",
       "addedAt": "2026-11-28T18:07:35.920Z",
-      "lastSeen": "2026-12-03T12:20:24.221Z",
+      "lastSeen": "2026-12-11T03:15:43.552Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-03T12:20:24.221Z"
+      "listedAt": "2026-12-11T03:15:43.552Z"
     },
     {
       "code": "SIRLOIN100",
@@ -197,7 +199,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-03T12:20:24.221Z"
+      "listedAt": null
     },
     {
       "code": "TRIM100",
@@ -218,7 +220,28 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-03T12:20:24.221Z"
+      "listedAt": null
+    },
+    {
+      "code": "GHICAN",
+      "description": "Save 10% on your order at Donald Russell with code GHICAN.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/donaldrussell.com",
+      "addedAt": "2026-12-11T03:15:43.552Z",
+      "lastSeen": "2026-12-11T03:15:43.552Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-11T03:15:43.552Z"
     }
   ]
 }

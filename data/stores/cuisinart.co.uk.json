@@ -75,17 +75,18 @@
       "expiry": "2026-12-31T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://www.hotukdeals.com/vouchers/cuisinart.co.uk",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-12-08T17:30:03.340Z",
+      "lastSeen": "2026-12-11T03:15:43.552Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-08T17:30:03.340Z"
+      "listedAt": "2026-12-11T03:15:43.552Z"
     },
     {
       "code": "HEYTHERE10",
@@ -96,11 +97,12 @@
       "expiry": "2026-11-19T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://www.hotukdeals.com/vouchers/cuisinart.co.uk",
       "addedAt": "2026-11-15T13:21:02.946Z",
-      "lastSeen": "2026-12-06T15:08:30.897Z",
+      "lastSeen": "2026-12-11T03:15:43.552Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -108,7 +110,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-28T11:39:41.381Z",
-      "listedAt": null
+      "listedAt": "2026-12-11T03:15:43.552Z"
     },
     {
       "code": "CUISINART-WH-15",
@@ -141,11 +143,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "savoo"
+        "savoo",
+        "wethrift"
       ],
       "url": "https://www.hotukdeals.com/vouchers/cuisinart.co.uk",
       "addedAt": "2026-12-03T05:49:52.303Z",
-      "lastSeen": "2026-12-08T17:30:03.340Z",
+      "lastSeen": "2026-12-11T03:15:43.552Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -153,7 +156,49 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-02T09:46:08.812Z",
-      "listedAt": "2026-12-08T17:30:03.340Z"
+      "listedAt": "2026-12-11T03:15:43.552Z"
+    },
+    {
+      "code": "LOVE20",
+      "description": "Take 20% off at Cuisinart with code LOVE20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cuisinart.co.uk",
+      "addedAt": "2026-12-11T03:15:43.552Z",
+      "lastSeen": "2026-12-11T03:15:43.552Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-11T03:15:43.552Z"
+    },
+    {
+      "code": "MYVOUCHER-CUISINART-10",
+      "description": "Save 10% on your order at Cuisinart with code MYVOUCHER-CUISINART-10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cuisinart.co.uk",
+      "addedAt": "2026-12-11T03:15:43.552Z",
+      "lastSeen": "2026-12-11T03:15:43.552Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-11T03:15:43.552Z"
     }
   ]
 }
