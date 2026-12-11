@@ -13,18 +13,19 @@
       "source": "knoji",
       "sources": [
         "knoji",
-        "hukd"
+        "hukd",
+        "coupert"
       ],
       "url": "https://premierinn.knoji.com/",
       "addedAt": "2026-11-02T14:17:38.953Z",
-      "lastSeen": "2026-12-09T19:42:28.964Z",
+      "lastSeen": "2026-12-11T00:53:26.131Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-09T19:42:28.964Z",
+      "listedAt": "2026-12-11T00:53:26.131Z",
       "lastWorkedAt": "2026-12-07T15:57:52.630Z"
     },
     {
@@ -114,6 +115,27 @@
       },
       "verified": false,
       "listedAt": "2026-11-23T16:49:22.916Z"
+    },
+    {
+      "code": "BFEXTRA",
+      "description": "Premier Inn Member Discount: Claim 5% with Discount Code",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/premier-inn",
+      "addedAt": "2026-12-11T00:53:26.131Z",
+      "lastSeen": "2026-12-11T00:53:26.131Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-11T00:53:26.131Z"
     }
   ]
 }
