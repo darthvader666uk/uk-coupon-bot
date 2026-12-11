@@ -87,7 +87,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-24T12:44:18.154Z",
-      "listedAt": "2026-12-08T17:30:03.340Z"
+      "listedAt": null
     },
     {
       "code": "HALLOWEEN10",
@@ -158,20 +158,23 @@
       "type": "percentage",
       "value": 15,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-14T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "hukd"
       ],
       "url": "https://www.wethrift.com/codes/directwoodflooring.co.uk",
       "addedAt": "2026-12-11T03:15:43.552Z",
-      "lastSeen": "2026-12-11T03:15:43.552Z",
+      "lastSeen": "2026-12-11T22:46:29.478Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-11T03:15:43.552Z"
+      "listedAt": "2026-12-11T22:46:29.478Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-11T08:22:52.296Z"
     },
     {
       "code": "EXTRA10",

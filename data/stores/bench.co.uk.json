@@ -43,7 +43,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-09T19:42:28.964Z"
+      "listedAt": "2026-11-09T14:41:34.419Z"
     },
     {
       "code": "SDA1LKPDQPQK",
@@ -85,7 +85,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-09T19:42:28.964Z"
+      "listedAt": "2026-11-09T14:41:34.419Z"
     },
     {
       "code": "SD25STTZRXTB",
@@ -142,15 +142,15 @@
       ],
       "url": "https://www.coupert.com/store/bench.co.uk",
       "addedAt": "2026-11-22T14:01:39.395Z",
-      "lastSeen": "2026-12-09T19:42:28.964Z",
+      "lastSeen": "2026-12-11T22:46:29.478Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-12-09T00:00:00Z",
-      "listedAt": "2026-12-09T19:42:28.964Z"
+      "lastWorkedAt": "2026-12-12T00:00:00Z",
+      "listedAt": "2026-12-11T22:46:29.478Z"
     },
     {
       "code": "EXTRA15",
@@ -165,7 +165,7 @@
       ],
       "url": "https://www.coupert.com/store/bench.co.uk",
       "addedAt": "2026-11-22T14:01:39.395Z",
-      "lastSeen": "2026-12-09T19:42:28.964Z",
+      "lastSeen": "2026-12-11T22:46:29.478Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -173,7 +173,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-09T00:00:00Z",
-      "listedAt": "2026-12-09T19:42:28.964Z"
+      "listedAt": "2026-12-11T22:46:29.478Z"
     },
     {
       "code": "DREW20",
@@ -215,7 +215,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-09T19:42:28.964Z"
+      "listedAt": null
     },
     {
       "code": "HUNTER",
@@ -259,7 +259,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-09T00:00:00Z",
-      "listedAt": "2026-12-09T19:42:28.964Z"
+      "listedAt": null
     },
     {
       "code": "CYBER30",
@@ -274,7 +274,7 @@
       ],
       "url": "https://www.coupert.com/store/bench.co.uk",
       "addedAt": "2026-12-09T19:42:28.964Z",
-      "lastSeen": "2026-12-09T19:42:28.964Z",
+      "lastSeen": "2026-12-11T22:46:29.478Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -282,7 +282,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-09T00:00:00Z",
-      "listedAt": "2026-12-09T19:42:28.964Z"
+      "listedAt": "2026-12-11T22:46:29.478Z"
     },
     {
       "code": "CYBERSALE",
@@ -305,7 +305,120 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-09T00:00:00Z",
-      "listedAt": "2026-12-09T19:42:28.964Z"
+      "listedAt": null
+    },
+    {
+      "code": "SD25STWVGPLB",
+      "description": "10% Off Your Order",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/bench.co.uk",
+      "addedAt": "2026-12-11T22:46:29.478Z",
+      "lastSeen": "2026-12-11T22:46:29.478Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-12T00:00:00Z",
+      "listedAt": "2026-12-11T22:46:29.478Z"
+    },
+    {
+      "code": "CYBERMONDAY",
+      "description": "Save Big - 50% Off Items",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/bench.co.uk",
+      "addedAt": "2026-12-11T22:46:29.478Z",
+      "lastSeen": "2026-12-11T22:46:29.478Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-09T00:00:00Z",
+      "listedAt": "2026-12-11T22:46:29.478Z"
+    },
+    {
+      "code": "BFCM26",
+      "description": "Save 50% off your order",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/bench.co.uk",
+      "addedAt": "2026-12-11T22:46:29.478Z",
+      "lastSeen": "2026-12-11T22:46:29.478Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-09T00:00:00Z",
+      "listedAt": "2026-12-11T22:46:29.478Z"
+    },
+    {
+      "code": "5OFF",
+      "description": "Save up to 5% on select items",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/bench.co.uk",
+      "addedAt": "2026-12-11T22:46:29.478Z",
+      "lastSeen": "2026-12-11T22:46:29.478Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-12T00:00:00Z",
+      "listedAt": "2026-12-11T22:46:29.478Z"
+    },
+    {
+      "code": "BENCH10USGHJ",
+      "description": "New customers get 10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/bench.co.uk",
+      "addedAt": "2026-12-11T22:46:29.478Z",
+      "lastSeen": "2026-12-11T22:46:29.478Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-11T22:46:29.478Z"
     }
   ]
 }
