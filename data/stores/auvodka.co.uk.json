@@ -12,17 +12,102 @@
       "expiry": "2026-12-23T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://www.hotukdeals.com/vouchers/auvodka.co.uk",
       "addedAt": "2026-12-10T21:40:17.983Z",
-      "lastSeen": "2026-12-10T21:40:17.983Z",
+      "lastSeen": "2026-12-12T03:11:13.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-10T21:40:17.983Z"
+      "listedAt": "2026-12-12T03:11:13.596Z"
+    },
+    {
+      "code": "EXTRA5",
+      "description": "Save 5% on your order at Au Vodka with code EXTRA5.",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/auvodka.co.uk",
+      "addedAt": "2026-12-12T03:11:13.596Z",
+      "lastSeen": "2026-12-12T03:11:13.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-12T03:11:13.596Z"
+    },
+    {
+      "code": "FREEDEL",
+      "description": "Sitewide",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/auvodka.co.uk",
+      "addedAt": "2026-12-12T03:11:13.596Z",
+      "lastSeen": "2026-12-12T03:11:13.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-12T03:11:13.596Z"
+    },
+    {
+      "code": "BLACKMILK15",
+      "description": "Get 15% off at Au Vodka with code BLACKMILK15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/auvodka.co.uk",
+      "addedAt": "2026-12-12T03:11:13.596Z",
+      "lastSeen": "2026-12-12T03:11:13.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-12T03:11:13.596Z"
+    },
+    {
+      "code": "WELCOME10",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/auvodka.co.uk",
+      "addedAt": "2026-12-12T03:11:13.596Z",
+      "lastSeen": "2026-12-12T03:11:13.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-12T03:11:13.596Z"
     }
   ]
 }

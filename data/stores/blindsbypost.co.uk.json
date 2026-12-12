@@ -144,17 +144,18 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "savoo"
+        "savoo",
+        "wethrift"
       ],
       "url": "https://www.hotukdeals.com/vouchers/blindsbypost.co.uk",
       "addedAt": "2026-11-28T14:54:58.517Z",
-      "lastSeen": "2026-12-11T22:46:29.478Z",
+      "lastSeen": "2026-12-12T03:11:13.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-11T22:46:29.478Z"
+      "listedAt": "2026-12-12T03:11:13.596Z"
     },
     {
       "code": "CM20",
@@ -209,11 +210,12 @@
       "expiry": "2026-12-18T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://www.hotukdeals.com/vouchers/blindsbypost.co.uk",
       "addedAt": "2026-12-08T17:30:03.340Z",
-      "lastSeen": "2026-12-11T22:46:29.478Z",
+      "lastSeen": "2026-12-12T03:11:13.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -221,7 +223,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-07T09:34:46.361Z",
-      "listedAt": "2026-12-11T22:46:29.478Z"
+      "listedAt": "2026-12-12T03:11:13.596Z"
     },
     {
       "code": "XMAS15",
@@ -232,11 +234,12 @@
       "expiry": "2026-12-24T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://www.hotukdeals.com/vouchers/blindsbypost.co.uk",
       "addedAt": "2026-12-10T21:40:17.983Z",
-      "lastSeen": "2026-12-11T22:46:29.478Z",
+      "lastSeen": "2026-12-12T03:11:13.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -244,7 +247,28 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-10T17:55:58.496Z",
-      "listedAt": "2026-12-11T22:46:29.478Z"
+      "listedAt": "2026-12-12T03:11:13.596Z"
+    },
+    {
+      "code": "FLASH10",
+      "description": "Save 10% on your order at Blinds By Post with code FLASH10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/blindsbypost.co.uk",
+      "addedAt": "2026-12-12T03:11:13.596Z",
+      "lastSeen": "2026-12-12T03:11:13.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-12T03:11:13.596Z"
     }
   ]
 }
