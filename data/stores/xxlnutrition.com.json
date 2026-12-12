@@ -25,7 +25,7 @@
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-12-08T20:07:30.149Z"
+      "listedAt": "2026-12-07T23:35:33.768Z"
     },
     {
       "code": "SALOMI",
@@ -590,7 +590,7 @@
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-12-08T20:07:30.149Z"
+      "listedAt": "2026-11-25T16:23:21.938Z"
     },
     {
       "code": "XXLOATMEAL",
@@ -733,18 +733,19 @@
       "expiry": null,
       "source": "knoji",
       "sources": [
-        "knoji"
+        "knoji",
+        "coupert"
       ],
       "url": "https://xxlnutrition.knoji.com/",
       "addedAt": "2026-11-13T13:56:08.358Z",
-      "lastSeen": "2026-11-25T16:23:21.938Z",
+      "lastSeen": "2026-12-12T01:07:56.474Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-25T16:23:21.938Z"
+      "listedAt": "2026-12-12T01:07:56.474Z"
     },
     {
       "code": "XXL19",
@@ -755,18 +756,19 @@
       "expiry": null,
       "source": "knoji",
       "sources": [
-        "knoji"
+        "knoji",
+        "coupert"
       ],
       "url": "https://xxlnutrition.knoji.com/",
       "addedAt": "2026-11-13T13:56:08.358Z",
-      "lastSeen": "2026-11-25T16:23:21.938Z",
+      "lastSeen": "2026-12-12T01:07:56.474Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-25T16:23:21.938Z"
+      "listedAt": "2026-12-12T01:07:56.474Z"
     },
     {
       "code": "NEWYEAR20",
@@ -1135,6 +1137,27 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "INDY88",
+      "description": "Apply Coupon Codes for savings at XXL Nutrition",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/xxl-nutrition",
+      "addedAt": "2026-12-12T01:07:56.474Z",
+      "lastSeen": "2026-12-12T01:07:56.474Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-12T01:07:56.474Z"
     }
   ]
 }
