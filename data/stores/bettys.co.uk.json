@@ -50,29 +50,6 @@
       "lastWorkedAt": "2026-12-04T17:28:55.762Z"
     },
     {
-      "code": "WELCOME5",
-      "description": "Get £5 off orders over £35",
-      "type": "fixed",
-      "value": 5,
-      "minSpend": 35,
-      "expiry": "2026-11-13T23:59:59.000Z",
-      "source": "hukd",
-      "sources": [
-        "hukd"
-      ],
-      "url": "https://www.hotukdeals.com/vouchers/bettys.co.uk",
-      "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-11-12T14:26:09.672Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": true,
-      "lastWorkedAt": "2026-11-10T06:42:17.151Z",
-      "listedAt": null
-    },
-    {
       "code": "NEW24",
       "description": "Use this discount code to save £5 when you spend £35 or more",
       "type": "fixed",

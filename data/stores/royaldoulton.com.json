@@ -4,52 +4,6 @@
   "category": "general",
   "codes": [
     {
-      "code": "AFFSHIPRDUS",
-      "description": "Free shipping",
-      "type": "free_shipping",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji",
-        "coupert"
-      ],
-      "url": "https://royaldoulton.knoji.com/",
-      "addedAt": "2026-09-29T12:01:38.582Z",
-      "lastSeen": "2026-11-12T10:55:05.747Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
-      "listedAt": null
-    },
-    {
-      "code": "GORDON",
-      "description": "Free gift",
-      "type": "unknown",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji",
-        "coupert"
-      ],
-      "url": "https://royaldoulton.knoji.com/",
-      "addedAt": "2026-09-29T12:01:38.582Z",
-      "lastSeen": "2026-11-12T10:55:05.747Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
-      "listedAt": null
-    },
-    {
       "code": "RDWELCOME",
       "description": "15% Off Storewide at Royal Doult",
       "type": "percentage",
@@ -293,27 +247,6 @@
         "lastTested": null
       },
       "listedAt": "2026-11-15T13:21:02.946Z"
-    },
-    {
-      "code": "RDEXFD",
-      "description": "Free UK Delivery on all orders",
-      "type": "free_shipping",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "coupert",
-      "sources": [
-        "coupert"
-      ],
-      "url": "https://www.coupert.com/store/royaldoulton.com",
-      "addedAt": "2026-11-10T14:12:41.909Z",
-      "lastSeen": "2026-11-12T10:55:05.747Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "listedAt": null
     },
     {
       "code": "RDAFFUK150",

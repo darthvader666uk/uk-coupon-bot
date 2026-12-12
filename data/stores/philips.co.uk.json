@@ -121,11 +121,12 @@
       "expiry": "2026-11-30T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "savoo"
       ],
       "url": "https://www.hotukdeals.com/vouchers/philips.co.uk",
       "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-12T21:26:42.535Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -133,7 +134,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-27T06:47:47.779Z",
-      "listedAt": null
+      "listedAt": "2026-12-12T21:26:42.535Z"
     },
     {
       "code": "BONUS10",
@@ -154,7 +155,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-09T19:42:28.964Z"
+      "listedAt": null
     },
     {
       "code": "GIFT20",
@@ -162,20 +163,21 @@
       "type": "percentage",
       "value": 20,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-27T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "hukd"
       ],
       "url": "https://www.wethrift.com/codes/philips.co.uk",
       "addedAt": "2026-12-04T18:43:07.773Z",
-      "lastSeen": "2026-12-04T18:43:07.773Z",
+      "lastSeen": "2026-12-12T21:26:42.535Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-04T18:43:07.773Z"
+      "listedAt": "2026-12-12T21:26:42.535Z"
     },
     {
       "code": "REFURBISH10",
@@ -197,6 +199,27 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "LED15",
+      "description": "15% off Selected orders at Philips",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/philips-discount-codes",
+      "addedAt": "2026-12-12T21:26:42.535Z",
+      "lastSeen": "2026-12-12T21:26:42.535Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-12T21:26:42.535Z"
     }
   ]
 }
