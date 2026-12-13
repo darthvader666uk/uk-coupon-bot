@@ -35,11 +35,12 @@
       "expiry": "2026-11-16T23:59:00.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://www.hotukdeals.com/vouchers/warehouse.co.uk",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-11-23T16:49:22.916Z",
+      "lastSeen": "2026-12-13T01:51:01.735Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -47,7 +48,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-17T11:48:48.982Z",
-      "listedAt": null
+      "listedAt": "2026-12-13T01:51:01.735Z"
     },
     {
       "code": "WHND20",
@@ -58,11 +59,12 @@
       "expiry": "2026-11-12T23:59:00.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "wethrift"
       ],
       "url": "https://www.hotukdeals.com/vouchers/warehouse.co.uk",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-13T01:51:01.735Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -70,7 +72,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-07T05:30:47.152Z",
-      "listedAt": null
+      "listedAt": "2026-12-13T01:51:01.735Z"
     },
     {
       "code": "COASTND20",
@@ -152,13 +154,13 @@
       ],
       "url": "https://www.wethrift.com/codes/warehousefashion.com",
       "addedAt": "2026-11-15T16:55:22.243Z",
-      "lastSeen": "2026-12-07T23:35:33.768Z",
+      "lastSeen": "2026-12-13T01:51:01.735Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-07T23:35:33.768Z"
+      "listedAt": "2026-12-13T01:51:01.735Z"
     },
     {
       "code": "BR15ALL",
@@ -182,6 +184,174 @@
       "verified": true,
       "lastWorkedAt": "2026-11-21T06:12:06.733Z",
       "listedAt": null
+    },
+    {
+      "code": "UNIWH20",
+      "description": "Take 20% off at Warehouse with code UNIWH20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/warehousefashion.com",
+      "addedAt": "2026-12-13T01:51:01.735Z",
+      "lastSeen": "2026-12-13T01:51:01.735Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-13T01:51:01.735Z"
+    },
+    {
+      "code": "UNICO20",
+      "description": "Take 20% off at Warehouse with code UNICO20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/warehousefashion.com",
+      "addedAt": "2026-12-13T01:51:01.735Z",
+      "lastSeen": "2026-12-13T01:51:01.735Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-13T01:51:01.735Z"
+    },
+    {
+      "code": "UNING20",
+      "description": "Take 20% off at Warehouse with code UNING20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/warehousefashion.com",
+      "addedAt": "2026-12-13T01:51:01.735Z",
+      "lastSeen": "2026-12-13T01:51:01.735Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-13T01:51:01.735Z"
+    },
+    {
+      "code": "BR20NEWIN",
+      "description": "Take 20% off at Warehouse with code BR20NEWIN.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/warehousefashion.com",
+      "addedAt": "2026-12-13T01:51:01.735Z",
+      "lastSeen": "2026-12-13T01:51:01.735Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-13T01:51:01.735Z"
+    },
+    {
+      "code": "NTWCO20",
+      "description": "Save 20% on your order at Warehouse with code NTWCO20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/warehousefashion.com",
+      "addedAt": "2026-12-13T01:51:01.735Z",
+      "lastSeen": "2026-12-13T01:51:01.735Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-13T01:51:01.735Z"
+    },
+    {
+      "code": "WL15ALL",
+      "description": "Save 32% on your order at Warehouse with code WL15ALL.",
+      "type": "percentage",
+      "value": 32,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/warehousefashion.com",
+      "addedAt": "2026-12-13T01:51:01.735Z",
+      "lastSeen": "2026-12-13T01:51:01.735Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-13T01:51:01.735Z"
+    },
+    {
+      "code": "SINGLES20",
+      "description": "Take 20% off at Warehouse with code SINGLES20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/warehousefashion.com",
+      "addedAt": "2026-12-13T01:51:01.735Z",
+      "lastSeen": "2026-12-13T01:51:01.735Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-13T01:51:01.735Z"
+    },
+    {
+      "code": "UNIOA20",
+      "description": "Save 20% on your order at Warehouse with code UNIOA20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/warehousefashion.com",
+      "addedAt": "2026-12-13T01:51:01.735Z",
+      "lastSeen": "2026-12-13T01:51:01.735Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-13T01:51:01.735Z"
     }
   ]
 }
