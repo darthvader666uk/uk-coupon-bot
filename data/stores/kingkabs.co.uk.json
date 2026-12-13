@@ -54,17 +54,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "coupert"
       ],
       "url": "https://www.wethrift.com/codes/kingkabs.co.uk",
       "addedAt": "2026-10-31T20:01:33.278Z",
-      "lastSeen": "2026-11-27T19:31:51.605Z",
+      "lastSeen": "2026-12-13T08:35:23.812Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T19:31:51.605Z"
+      "listedAt": "2026-12-13T08:35:23.812Z"
     },
     {
       "code": "DM5",
@@ -117,17 +118,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "coupert"
       ],
       "url": "https://www.wethrift.com/codes/kingkabs.co.uk",
       "addedAt": "2026-11-11T17:49:54.508Z",
-      "lastSeen": "2026-11-27T19:31:51.605Z",
+      "lastSeen": "2026-12-13T08:35:23.812Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T19:31:51.605Z"
+      "listedAt": "2026-12-13T08:35:23.812Z"
     },
     {
       "code": "MAY15",
@@ -159,17 +161,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "coupert"
       ],
       "url": "https://www.wethrift.com/codes/kingkabs.co.uk",
       "addedAt": "2026-11-23T22:04:47.386Z",
-      "lastSeen": "2026-11-27T19:31:51.605Z",
+      "lastSeen": "2026-12-13T08:35:23.812Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T19:31:51.605Z"
+      "listedAt": "2026-12-13T08:35:23.812Z"
     },
     {
       "code": "SAVE10",
@@ -191,6 +194,90 @@
         "lastTested": null
       },
       "listedAt": "2026-11-27T19:31:51.605Z"
+    },
+    {
+      "code": "KK2",
+      "description": "Savings are available on your order",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kingkabs-co-uk",
+      "addedAt": "2026-12-13T08:35:23.812Z",
+      "lastSeen": "2026-12-13T08:35:23.812Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-13T08:35:23.812Z"
+    },
+    {
+      "code": "AUTUMN20",
+      "description": "20% off every ride through December 2026 (app required)",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kingkabs-co-uk",
+      "addedAt": "2026-12-13T08:35:23.812Z",
+      "lastSeen": "2026-12-13T08:35:23.812Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-13T08:35:23.812Z"
+    },
+    {
+      "code": "BID20",
+      "description": "Use Discount Code at KingKabs: Save 20%",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kingkabs-co-uk",
+      "addedAt": "2026-12-13T08:35:23.812Z",
+      "lastSeen": "2026-12-13T08:35:23.812Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-13T08:35:23.812Z"
+    },
+    {
+      "code": "RIDE5",
+      "description": "£5 off your first app booking",
+      "type": "fixed",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kingkabs-co-uk",
+      "addedAt": "2026-12-13T08:35:23.812Z",
+      "lastSeen": "2026-12-13T08:35:23.812Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-13T08:35:23.812Z"
     }
   ]
 }
