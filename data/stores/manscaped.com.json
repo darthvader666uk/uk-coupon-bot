@@ -1415,11 +1415,12 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "caramel"
       ],
       "url": "https://www.coupert.com/store/manscaped.com",
       "addedAt": "2026-12-10T21:40:17.983Z",
-      "lastSeen": "2026-12-10T21:40:17.983Z",
+      "lastSeen": "2026-12-13T20:41:39.017Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -1427,7 +1428,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-10T00:00:00Z",
-      "listedAt": "2026-12-10T21:40:17.983Z"
+      "listedAt": "2026-12-13T20:41:39.017Z"
     },
     {
       "code": "JUNGROAN15",
@@ -1640,6 +1641,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-10T21:40:17.983Z"
+    },
+    {
+      "code": "EARLYACCESS26",
+      "description": "When you use this MANSCAPED promo code, take 25% off your entire order upon checkout.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/manscaped.com",
+      "addedAt": "2026-12-13T20:41:39.017Z",
+      "lastSeen": "2026-12-13T20:41:39.017Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-13T20:41:39.017Z"
     }
   ]
 }

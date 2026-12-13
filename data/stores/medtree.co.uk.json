@@ -17,15 +17,15 @@
       ],
       "url": "https://www.coupert.com/store/medtree.co.uk",
       "addedAt": "2026-09-16T20:47:49.537Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-13T20:41:39.017Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-11-27T00:00:00Z",
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "lastWorkedAt": "2026-12-13T00:00:00Z",
+      "listedAt": "2026-12-13T20:41:39.017Z"
     },
     {
       "code": "BTMSTUDENT10",
@@ -41,15 +41,15 @@
       ],
       "url": "https://www.coupert.com/store/medtree.co.uk",
       "addedAt": "2026-09-16T20:47:49.537Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-13T20:41:39.017Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-11-27T00:00:00Z",
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "lastWorkedAt": "2026-12-13T00:00:00Z",
+      "listedAt": "2026-12-13T20:41:39.017Z"
     },
     {
       "code": "VAL10",
@@ -132,7 +132,7 @@
       ],
       "url": "https://www.coupert.com/store/medtree.co.uk",
       "addedAt": "2026-11-03T13:28:55.454Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-13T20:41:39.017Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -140,7 +140,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-10-07T00:00:00Z",
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-12-13T20:41:39.017Z"
     },
     {
       "code": "BESTSLEEP",
@@ -205,7 +205,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-11-10T14:12:41.909Z"
     },
     {
       "code": "SAVE5",
@@ -231,28 +231,6 @@
     },
     {
       "code": "FIRST20OFF",
-      "description": "",
-      "type": "unknown",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji"
-      ],
-      "url": "https://medtree.knoji.com/",
-      "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-11-24T16:33:07.720Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
-      "listedAt": "2026-11-24T16:33:07.720Z"
-    },
-    {
-      "code": "WELCOME5",
       "description": "",
       "type": "unknown",
       "value": null,
@@ -358,7 +336,28 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": null
+    },
+    {
+      "code": "BH10",
+      "description": "Enjoy Sale: 10% Off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/medtree.co.uk",
+      "addedAt": "2026-12-13T20:41:39.017Z",
+      "lastSeen": "2026-12-13T20:41:39.017Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-13T20:41:39.017Z"
     }
   ]
 }

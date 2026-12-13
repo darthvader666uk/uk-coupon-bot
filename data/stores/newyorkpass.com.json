@@ -729,17 +729,39 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "caramel"
       ],
       "url": "https://www.wethrift.com/codes/newyorkpass.com",
       "addedAt": "2026-12-08T21:57:46.037Z",
-      "lastSeen": "2026-12-08T21:57:46.037Z",
+      "lastSeen": "2026-12-13T20:41:39.017Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-08T21:57:46.037Z"
+      "listedAt": "2026-12-13T20:41:39.017Z"
+    },
+    {
+      "code": "25PC",
+      "description": "Score 25% off with code",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/newyorkpass.com",
+      "addedAt": "2026-12-13T20:41:39.017Z",
+      "lastSeen": "2026-12-13T20:41:39.017Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-13T20:41:39.017Z"
     }
   ]
 }

@@ -1225,28 +1225,6 @@
       "listedAt": "2026-11-25T16:23:21.938Z"
     },
     {
-      "code": "SHOP10",
-      "description": "",
-      "type": "unknown",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji"
-      ],
-      "url": "https://selfridges.knoji.com/",
-      "addedAt": "2026-11-13T13:56:08.358Z",
-      "lastSeen": "2026-11-13T13:56:08.358Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
-      "listedAt": null
-    },
-    {
       "code": "HOLIDAY",
       "description": "15% OFF",
       "type": "percentage",
@@ -1344,11 +1322,12 @@
       "sources": [
         "hukd",
         "caramel",
-        "wethrift"
+        "wethrift",
+        "savoo"
       ],
       "url": "https://www.hotukdeals.com/vouchers/selfridges.com",
       "addedAt": "2026-11-22T14:01:39.395Z",
-      "lastSeen": "2026-12-09T19:42:28.964Z",
+      "lastSeen": "2026-12-13T20:41:39.017Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -1356,7 +1335,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-20T20:03:20.679Z",
-      "listedAt": "2026-12-06T18:31:40.368Z"
+      "listedAt": "2026-12-13T20:41:39.017Z"
     },
     {
       "code": "AWR20",

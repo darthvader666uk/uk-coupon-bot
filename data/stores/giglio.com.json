@@ -317,18 +317,19 @@
       "expiry": null,
       "source": "knoji",
       "sources": [
-        "knoji"
+        "knoji",
+        "caramel"
       ],
       "url": "https://giglio.knoji.com/",
       "addedAt": "2026-09-15T10:50:48.606Z",
-      "lastSeen": "2026-11-20T14:44:37.428Z",
+      "lastSeen": "2026-12-13T20:41:39.017Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-20T14:44:37.428Z"
+      "listedAt": "2026-12-13T20:41:39.017Z"
     },
     {
       "code": "MID35",
@@ -995,25 +996,26 @@
     },
     {
       "code": "SAVE10",
-      "description": "",
-      "type": "unknown",
-      "value": null,
+      "description": "Score 10% off with coupon code",
+      "type": "percentage",
+      "value": 10,
       "minSpend": null,
       "expiry": null,
       "source": "knoji",
       "sources": [
-        "knoji"
+        "knoji",
+        "caramel"
       ],
       "url": "https://giglio.knoji.com/",
       "addedAt": "2026-11-16T14:24:39.411Z",
-      "lastSeen": "2026-11-20T14:44:37.428Z",
+      "lastSeen": "2026-12-13T20:41:39.017Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-20T14:44:37.428Z"
+      "listedAt": "2026-12-13T20:41:39.017Z"
     },
     {
       "code": "HOTJAN15",
@@ -1241,11 +1243,12 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "caramel"
       ],
       "url": "https://www.coupert.com/store/giglio.com",
       "addedAt": "2026-12-10T21:40:17.983Z",
-      "lastSeen": "2026-12-10T21:40:17.983Z",
+      "lastSeen": "2026-12-13T20:41:39.017Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -1253,7 +1256,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-10T00:00:00Z",
-      "listedAt": "2026-12-10T21:40:17.983Z"
+      "listedAt": "2026-12-13T20:41:39.017Z"
     },
     {
       "code": "W20-YM9EO7",
@@ -1296,6 +1299,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-10T21:40:17.983Z"
+    },
+    {
+      "code": "MIDVIP30",
+      "description": "Enter this coupon code at checkout and get up to a 65% discount on your order.",
+      "type": "percentage",
+      "value": 65,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/giglio.com",
+      "addedAt": "2026-12-13T20:41:39.017Z",
+      "lastSeen": "2026-12-13T20:41:39.017Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-13T20:41:39.017Z"
     }
   ]
 }

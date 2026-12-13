@@ -722,17 +722,18 @@
         "wethrift",
         "coupert",
         "hukd",
-        "knoji"
+        "knoji",
+        "caramel"
       ],
       "url": "https://www.wethrift.com/codes/notino.co.uk",
       "addedAt": "2026-11-11T08:20:16.325Z",
-      "lastSeen": "2026-12-08T21:57:46.037Z",
+      "lastSeen": "2026-12-13T20:41:39.017Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-08T21:57:46.037Z",
+      "listedAt": "2026-12-13T20:41:39.017Z",
       "verified": true,
       "lastWorkedAt": "2026-11-09T12:39:32.388Z"
     },
@@ -1072,17 +1073,18 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "caramel"
       ],
       "url": "https://uk.coupert.com/promo-code/notino-uk",
       "addedAt": "2026-11-23T07:35:27.905Z",
-      "lastSeen": "2026-11-23T07:35:27.905Z",
+      "lastSeen": "2026-12-13T20:41:39.017Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-13T20:41:39.017Z"
     },
     {
       "code": "BLACKAPP",
@@ -1095,17 +1097,18 @@
       "sources": [
         "coupert",
         "wethrift",
-        "hukd"
+        "hukd",
+        "caramel"
       ],
       "url": "https://uk.coupert.com/promo-code/notino-uk",
       "addedAt": "2026-11-25T07:01:30.838Z",
-      "lastSeen": "2026-12-08T21:57:46.037Z",
+      "lastSeen": "2026-12-13T20:41:39.017Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-08T21:57:46.037Z",
+      "listedAt": "2026-12-13T20:41:39.017Z",
       "verified": true,
       "lastWorkedAt": "2026-11-19T09:21:18.545Z"
     },
@@ -1436,17 +1439,18 @@
       "source": "coupert",
       "sources": [
         "coupert",
-        "wethrift"
+        "wethrift",
+        "caramel"
       ],
       "url": "https://uk.coupert.com/promo-code/notino-uk",
       "addedAt": "2026-12-07T21:22:47.788Z",
-      "lastSeen": "2026-12-09T23:06:16.381Z",
+      "lastSeen": "2026-12-13T20:41:39.017Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-09T23:06:16.381Z"
+      "listedAt": "2026-12-13T20:41:39.017Z"
     },
     {
       "code": "CHRISTMASAPP",
@@ -1489,6 +1493,69 @@
         "lastTested": null
       },
       "listedAt": "2026-12-09T23:06:16.381Z"
+    },
+    {
+      "code": "20XMAS",
+      "description": "Save 20% off with code",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/notino.co.uk",
+      "addedAt": "2026-12-13T20:41:39.017Z",
+      "lastSeen": "2026-12-13T20:41:39.017Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-13T20:41:39.017Z"
+    },
+    {
+      "code": "NEWYEAR",
+      "description": "Save 15% off with coupon",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/notino.co.uk",
+      "addedAt": "2026-12-13T20:41:39.017Z",
+      "lastSeen": "2026-12-13T20:41:39.017Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-13T20:41:39.017Z"
+    },
+    {
+      "code": "ALL15",
+      "description": "Get 15% off with promo code",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/notino.co.uk",
+      "addedAt": "2026-12-13T20:41:39.017Z",
+      "lastSeen": "2026-12-13T20:41:39.017Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-13T20:41:39.017Z"
     }
   ]
 }
