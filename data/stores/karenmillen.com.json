@@ -212,11 +212,12 @@
       "source": "coupert",
       "sources": [
         "coupert",
-        "knoji"
+        "knoji",
+        "caramel"
       ],
       "url": "https://www.coupert.com/store/karenmillen.com",
       "addedAt": "2026-09-23T10:34:34.457Z",
-      "lastSeen": "2026-11-25T16:23:21.938Z",
+      "lastSeen": "2026-12-14T23:35:38.170Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -224,7 +225,7 @@
       },
       "verified": false,
       "lastWorkedAt": "2026-10-07T00:00:00Z",
-      "listedAt": "2026-11-25T16:23:21.938Z"
+      "listedAt": "2026-12-14T23:35:38.170Z"
     },
     {
       "code": "KMALEX15",
@@ -1150,6 +1151,48 @@
         "lastTested": null
       },
       "listedAt": "2026-11-27T19:31:51.605Z"
+    },
+    {
+      "code": "KMVANESSA15",
+      "description": "15% Off Storewide at Karen Millen UK",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/karenmillen.com",
+      "addedAt": "2026-12-14T23:35:38.170Z",
+      "lastSeen": "2026-12-14T23:35:38.170Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-14T23:35:38.170Z"
+    },
+    {
+      "code": "KMVOUCH15",
+      "description": "15% Off (Storewide) at Karen Millen UK",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/karenmillen.com",
+      "addedAt": "2026-12-14T23:35:38.170Z",
+      "lastSeen": "2026-12-14T23:35:38.170Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-14T23:35:38.170Z"
     }
   ]
 }
