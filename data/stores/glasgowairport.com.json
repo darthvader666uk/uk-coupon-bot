@@ -75,17 +75,81 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "wethrift"
       ],
       "url": "https://uk.coupert.com/promo-code/glasgow-airport",
       "addedAt": "2026-12-12T23:42:42.005Z",
-      "lastSeen": "2026-12-12T23:42:42.005Z",
+      "lastSeen": "2026-12-14T01:41:50.738Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-12T23:42:42.005Z"
+      "listedAt": "2026-12-14T01:41:50.738Z"
+    },
+    {
+      "code": "GLA-BF26-PARK",
+      "description": "Save up to 20% on parking at Glasgow Airport with code GLA-BF26-PARK.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/glasgowairport.com",
+      "addedAt": "2026-12-14T01:41:50.738Z",
+      "lastSeen": "2026-12-14T01:41:50.738Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-14T01:41:50.738Z"
+    },
+    {
+      "code": "MAY-LOUNGE-10",
+      "description": "10% off Lomond and Upperdeck Lounge Access",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/glasgowairport.com",
+      "addedAt": "2026-12-14T01:41:50.738Z",
+      "lastSeen": "2026-12-14T01:41:50.738Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-14T01:41:50.738Z"
+    },
+    {
+      "code": "SPOOKY-PARK-13",
+      "description": "13% off Airport Parking",
+      "type": "percentage",
+      "value": 13,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/glasgowairport.com",
+      "addedAt": "2026-12-14T01:41:50.738Z",
+      "lastSeen": "2026-12-14T01:41:50.738Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-14T01:41:50.738Z"
     }
   ]
 }

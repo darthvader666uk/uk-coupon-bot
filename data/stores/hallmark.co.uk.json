@@ -406,17 +406,18 @@
       "expiry": null,
       "source": "savoo",
       "sources": [
-        "savoo"
+        "savoo",
+        "wethrift"
       ],
       "url": "https://www.savoo.co.uk/brands/hallmark-discount-codes",
       "addedAt": "2026-11-10T14:12:41.909Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-14T01:41:50.738Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-14T01:41:50.738Z"
     },
     {
       "code": "SUMMER50",
@@ -651,13 +652,76 @@
       ],
       "url": "https://www.wethrift.com/codes/hallmark.co.uk",
       "addedAt": "2026-12-10T00:44:28.915Z",
-      "lastSeen": "2026-12-10T00:44:28.915Z",
+      "lastSeen": "2026-12-14T01:41:50.738Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-10T00:44:28.915Z"
+      "listedAt": "2026-12-14T01:41:50.738Z"
+    },
+    {
+      "code": "STUDENT25",
+      "description": "Save 25% on your order at Hallmark UK with code STUDENT25.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/hallmark.co.uk",
+      "addedAt": "2026-12-14T01:41:50.738Z",
+      "lastSeen": "2026-12-14T01:41:50.738Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-14T01:41:50.738Z"
+    },
+    {
+      "code": "PERSONAL40",
+      "description": "Get 40% off personalised cards at Hallmark UK with code PERSONAL40.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/hallmark.co.uk",
+      "addedAt": "2026-12-14T01:41:50.738Z",
+      "lastSeen": "2026-12-14T01:41:50.738Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-14T01:41:50.738Z"
+    },
+    {
+      "code": "AUG30",
+      "description": "Get 30% off offers at Hallmark UK with code AUG30.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/hallmark.co.uk",
+      "addedAt": "2026-12-14T01:41:50.738Z",
+      "lastSeen": "2026-12-14T01:41:50.738Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-14T01:41:50.738Z"
     }
   ]
 }
