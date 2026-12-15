@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         UK Coupon Checker
 // @namespace    https://github.com/darthvader666uk/uk-coupon-bot
-// @version      2.6.1
-// @description  Shows available UK coupon codes for the current store. Copies a code and fills the promo box for you — you press Apply.
+// @version      2.7.0
+// @description  Shows available UK coupon codes for the current store. Copies a code and fills the promo box for you — you press Apply (on eBay it presses Apply and reads the answer).
 // @updateURL    https://raw.githubusercontent.com/darthvader666uk/uk-coupon-bot/main/tampermonkey/UK%20Coupon%20Checker.user.js
 // @downloadURL  https://raw.githubusercontent.com/darthvader666uk/uk-coupon-bot/main/tampermonkey/UK%20Coupon%20Checker.user.js
 // @match        https://*/*
@@ -68,6 +68,11 @@
   const TOKEN_KEY = "ukcp_github_token";
   // `domain::CODE` -> ISO time, so toggling a vote can't file the same report twice.
   const REPORTED_KEY = "ukcp_reported";
+  // Basket results (state.tested) saved per eBay checkout, keyed by the
+  // `sessionid` in pay.ebay.co.uk's URL: a reload keeps them, a new checkout
+  // (a changed basket) starts fresh. Kept 2 days.
+  const TESTED_KEY = "ukcp_tested";
+  const TESTED_TTL_MS = 2 * 86400000;
 
   // ─── SMALL HELPERS ───────────────────────────────────────────────────────
   const log = (...args) => console.log("[UK Coupon Checker]", ...args);
@@ -103,6 +108,25 @@
   }
 
   // ─── PERSISTED STATE ─────────────────────────────────────────────────────
+  function basketKey() {
+    const sid = new URLSearchParams(location.search).get("sessionid");
+    return state.domain === "ebay.co.uk" && sid ? `ebay:${sid}` : null;
+  }
+
+  function loadTested() {
+    const key = basketKey();
+    return (key && readObject(TESTED_KEY)[key]?.codes) || {};
+  }
+
+  function saveTested() {
+    const key = basketKey();
+    if (!key) return;
+    const all = readObject(TESTED_KEY);
+    for (const k of Object.keys(all)) if (Date.now() - all[k].savedAt > TESTED_TTL_MS) delete all[k];
+    all[key] = { savedAt: Date.now(), codes: state.tested };
+    GM_setValue(TESTED_KEY, all);
+  }
+
   function readObject(key) {
     const raw = GM_getValue(key, null);
     if (!raw) return {};
@@ -536,6 +560,7 @@
       .ukcp-link:hover { color: #fff; }
       .ukcp-link:disabled { opacity: .5; cursor: wait; }
       .ukcp-foot { gap: 10px; }
+      .ukcp-section { padding: 10px 8px 4px; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--ukcp-muted); border-top: 1px solid rgba(255,255,255,.1); margin-top: 6px; }
       .ukcp-empty { padding: 24px 16px; text-align: center; color: var(--ukcp-muted); font-size: 12px; }
     `);
   }
@@ -559,8 +584,9 @@
     el.className = "ukcp-status" + (ok ? " ukcp-ok" : "");
   }
 
+  /** The badge count: codes still worth trying here, so not voted down or turned down by this basket. */
   function visibleCodes() {
-    return state.codes.filter((c) => getVote(state.domain, c.code) !== "down");
+    return state.codes.filter((c) => getVote(state.domain, c.code) !== "down" && state.tested[c.code]?.worked !== false);
   }
 
   function togglePanel(force) {
@@ -582,13 +608,171 @@
     const input = findPromoInput();
 
     if (input) {
+      // While eBay is still answering the last code, fill nothing: a new value
+      // in the box would be read against the old answer.
+      if (state.ebayReading) return setStatus("Still waiting for eBay's answer on the last code.");
       fillInput(input, codeObj.code);
+      if (state.domain === "ebay.co.uk" && (await ebayPressApply(input))) return;
       setStatus(`"${codeObj.code}" copied and filled — now press the site's Apply button.`, true);
     } else if (copied) {
       setStatus(`"${codeObj.code}" copied. Paste it into the promo box yourself.`, true);
     } else {
       setStatus(`Couldn't copy automatically — select and copy "${codeObj.code}" manually.`);
     }
+  }
+
+  // ─── EBAY RESULT READER ──────────────────────────────────────────────────
+  /*
+   * eBay only. Clicking a code fills the box and presses eBay's Apply for you,
+   * but only a button INSIDE the voucher box whose whole label is "Apply" or
+   * "Redeem", and only once eBay has enabled it. "Confirm and pay" sits
+   * outside the box and never matches, so the v1 risk (pressing the wrong
+   * button) doesn't arise. No enabled Apply within 2 seconds: nothing is
+   * pressed and you press it yourself. One code per click, never a sweep.
+   * After Apply (pressed by this or by you) it reads eBay's answer next to the
+   * voucher box and acts on it, for codes in this list only:
+   *   restricted (some of your items, minimum spend, already used)
+   *       -> "not for this basket" tag, NOT reported
+   *   dead (invalid, expired)     -> thumbs-down, which files the report
+   *   accepted                    -> thumbs-up
+   * Restricted is checked first, and anything unrecognised is left alone and
+   * logged: "can't be applied to some of your items" means the code is live
+   * but not for these items, and reporting it would delete it for everyone.
+   * Only lines that appear after the click count, so the answer to the last
+   * code isn't read as the answer to this one.
+   */
+  const EBAY_RESTRICTED_RE = /some of your items|not eligible|isn't eligible|minimum|at least £|spend (?:£|over|at least)|only (?:valid|applies|available)|excluded|can't be (?:used|combined) with|cannot be (?:used|combined) with|already (?:been )?(?:used|redeemed)|selected (?:items|sellers)/i;
+  const EBAY_DEAD_RE = /invalid|(?:isn't|is not|not) (?:a )?valid|expired|no longer (?:valid|available|active)|does(?:n't| not) exist|not recogni[sz]ed|\bended\b/i;
+  const EBAY_OK_RE = /applied|redeemed|you saved|you're saving/i;
+  const NEGATION_RE = /can't|cannot|couldn't|unable|\bnot\b|isn't|sorry/i;
+  const EBAY_WAIT_MS = 10000;
+  const EBAY_SETTLE_MS = 3000;
+
+  /** The voucher box and its message, without climbing into the whole page. */
+  function ebayVoucherArea(input) {
+    let area = input.parentElement;
+    for (let i = 0; i < 5 && area?.parentElement; i++) {
+      if ((area.parentElement.innerText || "").length > 300) break;
+      area = area.parentElement;
+    }
+    return area;
+  }
+
+  function areaLines(area) {
+    return (area?.isConnected ? area.innerText || "" : "")
+      .replace(/[‘’]/g, "'")
+      .split("\n")
+      .map((l) => l.trim())
+      .filter((l) => l && l.length < 200);
+  }
+
+  /** True when the code shows as page text (an applied-voucher line), outside this panel. */
+  function pageShowsCode(code) {
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+      if (node.parentElement?.closest("#ukcp-panel, #ukcp-badge")) continue;
+      if (node.nodeValue.toUpperCase().includes(code)) return true;
+    }
+    return false;
+  }
+
+  function ebayVerdict(lines) {
+    const find = (re, skip) => lines.find((l) => re.test(l) && !(skip && skip.test(l)));
+    let line = find(EBAY_RESTRICTED_RE);
+    if (line) return { verdict: "restricted", line };
+    line = find(EBAY_DEAD_RE);
+    if (line) return { verdict: "dead", line };
+    line = find(EBAY_OK_RE, NEGATION_RE);
+    if (line) return { verdict: "ok", line };
+    return null;
+  }
+
+  function actOnEbayVerdict(codeObj, { verdict, line }) {
+    const code = codeObj.code;
+    log(`eBay said "${line}" for ${code}: ${verdict}`);
+    if (verdict === "dead") {
+      // handleVote toggles, so only call it when the code isn't already down.
+      if (getVote(state.domain, code) !== "down") handleVote(codeObj, "down");
+      return;
+    }
+    state.tested[code] = { worked: verdict === "ok", saving: 0 };
+    saveTested();
+    if (verdict === "ok") setVote(state.domain, code, "up");
+    state.codes = sortCodes(state.codes);
+    renderList();
+    updateBadgeCount();
+    if (verdict === "ok") setStatus(`eBay accepted "${code}", marked as working.`, true);
+    else setStatus(`eBay: "${line}" Not reported, "${code}" may work on other items.`);
+  }
+
+  async function readEbayAnswer(input) {
+    const code = (input.value || "").trim().toUpperCase();
+    const codeObj = state.codes.find((c) => c.code.toUpperCase() === code);
+    if (!codeObj || state.ebayReading) return;
+    state.ebayReading = true;
+    const area = ebayVoucherArea(input);
+    const before = new Set(areaLines(area));
+    const shownBefore = code.length >= 4 && pageShowsCode(code);
+    const started = Date.now();
+    setStatus(`Waiting for eBay's answer on "${codeObj.code}"…`);
+    try {
+      while (Date.now() - started < EBAY_WAIT_MS) {
+        await new Promise((r) => setTimeout(r, 400));
+        // eBay may re-render the box, so find it again if the old one is gone.
+        const now = area?.isConnected ? area : ebayVoucherArea(findPromoInput() || input);
+        const lines = areaLines(now);
+        const fresh = lines.filter((l) => !before.has(l));
+        // The same message twice in a row adds no new line, so after a few
+        // seconds read the whole box.
+        const result = ebayVerdict(fresh) || (Date.now() - started > EBAY_SETTLE_MS ? ebayVerdict(lines) : null);
+        if (result) return actOnEbayVerdict(codeObj, result);
+        if (!shownBefore && code.length >= 4 && pageShowsCode(code)) {
+          return actOnEbayVerdict(codeObj, { verdict: "ok", line: `${code} shown on the page` });
+        }
+      }
+      log(`no eBay answer recognised for ${code}:`, areaLines(area));
+      setStatus(`Couldn't read eBay's answer for "${codeObj.code}". Vote it yourself.`);
+    } finally {
+      state.ebayReading = false;
+    }
+  }
+
+  /** eBay's own Apply button inside the voucher box, once it's enabled. */
+  function ebayApplyButton(input) {
+    const area = ebayVoucherArea(input);
+    if (!area) return null;
+    return [...area.querySelectorAll("button, [role='button'], input[type='submit']")].find(
+      (b) => /^\s*(apply|redeem)\s*$/i.test(b.innerText || b.value || "")
+        && !b.disabled && b.getAttribute("aria-disabled") !== "true"
+    ) || null;
+  }
+
+  /** Press Apply for a code just filled. The click listener below then reads the answer. */
+  async function ebayPressApply(input) {
+    // eBay enables Apply on its next render after the box changes.
+    for (let i = 0; i < 10; i++) {
+      await new Promise((r) => setTimeout(r, 200));
+      const btn = ebayApplyButton(input);
+      if (btn) {
+        btn.click();
+        return true;
+      }
+    }
+    return false;
+  }
+
+  /** Listen for the Apply click (or Enter in the box) on eBay's checkout. */
+  function watchEbayApply() {
+    document.addEventListener("click", (e) => {
+      const btn = e.target.closest?.("button, [role='button'], input[type='submit']");
+      if (!btn || btn.closest("#ukcp-panel")) return;
+      if (!/^\s*(apply|redeem)\b/i.test(btn.innerText || btn.value || "")) return;
+      const input = findPromoInput();
+      if (input && ebayVoucherArea(input)?.contains(btn)) readEbayAnswer(input);
+    }, true);
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && e.target === findPromoInput()) readEbayAnswer(e.target);
+    }, true);
   }
 
   const reportsInFlight = new Set();
@@ -930,7 +1114,18 @@
       list.innerHTML = `<div class="ukcp-empty">No codes for this store.</div>`;
       return;
     }
-    for (const c of codes) list.appendChild(buildCodeItem(c));
+    // Codes this basket turned down (eBay's "can't be applied to some of your
+    // items", or a failed Shopify basket test) still work elsewhere, so they
+    // get their own section at the bottom instead of being hidden or reported.
+    const notHere = (c) => state.tested[c.code]?.worked === false && getVote(state.domain, c.code) !== "down";
+    for (const c of codes.filter((c) => !notHere(c))) list.appendChild(buildCodeItem(c));
+    const rest = codes.filter(notHere);
+    if (!rest.length) return;
+    const head = document.createElement("div");
+    head.className = "ukcp-section";
+    head.textContent = `Not for this basket (${rest.length})`;
+    list.appendChild(head);
+    for (const c of rest) list.appendChild(buildCodeItem(c));
   }
 
   function buildUI() {
@@ -1003,6 +1198,7 @@
 
     renderList();
     refreshStatusForPage();
+    if (state.domain === "ebay.co.uk") watchEbayApply();
   }
 
   // ─── ENTRY POINT ─────────────────────────────────────────────────────────
@@ -1070,6 +1266,7 @@
     // state.domain first: sortCodes reads your saved votes, which are keyed by
     // domain, so sorting before this would rank everything as unvoted.
     state.domain = domain;
+    state.tested = loadTested();
     state.storeName = store.name || domain;
 
     const codes = sortCodes(store.codes || []);
