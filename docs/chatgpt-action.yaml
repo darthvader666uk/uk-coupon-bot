@@ -1,0 +1,105 @@
+# UK Coupon Bot as a ChatGPT Custom GPT Action.
+#
+# Setup: Custom GPT > Configure > Create new action > paste this whole file
+# (or "Import from URL" with its raw GitHub link). Authentication: None.
+#
+# Served through jsDelivr, not raw.githubusercontent.com: jsDelivr sends
+# application/json (raw sends text/plain), but caches up to 12 hours.
+#
+# Paste into the GPT's Instructions box:
+#
+#   To find UK discount codes, call getShopCodes with the shop's domain
+#   (e.g. boots.co.uk, argos.co.uk, amazon.co.uk). Try .co.uk first, then .com.
+#   Only call listShops if both 404, and look the shop up in "aliases" first.
+#   Only offer codes where lastSeen is in the last 4 days, expiry is null or in
+#   the future, and value is set. Rank codes with 2+ entries in "sources" first.
+#   Codes are scraped and almost never tested: say so, and never promise one
+#   works. Quote minSpend and the description, which often says "selected".
+#
+# Size note: GPT Actions cut off very large responses. index.json is ~160 KB
+# and a few big shops (john-lewis.co.uk, currentbody.com) are over 100 KB, so
+# the GPT may only see part of those.
+
+openapi: 3.1.0
+info:
+  title: UK Coupon Bot
+  version: 1.0.0
+  description: UK shop discount codes, scraped hourly from Savoo, Knoji, GG.deals, Coupert, Caramel, Wethrift and HotUKDeals. Read-only, no key.
+servers:
+  - url: https://cdn.jsdelivr.net/gh/darthvader666uk/uk-coupon-bot@main/data
+paths:
+  /stores/{domain}.json:
+    get:
+      operationId: getShopCodes
+      summary: Discount codes for one UK shop
+      description: All known codes for a shop, by domain. Returns 404 if the shop is unknown. Filter by lastSeen (last 4 days) and expiry before offering a code.
+      parameters:
+        - name: domain
+          in: path
+          required: true
+          description: Shop domain, lower case, no www, e.g. boots.co.uk
+          schema:
+            type: string
+      responses:
+        "200":
+          description: The shop and its codes
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Store"
+        "404":
+          description: No such shop. Try the other domain ending, or listShops.
+  /index.json:
+    get:
+      operationId: listShops
+      summary: Every shop domain and its code count
+      description: Large (~160 KB). Use only when getShopCodes 404s. "aliases" maps other domains to the main one, "stores" maps domain to code count.
+      responses:
+        "200":
+          description: Shop index
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  meta:
+                    type: object
+                    properties:
+                      updatedAt: { type: string, format: date-time }
+                      totalStores: { type: integer }
+                      totalCodes: { type: integer }
+                  aliases:
+                    type: object
+                    additionalProperties: { type: string }
+                  stores:
+                    type: object
+                    additionalProperties: { type: integer }
+components:
+  schemas:
+    Store:
+      type: object
+      properties:
+        domain: { type: string }
+        name: { type: string }
+        category: { type: string }
+        codes:
+          type: array
+          items:
+            $ref: "#/components/schemas/Code"
+    Code:
+      type: object
+      properties:
+        code: { type: string }
+        description: { type: string }
+        type: { type: string, description: "percentage, fixed, free_shipping, bogo, extra_discount or unknown" }
+        value: { type: ["number", "null"], description: "Percent or pounds off, by type" }
+        minSpend: { type: ["number", "null"] }
+        expiry: { type: ["string", "null"], format: date-time }
+        sources: { type: array, items: { type: string } }
+        lastSeen: { type: string, format: date-time, description: "Last time a source still listed it" }
+        verified: { type: boolean, description: "A source site says verified. Not our own test." }
+        testResults:
+          type: object
+          properties:
+            total: { type: integer }
+            worked: { type: integer }
