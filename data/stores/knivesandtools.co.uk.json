@@ -22,7 +22,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-13T08:35:23.812Z"
+      "listedAt": null
     },
     {
       "code": "LOVE20",
@@ -43,7 +43,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-13T08:35:23.812Z"
+      "listedAt": null
     },
     {
       "code": "SPYDERCOSALT15",
@@ -64,7 +64,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-13T08:35:23.812Z"
+      "listedAt": null
     },
     {
       "code": "SAVE10",
@@ -85,7 +85,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-13T08:35:23.812Z"
+      "listedAt": null
     },
     {
       "code": "NEWKNIVES",
@@ -106,7 +106,112 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-13T08:35:23.812Z"
+      "listedAt": null
+    },
+    {
+      "code": "KTEXCLUSIVE10",
+      "description": "Save 10% at Knives and Tools using Promo Code",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/knivesandtools-uk",
+      "addedAt": "2026-12-15T04:21:29.986Z",
+      "lastSeen": "2026-12-15T04:21:29.986Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-15T04:21:29.986Z"
+    },
+    {
+      "code": "OUTDOOR40",
+      "description": "Use Discount Code at Knives and Tools: Save 40%",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/knivesandtools-uk",
+      "addedAt": "2026-12-15T04:21:29.986Z",
+      "lastSeen": "2026-12-15T04:21:29.986Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-15T04:21:29.986Z"
+    },
+    {
+      "code": "KAT20",
+      "description": "Use Promo Code at Knives and Tools: Save 20%",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/knivesandtools-uk",
+      "addedAt": "2026-12-15T04:21:29.986Z",
+      "lastSeen": "2026-12-15T04:21:29.986Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-15T04:21:29.986Z"
+    },
+    {
+      "code": "SHARPEN10",
+      "description": "10% Off Knives and Tools Discount Code – Limited Offer",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/knivesandtools-uk",
+      "addedAt": "2026-12-15T04:21:29.986Z",
+      "lastSeen": "2026-12-15T04:21:29.986Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-15T04:21:29.986Z"
+    },
+    {
+      "code": "WELCOME",
+      "description": "Save More With This Code",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/knivesandtools-uk",
+      "addedAt": "2026-12-15T04:21:29.986Z",
+      "lastSeen": "2026-12-15T04:21:29.986Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-15T04:21:29.986Z"
     }
   ]
 }
