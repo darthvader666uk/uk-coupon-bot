@@ -70,7 +70,8 @@
   const REPORTED_KEY = "ukcp_reported";
   // Basket results (state.tested) saved per eBay checkout, keyed by the
   // `sessionid` in pay.ebay.co.uk's URL: a reload keeps them, a new checkout
-  // (a changed basket) starts fresh. Kept 2 days.
+  // (a changed basket) starts fresh. Other shops have no basket id in the URL,
+  // so theirs are kept per shop. Kept 2 days.
   const TESTED_KEY = "ukcp_tested";
   const TESTED_TTL_MS = 2 * 86400000;
 
@@ -110,7 +111,7 @@
   // ─── PERSISTED STATE ─────────────────────────────────────────────────────
   function basketKey() {
     const sid = new URLSearchParams(location.search).get("sessionid");
-    return state.domain === "ebay.co.uk" && sid ? `ebay:${sid}` : null;
+    return state.domain === "ebay.co.uk" && sid ? `ebay:${sid}` : `shop:${state.domain}`;
   }
 
   function loadTested() {
@@ -612,7 +613,12 @@
       // in the box would be read against the old answer.
       if (state.ebayReading) return setStatus("Still waiting for eBay's answer on the last code.");
       fillInput(input, codeObj.code);
-      if (state.domain === "ebay.co.uk" && (await ebayPressApply(input))) return;
+      if (state.domain === "ebay.co.uk") {
+        if (Date.now() < GM_getValue(EBAY_PAUSE_KEY, 0)) {
+          return setStatus(`"${codeObj.code}" filled. Press Apply yourself: auto-apply is paused after eBay's security check.`, true);
+        }
+        if (await ebayPressApply(input)) return;
+      }
       setStatus(`"${codeObj.code}" copied and filled — now press the site's Apply button.`, true);
     } else if (copied) {
       setStatus(`"${codeObj.code}" copied. Paste it into the promo box yourself.`, true);
@@ -641,10 +647,16 @@
    * Only lines that appear after the click count, so the answer to the last
    * code isn't read as the answer to this one.
    */
-  const EBAY_RESTRICTED_RE = /some of your items|not eligible|isn't eligible|minimum|at least £|spend (?:£|over|at least)|only (?:valid|applies|available)|excluded|can't be (?:used|combined) with|cannot be (?:used|combined) with|already (?:been )?(?:used|redeemed)|selected (?:items|sellers)/i;
-  const EBAY_DEAD_RE = /invalid|(?:isn't|is not|not) (?:a )?valid|expired|no longer (?:valid|available|active)|does(?:n't| not) exist|not recogni[sz]ed|\bended\b/i;
+  const EBAY_RESTRICTED_RE = /some of your items|(?:can't|cannot) be applied to your order|not eligible|isn't eligible|minimum|at least £|spend (?:£|over|at least)|only (?:valid|applies|available)|excluded|can't be (?:used|combined) with|cannot be (?:used|combined) with|already (?:been )?(?:used|redeemed)|selected (?:items|sellers)/i;
+  const EBAY_DEAD_RE = /wrong code|invalid|(?:isn't|is not|not) (?:a )?valid|expired|no longer (?:valid|available|active)|does(?:n't| not) exist|not recogni[sz]ed|\bended\b/i;
   const EBAY_OK_RE = /applied|redeemed|you saved|you're saving/i;
   const NEGATION_RE = /can't|cannot|couldn't|unable|\bnot\b|isn't|sorry/i;
+  // Too many codes too fast and eBay asks for a security check ("Complete the
+  // security challenge to continue"). That says nothing about the code, so no
+  // vote, and auto-apply stops for a while so it doesn't keep tripping it.
+  const EBAY_CHALLENGE_RE = /security challenge|captcha|verify (?:that )?you're (?:a )?human|verify you are (?:a )?human/i;
+  const EBAY_PAUSE_KEY = "ukcp_ebay_pause_until";
+  const EBAY_PAUSE_MS = 15 * 60000;
   const EBAY_WAIT_MS = 10000;
   const EBAY_SETTLE_MS = 3000;
 
@@ -678,7 +690,9 @@
 
   function ebayVerdict(lines) {
     const find = (re, skip) => lines.find((l) => re.test(l) && !(skip && skip.test(l)));
-    let line = find(EBAY_RESTRICTED_RE);
+    let line = find(EBAY_CHALLENGE_RE);
+    if (line) return { verdict: "challenge", line };
+    line = find(EBAY_RESTRICTED_RE);
     if (line) return { verdict: "restricted", line };
     line = find(EBAY_DEAD_RE);
     if (line) return { verdict: "dead", line };
@@ -690,6 +704,11 @@
   function actOnEbayVerdict(codeObj, { verdict, line }) {
     const code = codeObj.code;
     log(`eBay said "${line}" for ${code}: ${verdict}`);
+    if (verdict === "challenge") {
+      GM_setValue(EBAY_PAUSE_KEY, Date.now() + EBAY_PAUSE_MS);
+      setStatus(`eBay wants a security check, so "${code}" wasn't tested. Complete it, then press Apply yourself. Auto-apply is paused for 15 minutes.`);
+      return;
+    }
     if (verdict === "dead") {
       // handleVote toggles, so only call it when the code isn't already down.
       if (getVote(state.domain, code) !== "down") handleVote(codeObj, "down");
@@ -1017,6 +1036,19 @@
     }
   }
 
+  /** The ⊘ button: mark or unmark a code as not for this basket. Never reported. */
+  function toggleNotHere(codeObj) {
+    const code = codeObj.code;
+    const was = state.tested[code]?.worked === false;
+    if (was) delete state.tested[code];
+    else state.tested[code] = { worked: false, saving: 0 };
+    saveTested();
+    state.codes = sortCodes(state.codes);
+    renderList();
+    updateBadgeCount();
+    setStatus(was ? `"${code}" back in the main list.` : `"${code}" moved to Not for this basket. Not reported.`, !was);
+  }
+
   function handleVote(codeObj, vote) {
     // After a 👎 the list re-sorts and the next code slides under the same
     // button, so a double-click would report two codes. Ignore a second 👎
@@ -1088,6 +1120,7 @@
       </div>
       <div class="ukcp-votes">
         <button class="ukcp-vote${vote === "up" ? " ukcp-active" : ""}" data-vote="up" title="This worked">👍</button>
+        <button class="ukcp-vote${tested?.worked === false ? " ukcp-active" : ""}" data-vote="basket" title="Not for this basket: move it down, no report">⊘</button>
         <button class="ukcp-vote${vote === "down" ? " ukcp-active" : ""}" data-vote="down" title="Didn't work — hide it">👎</button>
       </div>
     `;
@@ -1101,7 +1134,8 @@
       }
     });
     for (const btn of item.querySelectorAll(".ukcp-vote")) {
-      btn.addEventListener("click", () => handleVote(codeObj, btn.dataset.vote));
+      btn.addEventListener("click", () =>
+        btn.dataset.vote === "basket" ? toggleNotHere(codeObj) : handleVote(codeObj, btn.dataset.vote));
     }
     return item;
   }
