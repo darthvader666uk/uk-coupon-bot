@@ -1,305 +1,107 @@
 # 🎟 UK Coupon Bot
 
-Automated UK coupon code scraper + browser checker. Scrapes codes from Savoo, Knoji, GG.deals, Coupert, Caramel, Wethrift and HotUKDeals, stores them in a JSON database, and shows available codes via a Tampermonkey script when you visit UK stores.
+Discount codes for about 5,500 UK shops, shown right there on the shop's own page when you get to checkout.
 
-## 🏗 Architecture
+SO this is how it works: a bot collects UK discount codes several times a day from 7 coupon sites (Coupert, Knoji, Wethrift, Caramel, HotUKDeals, Savoo and GG.deals) and keeps them all in this repo as public files. A small browser script then checks which shop you're on and shows you that shop's codes. No sign up, no account, no affiliate links, and it's free.
 
-```
-┌──────────────────┐     ┌──────────────────┐     ┌──────────────────┐
-│   GitHub Actions  │────▶│   JSON Database   │◀────│   Tampermonkey   │
-│   (Daily Cron)    │     │  uk-coupons.json  │     │  (Browser Side)  │
-└──────────────────┘     └──────────────────┘     └──────────────────┘
-         │                        ▲                         │
-         ▼                        │                         ▼
-┌──────────────────┐     ┌──────────────────┐     ┌──────────────────┐
-│   Node.js Scraper │     │  GitHub REST API  │     │  Shows Codes +   │
-│   HUKD + Voucher  │     │  Read/Write JSON  │     │  Auto-Fill       │
-└──────────────────┘     └──────────────────┘     └──────────────────┘
-```
+## Installing it:
 
-## 🚀 Quick Start
+1. Install [Tampermonkey](https://www.tampermonkey.net/) in your browser (Chrome, Edge and Firefox all work)
+2. Click this link: **[Install UK Coupon Checker](https://raw.githubusercontent.com/darthvader666uk/uk-coupon-bot/main/tampermonkey/UK%20Coupon%20Checker.user.js)**
+3. Tampermonkey opens an install page, press Install
 
-### 1. Install the Tampermonkey Script
+That's it. Updates come through by themselves (Tampermonkey checks for new versions every so often). If you want the latest straight away, just click the install link again.
 
-1. Install [Tampermonkey](https://www.tampermonkey.net/) browser extension
-2. Open `tampermonkey/UK Coupon Checker.user.js`
-3. Click "Install" in Tampermonkey
-4. Visit any UK store — codes will appear as a badge in the bottom-right corner
+## Using it:
 
-### 2. Run the Scraper Locally
+Go to a shop you're buying from. If there are codes for it, a round badge pops up in the bottom right corner with the number of codes. Click it to open the list.
 
-```bash
-cd scraper
-npm install
-npm test          # pipeline + userscript tests
-cp .env.example .env
-# Edit .env and add your GitHub token (optional for local runs)
-node index.js
-```
+1. Click a code. It's copied, and IF the script can find the discount box on the page it fills it in for you
+2. Press the shop's Apply button
+3. Tell it how it went (buttons on the right of each code):
+   - 👍 it worked
+   - ⊘ not for this basket (more on that below)
+   - 👎 it doesn't work at all
 
-Without a GitHub token, the scraper runs in "dry run" mode and saves locally to `data/uk-coupons.json`.
+The list puts the most likely codes first: the ones you have marked as working, then the ones a coupon site listed most recently, then the ones more than 1 site agrees on.
 
-Useful flags:
+## Not for this basket:
 
-| Flag | Effect |
-|---|---|
-| `--source=savoo` | Run one source only |
-| `--no-push` | Write everything locally, push nothing |
-| `--emit=FILE` | Scrape only; write raw entries for a later merge (used by CI) |
-| `--merge-dir=DIR` | Merge previously emitted entry files, no scraping (used by CI) |
-| `--remove=CODE [--store=DOMAIN]` | Remove a code **and tombstone it** so it can't come back |
-| `--force` | Override the "code count collapsed" save guard |
+Loads of codes are real but only work on certain things (a minimum spend, 1 category, members only). Those aren't dead, they just don't fit what's in your basket right now.
 
-### 3. Set Up GitHub Actions (Automatic Daily Scraping)
+So ⊘ moves the code down into its own "Not for this basket" section at the bottom. It stays there for you to try another day, and nobody else is affected. 👎 is for codes that don't work at all, and it reports them so they get removed for everyone.
 
-1. Push this repo to GitHub
-2. Go to repo Settings → Secrets and variables → Actions
-3. The `GITHUB_TOKEN` is provided automatically by GitHub Actions
-4. The workflow runs daily at 6am UTC
+## eBay:
 
-Each source runs as its own matrix job and uploads only its raw entries; a
-single merge job combines them and commits once. A source that hangs or gets
-Cloudflare-blocked fails on its own instead of taking the run with it, and
-`index.js` refuses to save if the code count collapses.
+On eBay checkout it goes a step further. Click a code and it fills the voucher box, presses Apply for you and reads what eBay says back:
 
-To trigger manually: Actions tab → "Scrape UK Coupons" → "Run workflow"
+- "Looks like that's the wrong code" → voted down and reported
+- "Can't be applied to some of your items" (or "to your order") → moved to Not for this basket
+- eBay accepts it → marked as working
+- eBay asks for a security check → nothing is voted, and it stops pressing Apply for 15 minutes (complete the check and press Apply yourself)
 
-## 📁 File Structure
+It ONLY ever presses the Apply button inside the voucher box, never Confirm and pay. Try codes one at a time with a bit of a gap, eBay doesn't like lots of codes in a row.
 
-```
-uk-coupon-bot/
-├── .github/workflows/scrape.yml   # Daily cron job
-├── data/
-│   ├── index.json                 # Store index (domain -> code count)
-│   ├── stores/<domain>.json       # One file per store — what the script reads
-│   ├── dead-codes.json            # Tombstones for reported-broken codes
-│   └── uk-coupons.json            # Generated aggregate
-├── scraper/
-│   ├── index.js                   # Main scraper orchestrator
-│   ├── sources/
-│   │   ├── caramel.js             # Plain HTTP — Caramel API, carries lastWorkedAt
-│   │   ├── coupert-www.js         # Plain HTTP — www.coupert.com store pages, dated 'saved' codes
-│   │   ├── hukd.js                # Plain HTTP — HotUKDeals voucher pages, codes in the page data
-│   │   ├── savoo.js               # Playwright scraper — best UK breadth
-│   │   ├── knoji.js               # Playwright (headful) — densest per store
-│   │   ├── ggdeals.js             # Playwright (headful) — gaming stores
-│   │   └── coupert.js             # Playwright (headful) — self-hosted runner
-│   ├── lib/
-│   │   ├── stores.js              # Canonical domains, aliases, display names
-│   │   ├── domain-corrections.json # Generated: wrong store key -> real domain
-│   │   ├── attribution.js         # Rejects other retailers' offers
-│   │   ├── deadcodes.js           # Tombstones for reported-broken codes
-│   │   ├── shard.js               # Writes index.json + per-store files
-│   │   ├── normalizer.js          # Code dedup + normalization
-│   │   ├── playwright-base.js     # Shared browser logic
-│   │   ├── github.js              # GitHub API writer
-│   │   └── logger.js              # Scrape run logging
-│   ├── scripts/
-│   │   ├── test-userscript.mjs    # Browser tests for the userscript
-│   │   └── test-pipeline.mjs      # Tests for tombstones, cleaning, sharding
-│   ├── package.json
-│   └── .env.example
-├── tampermonkey/
-│   └── UK Coupon Checker.user.js  # Browser userscript
-└── README.md
-```
+## Shopify shops:
 
-## 🗂 Data Layout
+Lots of smaller UK shops run on Shopify. On those you get a Test codes in basket button at the bottom of the list. It tries up to 4 codes against your basket through the shop's own system, tells you which work and how much each saves, then takes them back off. Nothing on the page gets clicked.
 
-The database is **sharded per store**. A single combined file is ~363 bytes per
-code, so at 20k codes the userscript would pull ~7 MB from
-`raw.githubusercontent.com` every 6 hours just to show a dozen codes.
+Your basket needs something in it, and it won't touch a basket that already has a discount on. Shopify only allows a few tries every few minutes, so if it says wait, give it a bit.
 
-```
-data/
-├── index.json          # { domain: codeCount } + alias table — ~22 B per store
-├── stores/
-│   ├── currys.co.uk.json
-│   └── argos.co.uk.json # one file per store, ~1.5 KB average
-├── dead-codes.json     # tombstones for reported-broken codes
-└── uk-coupons.json     # generated aggregate, for humans and tooling
-```
+It also follows you onto Shop Pay checkouts (the shop.app pages), so the codes are still there when you get to pay.
 
-At the current 3,371 stores / 9,020 codes that's a **75 KB index** and ~1.5 KB
-per store, against a **5.5 MB aggregate**.
+## Codes not showing?
 
-The userscript fetches `index.json` (cached 24h), and only then the one store
-file for the site you're on (cached 6h). Per-page cost stays flat however large
-the database grows. Daily commits also stay small, because only the stores that
-actually changed get rewritten.
+- **No badge at all:** the shop isn't in the list yet. Open the Tampermonkey menu on that site and press Request codes for this store. It opens a GitHub issue, and the next run looks for codes for that shop.
+- **Badge, but no box filled:** the script only fills the box when it's sure it's the discount box (not the postcode box!). The code is still copied, so just paste it in.
+- **Don't want it on a site:** press Hide on (the site) at the bottom of the list.
 
-`index.json` also carries the **alias table** (`asos.com` → `asos.co.uk`), so
-the userscript doesn't keep a hand-synced copy. `scraper/lib/stores.js` is the
-single source of truth; the index is generated from it.
+## Fair warning:
 
-## 🔗 Used By
+These codes come from coupon sites, and almost none of them have been tested by anyone. Plenty will be expired or only for certain items, which is exactly why the 👎 and ⊘ buttons are there. Old codes drop off by themselves once no coupon site lists them anymore.
 
-Two things read `data/` straight from `raw.githubusercontent.com`, so check
-both before renaming a field or moving a file.
+## Reporting codes that don't work:
 
-- **The userscript** (`tampermonkey/`), as above.
-- **Front Page**, my personal news and deals page (private repo, `~/frontpage`,
-  code in `app/lib/coupons.php`). It shows codes under HotUKDeals deals and on
-  its own Codes page.
-  - Reads `index.json` (`stores` and `aliases`) once an hour, and every store
-    file once a day (the shops current deals link to every 6 hours). Around
-    4,500 requests a day.
-  - From each code it uses `code`, `description`, `type`, `value`, `minSpend`,
-    `expiry`, `listedAt` (falling back to `lastSeen`), `sources` and
-    `testResults.worked`.
-  - It keeps a code whose `listedAt` is in the last 10 days. `listedAt` is the
-    newest look at the shop, by any scraper that had the code, that still
-    listed it, and null once every one of them has looked again without it
-    (`markListed()` in `lib/normalizer.js`). If the scrapers stop running,
-    codes drop off Front Page within 10 days.
-  - It keeps its own copy, so a GitHub outage only freezes its codes. The page
-    keeps working.
+Pressing 👎 opens a ready-filled GitHub issue for you to submit (you need a GitHub account). The next run removes the code and closes the issue.
 
-## 🚫 Dead Codes
+IF you report a lot, you can skip that step: make a fine-grained GitHub token with only Issues (read and write) on this repo, then in the Tampermonkey menu press Set GitHub token for reports. 👎 then files the report straight away.
 
-`data/dead-codes.json` is the memory that makes "don't use it again" work.
+## Privacy:
 
-Without it the loop was self-defeating: removing a reported code did nothing,
-because the next scrape found it at the same source and added it straight back.
-Now `mergeCodes` refuses to re-add anything tombstoned.
+The panel only shows up on shops it has codes for. On every other site it checks the shop list (downloaded once an hour) and does nothing else.
 
-- Keyed `STORE::CODE`, so a code dead at one store can still be live at another
-  (use store `*` to block it everywhere).
-- Tombstones expire after 180 days — codes do get reissued.
-- Added by `--remove`, and by the `failed-code` GitHub issues the userscript
-  opens when you thumbs-down a code.
+- It doesn't track you, and there are no affiliate or tracking links
+- Your votes and hidden sites stay in your browser
+- The only things that leave your browser are the code files it downloads from GitHub, the shop's icon (from Google's favicon service), and any report you choose to send
 
-## 📅 Expiry
+## Using the codes yourself:
 
-Codes carry an `expiry` when a source states one, but **an expired code is not
-deleted** — retailers routinely leave codes working past the advertised end
-date. Instead the userscript ranks expired codes last and tags them in red, so
-you can still try one. Only codes more than 90 days past expiry are pruned, to
-stop them accumulating forever.
+Everything is public JSON, so you can use it in your own app, a spreadsheet or a ChatGPT bot.
 
-In practice almost no source publishes an end date in the description text, so
-this rarely fires today. The staleness signal (no source has listed the code in
-21+ days, shown as an amber tag) is the more useful indicator.
+- Shop list: https://cdn.jsdelivr.net/gh/darthvader666uk/uk-coupon-bot@main/data/index.json
+- One shop: https://cdn.jsdelivr.net/gh/darthvader666uk/uk-coupon-bot@main/data/stores/boots.co.uk.json
 
-## 🔧 Data Schema
+`index.json` has `stores` (shop → number of codes) and `aliases` (other domains → the main one, e.g. boots.com → boots.co.uk). Each shop file has a `codes` list with `code`, `description`, `type`, `value`, `minSpend`, `expiry`, `sources` and `lastSeen`. A shop that isn't in the list is a 404.
 
-Each code entry:
+Old codes stay in the files for a while, so filter them or you'll get loads of dead ones. This is what works well:
 
-```json
-{
-  "code": "SAVE20NOW",
-  "description": "20% off orders over £50",
-  "type": "percentage",
-  "value": 20,
-  "minSpend": 50,
-  "expiry": "2026-08-01",
-  "source": "savoo",
-  "sources": ["savoo", "knoji"],
-  "url": "https://www.savoo.co.uk/amazon-discount-codes",
-  "addedAt": "2026-07-13T12:00:00Z",
-  "lastSeen": "2026-07-13T12:00:00Z",
-  "testResults": {
-    "total": 5,
-    "worked": 3,
-    "lastTested": "2026-07-12"
-  }
-}
-```
+1. `lastSeen` in the last 4 days
+2. `expiry` empty or in the future
+3. `value` set
+4. Codes with 2 or more `sources` first
 
-## 🎯 Tampermonkey Features
+jsDelivr can be up to 12 hours behind the bot (it sends proper JSON, raw GitHub sends text). For ChatGPT, [docs/chatgpt-action.yaml](docs/chatgpt-action.yaml) is a ready-made Custom GPT Action, with the setup steps at the top of the file.
 
-- **Exact store matching** — the current hostname is resolved against the database
-  by exact domain plus an explicit alias table, walking up subdomains so
-  `checkout.currys.co.uk` finds `currys.co.uk`. There is no fuzzy fallback.
-- **Badge** — code count in the bottom-right corner. Nothing is injected at all
-  (no styles, no DOM) on sites that aren't in the database.
-- **Code panel** — click the badge for every code with its discount, minimum
-  spend, how recently a source listed it, and how many sources agree.
-- **Copy + fill** — clicking a code copies it and fills the promo box *if* a
-  high-confidence match is found. It never clicks Apply; you do that.
-- **Test codes in basket** (Shopify stores only) — tries up to four codes
-  against your basket through the store's own cart API, reads Shopify's
-  `applicable` verdict and the new total, then clears the code again. Nothing
-  on the page is clicked. Working codes get a 👍 and show their saving. Refuses
-  to run on an empty basket or one that already has a discount applied, and
-  stops at once if the store rate-limits attempts (Shopify allows about six).
-- **👍 / 👎 per code** — thumbs-down hides the code on that store and files a
-  `failed-code` GitHub issue, which the scraper reads on its next run and
-  removes. With a token set (Tampermonkey menu: "Set GitHub token for
-  reports", a fine-grained token with Issues read and write on this repo
-  only) it files the issue itself. Without one it opens the prefilled issue
-  for you to submit.
-- **Request codes for this store** — on a site the database does not know,
-  nothing is injected, but the Tampermonkey menu offers a prefilled
-  `store-request` issue. The nightly scrape asks Caramel for that domain and
-  closes the issue once the store has codes.
-- **Follows Shopify checkouts** — when a store's checkout lives on `shop.app`
-  or `checkout.shopify.com`, the panel resolves the store from the checkout's
-  own back-link to it, so the codes are still there at the promo box. The
-  basket test stays on the store's own domain, where the cart API is.
-- **Hide on this site** — persistent per-hostname, survives reloads.
-- **Cached** — the database is fetched at most once every 6 hours.
+## How it all works:
 
-### What v2 deliberately does not do
+The scrapers, the data layout, the dead-code list and running it all yourself are in [docs/how-it-works.md](docs/how-it-works.md).
 
-v1 tried to drive the whole checkout — find the promo box, find the Apply
-button, click it, then read the page text to decide whether the code worked.
-Each step was a guess, and a wrong guess could click "Place order". Removed in
-v2: auto-apply, auto-try-all, page-text result detection, savings tracking, the
-notification toast, panel dragging, and the in-page self-updater.
+## Helping out:
 
-## 🤝 Contributing
+The easiest help is just using it and pressing 👎 / 👍 honestly. Requesting shops helps too. Pull requests for new sources or fixes are welcome, run `npm test` in `scraper/` first (it runs the pipeline and userscript tests).
 
-1. Fork the repo
-2. Add codes or improve scrapers
-3. Submit a PR
+## License:
 
-Or just report failed codes via the Tampermonkey script — it creates GitHub Issues automatically.
-
-## 📊 Sources
-
-| Source | Method | Focus | Codes/Run | Notes |
-|--------|--------|-------|-----------|-------|
-| Savoo | Playwright | 🇬🇧 | 1,400+ | Best UK breadth, ~600 stores per run |
-| Knoji | Playwright (headful) | 🇬🇧 | 1,000+ | Densest per store; codes in a `data-code` attribute |
-| GG.deals | Playwright (headful) | 🎮 | 200+ | Game-key resellers, global pricing |
-| Coupert | Playwright (headful) | 🇬🇧 | 120+ | Self-hosted runner: Cloudflare refuses datacentre IPs |
-
-**Retired sources:** HotUKDeals (invented store domains out of offer text, 4 usable
-entries in 18), VoucherCodes, MyVoucherCodes, NetVoucherCodes, Voucherbox, Codes.co.uk,
-LatestDeals, MoneySavingExpert (all click-to-reveal: no codes in the HTML at all),
-Honey (bot protection), Vouchercloud (Cloudflare), RetailMeNot, Wowcher
-
-Codes are only kept for a store whose domain actually resolves, and non-sterling
-codes are dropped except on the game-key resellers listed in `GLOBAL_STORES`,
-which genuinely quote dollars to UK buyers.
-
-## ⚠️ Notes
-
-- Codes are scraped from public sources — no warranty on validity
-- Some codes may be targeted/expired — thumbs them down to help clean up
-- The scraper respects rate limits (1.5-2s between requests)
-- Codes older than 90 days are automatically pruned
-- **Bot protection:** Coupert and GG.deals sit behind Cloudflare, which serves
-  headless Chrome — old *or* new — an endless "Just a moment..." page. Both are
-  scraped with a **headful** browser instead, which loads normally. CI has no
-  display, so the workflow runs the scrape under `xvfb-run`.
-
-  ```
-  headless (default)   ->  challenged
-  headless=new         ->  challenged
-  headful              ->  loads normally
-  ```
-
-  Running a source locally works without `xvfb` — a browser window will open.
-- **No API keys.** An earlier version routed Coupert and GG.deals through
-  Firecrawl. That key expired, and because the GG.deals pre-fetch only logged
-  the error and carried on, the scraper served a cache frozen since
-  2026-07-13 while still refreshing each code's `lastSeen` — so long-dead codes
-  looked current. Both now scrape live and the dependency is gone.
-
-## 📝 License
-
-MIT — do what you want with it.
+MIT, do what you want with it.
 
 <a href="https://www.buymeacoffee.com/darthvader666uk" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" style="height: 51px !important;width: 217px !important;" ></a>

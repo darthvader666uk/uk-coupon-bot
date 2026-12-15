@@ -596,6 +596,9 @@ export function pruneStaleCodes(stores, maxAgeDays = 90, manualMaxAgeDays = 90) 
   // would delete them after 30 days.
   const manualCutoff = new Date();
   manualCutoff.setDate(manualCutoff.getDate() - manualMaxAgeDays);
+  // A hand-added code with a known end date (a club's season codes) stays
+  // until that date instead of the 90 days.
+  const today = new Date().toISOString().slice(0, 10);
   let pruned = 0;
 
   for (const domain of Object.keys(stores)) {
@@ -603,6 +606,7 @@ export function pruneStaleCodes(stores, maxAgeDays = 90, manualMaxAgeDays = 90) 
     stores[domain].codes = stores[domain].codes.filter((c) => {
       const lastSeen = new Date(c.lastSeen || c.addedAt);
       const manualOnly = (c.sources || [c.source]).every((s) => s === "manual");
+      if (manualOnly && c.expiry && c.expiry >= today) return true;
       return lastSeen > (manualOnly ? manualCutoff : cutoff);
     });
     pruned += before - stores[domain].codes.length;

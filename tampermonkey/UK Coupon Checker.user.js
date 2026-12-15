@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         UK Coupon Checker
 // @namespace    https://github.com/darthvader666uk/uk-coupon-bot
-// @version      2.7.0
+// @version      2.8.0
 // @description  Shows available UK coupon codes for the current store. Copies a code and fills the promo box for you — you press Apply (on eBay it presses Apply and reads the answer).
 // @updateURL    https://raw.githubusercontent.com/darthvader666uk/uk-coupon-bot/main/tampermonkey/UK%20Coupon%20Checker.user.js
 // @downloadURL  https://raw.githubusercontent.com/darthvader666uk/uk-coupon-bot/main/tampermonkey/UK%20Coupon%20Checker.user.js
@@ -213,6 +213,12 @@
   }
 
   function hostedCheckoutStore(host, indexStores, aliases) {
+    // The shop's number in the path (shop.app/checkout/<n>/…, or
+    // checkout.shopify.com/<n>/checkouts/…) is the surest key: the Shop Pay
+    // page doesn't always link back to the store.
+    const shopNumber = HOSTED_CHECKOUT_HOSTS.test(host) && /^\/(?:checkout\/)?(\d{6,})\//.exec(location.pathname)?.[1];
+    const byNumber = shopNumber && aliases[`shopify:${shopNumber}`];
+    if (byNumber && indexStores[byNumber]) return byNumber;
     for (const linked of hostedCheckoutLinks(host)) {
       const domain = resolveDomain(linked, indexStores, aliases);
       if (domain) return domain;

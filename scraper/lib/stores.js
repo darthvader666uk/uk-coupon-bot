@@ -95,6 +95,10 @@ export const HOSTNAME_ALIASES = {
   "wayfair.com": "wayfair.co.uk",
   "wickes.com": "wickes.co.uk",
   "store.playstation.com": "store.playstation.com",
+  // Shopify checkouts on shop.app or checkout.shopify.com carry only the
+  // shop's number in the path, so "shopify:<number>" names the store there.
+  // The number is the "id" in https://<store>/meta.json.
+  "shopify:90714833275": "members.arsenalsouthwales.co.uk",
 };
 
 /**
