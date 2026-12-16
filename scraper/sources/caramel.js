@@ -146,7 +146,7 @@ function hasCaramelCodes(domain) {
  * cheapest way to find out whether anyone has codes for it. The merge job
  * closes the issue once the store has codes in the database.
  */
-async function requestedDomains(known) {
+export async function requestedDomains(known) {
   try {
     const requests = await fetchStoreRequestIssues();
     const fresh = requests.map((r) => canonicalDomain(r.domain)).filter((d) => d && !known.includes(d));

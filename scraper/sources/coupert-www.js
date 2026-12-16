@@ -26,7 +26,7 @@
  */
 import { isValidCode, guessType, delay } from "../lib/playwright-base.js";
 import { displayName, canonicalDomain } from "../lib/stores.js";
-import { loadStoreDomains, queryDomains } from "./caramel.js";
+import { loadStoreDomains, queryDomains, requestedDomains } from "./caramel.js";
 import { selectSlice } from "./savoo.js";
 
 const STORE_URL = "https://www.coupert.com/store";
@@ -184,7 +184,12 @@ export async function scrape(stores = null) {
     const known = loadStoreDomains();
     const fromSitemap = (await sitemapUkStores()).map(canonicalDomain).filter((d) => !known.includes(d));
     if (fromSitemap.length) console.log(`[Coupert-www] ${fromSitemap.length} UK store(s) from the sitemap not yet in the index`);
-    storeList = selectSlice([...new Set([...known, ...fromSitemap])], STORES_PER_RUN);
+    // Requested stores first, every run: the sitemap only lists .co.uk stores, and Caramel has no codes for
+    // many .com ones Coupert does (ihg.com, pointahotels.com, leonardo-hotels.com).
+    const requested = await requestedDomains(known);
+    if (requested.length) console.log(`[Coupert-www] ${requested.length} requested store(s): ${requested.join(", ")}`);
+    const rest = [...new Set([...known, ...fromSitemap])].filter((d) => !requested.includes(d));
+    storeList = [...requested, ...selectSlice(rest, Math.max(0, STORES_PER_RUN - requested.length))]; // same run length
   }
 
   console.log(`[Coupert-www] Querying ${storeList.length} stores…`);

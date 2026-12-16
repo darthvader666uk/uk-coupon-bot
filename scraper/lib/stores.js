@@ -86,6 +86,7 @@ export const HOSTNAME_ALIASES = {
   "groupon.com": "groupon.co.uk",
   "just-eat.com": "just-eat.co.uk",
   "justeat.co.uk": "just-eat.co.uk",
+  "leonardohotels.co.uk": "leonardo-hotels.com",
   "morrisons.com": "morrisons.co.uk",
   "myprotein.com": "myprotein.co.uk",
   "nike.co.uk": "nike.com",
