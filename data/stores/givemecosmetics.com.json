@@ -33,20 +33,21 @@
       "type": "percentage",
       "value": 10,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.wethrift.com/codes/givemecosmetics.com",
       "addedAt": "2026-12-14T01:41:50.738Z",
-      "lastSeen": "2026-12-14T01:41:50.738Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-14T01:41:50.738Z"
+      "listedAt": "2026-12-16T16:43:01.501Z"
     },
     {
       "code": "INF10",
@@ -159,20 +160,21 @@
       "type": "percentage",
       "value": 10,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-23T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.wethrift.com/codes/givemecosmetics.com",
       "addedAt": "2026-12-14T01:41:50.738Z",
-      "lastSeen": "2026-12-14T01:41:50.738Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-14T01:41:50.738Z"
+      "listedAt": "2026-12-16T16:43:01.501Z"
     },
     {
       "code": "FREEDEL7WTPDHR9",
@@ -278,6 +280,134 @@
         "lastTested": null
       },
       "listedAt": "2026-12-14T01:41:50.738Z"
+    },
+    {
+      "code": "RECODE",
+      "description": "Save 30% Sitewide",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/give-me-cosmetics",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "FREEDEL226HKC7Q",
+      "description": "Enjoy Up to 83% Off Selected Beauty Products",
+      "type": "percentage",
+      "value": 83,
+      "minSpend": null,
+      "expiry": "2027-06-18T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/give-me-cosmetics",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "ACTIVATED",
+      "description": "Save Up to 50% On Skincare Products",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": "2027-03-21T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/give-me-cosmetics",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "MAYDAY",
+      "description": "Get 50% Off Bodycare",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": "2027-07-10T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/give-me-cosmetics",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "BLOWOUT",
+      "description": "30% Off",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/give-me-cosmetics",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2022-08-18T08:11:09.087000Z",
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "FREEDEL10-AY7JJF",
+      "description": "Save 30% on Beauty Bundles",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": "2026-12-23T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/give-me-cosmetics",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
     }
   ]
 }

@@ -104,11 +104,12 @@
       "expiry": "2026-11-13T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "caramel"
       ],
       "url": "https://www.hotukdeals.com/vouchers/misspap.co.uk",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-11-27T15:50:24.942Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -116,7 +117,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-11T12:13:20.412Z",
-      "listedAt": null
+      "listedAt": "2026-12-16T16:43:01.501Z"
     },
     {
       "code": "NEW15",
@@ -127,17 +128,18 @@
       "expiry": "2026-12-31T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "caramel"
       ],
       "url": "https://www.hotukdeals.com/vouchers/misspap.co.uk",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-16T01:57:06.483Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T01:57:06.483Z",
+      "listedAt": "2026-12-16T16:43:01.501Z",
       "verified": true,
       "lastWorkedAt": "2026-12-06T14:04:53.983Z"
     },
@@ -177,13 +179,13 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/misspap.co.uk",
       "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-12-12T21:26:42.535Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null,
+      "listedAt": "2026-12-16T16:43:01.501Z",
       "verified": true,
       "lastWorkedAt": "2026-12-09T08:24:04.673Z"
     },
@@ -207,6 +209,1056 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "BLACKFRIDAY",
+      "description": "Score 25% off with code",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "25OFF",
+      "description": "When this coupon code is applied at checkout, you can take an additional 25% off your qualifying purchase.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "GOLD20",
+      "description": "Take extra 20% off clothing, footwear and more at Misspap.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "PAYDAY15",
+      "description": "Take 15% off select items with this Misspap code.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "WINTER25",
+      "description": "Shop and get an additional 25% off your cart when you apply the coupon code to your purchase of boots, knits, and coats at Misspap.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "BLCNG22",
+      "description": "22% Off Storewide at MissPap",
+      "type": "percentage",
+      "value": 22,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "UNIWH20",
+      "description": "20% Off (Storewide, Excludes Sale) at MissPap",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "TAKE30",
+      "description": "30% Off Storewide at MissPap",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "TAKE35",
+      "description": "35% Off Storewide at MissPap",
+      "type": "percentage",
+      "value": 35,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "SPRING20",
+      "description": "20% Off Knitwear at MissPap",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "WELCOME15",
+      "description": "15% Off Storewide at MissPap",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "CASUAL",
+      "description": "50% Off Casual Wear at MissPap",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "DRESSUP",
+      "description": "15% Off Dresses at MissPap",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "UNIDP20",
+      "description": "20% Off Storewide at MissPap",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "UNIOA20",
+      "description": "20% Off (Storewide, Excludes Sale) at MissPap",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "UNING20",
+      "description": "20% Off (Storewide, Excludes Sale) at MissPap",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "UNICO20",
+      "description": "20% Off (Storewide, Excludes Sale) at MissPap",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "BLCBR22",
+      "description": "22% Off (Storewide, Excludes Sale) at MissPap",
+      "type": "percentage",
+      "value": 22,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "BLCWL22",
+      "description": "22% Off Storewide at MissPap",
+      "type": "percentage",
+      "value": 22,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "NTWOA20",
+      "description": "36% Off Storewide at MissPap",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "SBDP20",
+      "description": "20% Off (Storewide, Excludes Sale) at MissPap",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "UNIMP20",
+      "description": "20% Off (Storewide, Excludes Sale) at MissPap",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "MP15ALL",
+      "description": "32% Off Storewide at MissPap",
+      "type": "percentage",
+      "value": 32,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "MP20DRESS",
+      "description": "36% Off Dresses at MissPap",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "EXTRA24",
+      "description": "Redeem this promo code at checkout and save 25% on your order.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "EXTRA11",
+      "description": "Get ready to save big with 60% off at Misspap. Use this promo code to save on the latest trendy styles.",
+      "type": "percentage",
+      "value": 60,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "MPEXTRA15",
+      "description": "Use this coupon code at checkout to save an extra 15% on your purchase.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "EXTRA20",
+      "description": "Get extra 20% off selected brands with this Misspap code.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "EXTRA25",
+      "description": "Score an additional 25% off your select purchase using this coupon code during checkout.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "WELCOME10",
+      "description": "misspap.com coupon",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "MEHREENS15",
+      "description": "misspap.com coupon",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "TCCWELCOME15",
+      "description": "misspap.com coupon",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "HUNTER10",
+      "description": "misspap.com coupon",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "WELCOMEBACK15",
+      "description": "misspap.com coupon",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "GETSTARTED20",
+      "description": "misspap.com coupon",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "HELLO10",
+      "description": "misspap.com coupon",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "WELCOME15GS",
+      "description": "misspap.com coupon",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "MISSYOU20",
+      "description": "misspap.com coupon",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "STAYCOZY",
+      "description": "misspap.com coupon",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "JJCC0526",
+      "description": "misspap.com coupon",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "LOOR15",
+      "description": "misspap.com coupon",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "5OFFNOW",
+      "description": "misspap.com coupon",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "LBAFF25OFF",
+      "description": "misspap.com coupon",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "APPLEPAY",
+      "description": "misspap.com coupon",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "LOVEIT",
+      "description": "misspap.com coupon",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "FACTUALLY",
+      "description": "misspap.com coupon",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "ZMRBP5VRWZ",
+      "description": "misspap.com coupon",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "TAKE25",
+      "description": "25% Off Storewide at MissPap",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "GOGOGO",
+      "description": "30% Off Storewide at MissPap",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
+    },
+    {
+      "code": "FASHION10",
+      "description": "10% Off (Storewide) at MissPap",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/misspap.com",
+      "addedAt": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T16:43:01.501Z"
     }
   ]
 }
