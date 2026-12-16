@@ -81,6 +81,9 @@ uk-coupon-bot/
 │   │   ├── caramel.js             # Plain HTTP — Caramel API, carries lastWorkedAt
 │   │   ├── coupert-www.js         # Plain HTTP — www.coupert.com store pages, dated 'saved' codes
 │   │   ├── hukd.js                # Plain HTTP — HotUKDeals voucher pages, codes in the page data
+│   │   ├── codes-co-uk.js         # Plain HTTP — codes.co.uk store pages, codes in Next flight data
+│   │   ├── latestdeals.js         # Plain HTTP — LatestDeals retailer pages, codes in the query state
+│   │   ├── couponio.js            # Plain HTTP — Couponio store pages, recently used codes only
 │   │   ├── savoo.js               # Playwright scraper — best UK breadth
 │   │   ├── knoji.js               # Playwright (headful) — densest per store
 │   │   ├── ggdeals.js             # Playwright (headful) — gaming stores
@@ -279,13 +282,17 @@ Codes in the database per source, December 2026 (a code listed by 2 sources coun
 | Wethrift | Self-hosted runner | 22,000+ | |
 | Caramel | Plain HTTP | 15,000+ | Caramel API, carries `lastWorkedAt`. Also answers store requests |
 | HotUKDeals | Plain HTTP | 7,000+ | Voucher pages, codes in the page data |
+| codes.co.uk | Plain HTTP | new 2026-12-16 | ~11,200 stores, codes and expiry dates in the Next flight data |
+| LatestDeals | Plain HTTP | new 2026-12-16 | ~8,200 retailers, codes in the embedded query state. Codes older than 120 days dropped |
+| Couponio | Plain HTTP | new 2026-12-16 | ~6,000 stores, no dates, so only codes "last used" in the past 30 days |
 | Savoo | Playwright | 4,000+ | Good UK breadth |
 | GG.deals | Playwright (headful) | 290+ | Game-key resellers, global pricing |
 | manual | By hand | a few | Codes that worked at checkout, or a club's member codes |
 
 **Retired sources:** the old HotUKDeals scraper (invented store domains out of offer
-text, 4 usable entries in 18, replaced by `hukd.js`), VoucherCodes, MyVoucherCodes, NetVoucherCodes, Voucherbox, Codes.co.uk,
-LatestDeals, MoneySavingExpert (all click-to-reveal: no codes in the HTML at all),
+text, 4 usable entries in 18, replaced by `hukd.js`), MyVoucherCodes, NetVoucherCodes, Voucherbox, MoneySavingExpert (click-to-reveal: no
+codes in the HTML), VoucherCodes (half its codes ARE in `__NUXT_DATA__`, not built yet,
+see `coupon-sources-research-2026-12-16.md`),
 Honey (bot protection), Vouchercloud (Cloudflare), RetailMeNot, Wowcher
 
 Codes are only kept for a store whose domain actually resolves, and non-sterling

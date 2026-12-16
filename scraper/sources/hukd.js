@@ -50,7 +50,7 @@ export function slugDomain(slug) {
  * The JSON object starting at `start` (a "{"), honouring strings so a brace
  * inside a title doesn't end it early. null when it never closes.
  */
-function objectAt(text, start) {
+export function objectAt(text, start) {
   let depth = 0;
   let inString = false;
   for (let i = start; i < text.length; i++) {

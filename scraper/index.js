@@ -31,6 +31,9 @@ import { scrape as scrapeCaramel } from "./sources/caramel.js";
 import { scrape as scrapeCoupertWww } from "./sources/coupert-www.js";
 import { scrape as scrapeWethrift } from "./sources/wethrift.js";
 import { scrape as scrapeHukd } from "./sources/hukd.js";
+import { scrape as scrapeCodesCoUk } from "./sources/codes-co-uk.js";
+import { scrape as scrapeLatestDeals } from "./sources/latestdeals.js";
+import { scrape as scrapeCouponio } from "./sources/couponio.js";
 import { mergeCodes, pruneStaleCodes, pruneExpiredCodes, normalizeCode, removeCode, sanitizeStores, markListed } from "./lib/normalizer.js";
 import { canonicalDomain } from "./lib/stores.js";
 import { isEmptyScrape, hasCollapsed } from "./lib/guards.js";
@@ -169,6 +172,9 @@ async function main() {
   if (!sourceFlag || sourceFlag === "coupert-www") scrapers.push({ name: "coupert-www", fn: scrapeCoupertWww });
   if (!sourceFlag || sourceFlag === "wethrift") scrapers.push({ name: "wethrift", fn: scrapeWethrift });
   if (!sourceFlag || sourceFlag === "hukd") scrapers.push({ name: "hukd", fn: scrapeHukd });
+  if (!sourceFlag || sourceFlag === "codes-co-uk") scrapers.push({ name: "codes-co-uk", fn: scrapeCodesCoUk });
+  if (!sourceFlag || sourceFlag === "latestdeals") scrapers.push({ name: "latestdeals", fn: scrapeLatestDeals });
+  if (!sourceFlag || sourceFlag === "couponio") scrapers.push({ name: "couponio", fn: scrapeCouponio });
 
   // Re-run the cleaning rules over the stored database without scraping.
   // The registry decides which domain a code belongs to, so when it is
