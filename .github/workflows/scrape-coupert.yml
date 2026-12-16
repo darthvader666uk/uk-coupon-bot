@@ -62,9 +62,23 @@ jobs:
       # checked out at the start then conflicted with it: on 2026-09-28 the
       # stash pop failed, `|| true` hid it, and conflict markers were
       # committed into 75 data files.
-      - name: Scrape Coupert
+      # LatestDeals and Couponio are plain HTTP but serve GitHub's IPs an
+      # empty page (LatestDeals) or a 504 (Couponio), so they run here, in
+      # parallel with Coupert: light enough not to slow it, and the job has
+      # no room to run them after it. Their failure doesn't fail the job,
+      # the merge just has no artifact from them.
+      - name: Scrape Coupert, LatestDeals and Couponio
         working-directory: scraper
-        run: xvfb-run -a node index.js --source=coupert --emit=artifacts/coupert.json
+        run: |
+          node index.js --source=latestdeals --emit=artifacts/latestdeals.json &
+          ld=$!
+          node index.js --source=couponio --emit=artifacts/couponio.json &
+          cio=$!
+          status=0
+          xvfb-run -a node index.js --source=coupert --emit=artifacts/coupert.json || status=$?
+          wait $ld || echo "::warning::LatestDeals scrape failed"
+          wait $cio || echo "::warning::Couponio scrape failed"
+          exit $status
 
       # Merge onto the newest database, as the merge job in scrape.yml does.
       # The collapse guard in index.js refuses to save if the code count

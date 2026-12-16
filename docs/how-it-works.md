@@ -283,8 +283,8 @@ Codes in the database per source, December 2026 (a code listed by 2 sources coun
 | Caramel | Plain HTTP | 15,000+ | Caramel API, carries `lastWorkedAt`. Also answers store requests |
 | HotUKDeals | Plain HTTP | 7,000+ | Voucher pages, codes in the page data |
 | codes.co.uk | Plain HTTP | new 2026-12-16 | ~11,200 stores, codes and expiry dates in the Next flight data |
-| LatestDeals | Plain HTTP | new 2026-12-16 | ~8,200 retailers, codes in the embedded query state. Codes older than 120 days dropped |
-| Couponio | Plain HTTP | new 2026-12-16 | ~6,000 stores, no dates, so only codes "last used" in the past 30 days |
+| LatestDeals | Plain HTTP (NAS runner) | new 2026-12-16 | ~8,200 retailers, codes in the embedded query state. Codes older than 120 days dropped |
+| Couponio | Plain HTTP (NAS runner) | new 2026-12-16 | ~6,000 stores, no dates, so only codes "last used" in the past 30 days |
 | Savoo | Playwright | 4,000+ | Good UK breadth |
 | GG.deals | Playwright (headful) | 290+ | Game-key resellers, global pricing |
 | manual | By hand | a few | Codes that worked at checkout, or a club's member codes |

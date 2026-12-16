@@ -47,7 +47,10 @@ function field(seg, name) {
  * to the next one: nested objects (screenshot, feedback) carry no `_id`.
  */
 export function extractPosts(html, domain) {
-  if (!html.includes('["post","list"')) return null;
+  // A page with no post for this retailer is not "checked, no codes": GitHub's
+  // IPs are served the shell with an empty list, which would read as every
+  // stored code gone.
+  if (!html.includes(`merchantSlugDomain:"${domain}"`)) return null;
   const starts = [...html.matchAll(/\{_id:"/g)].map((m) => m.index);
   const posts = [];
   for (const [i, s] of starts.entries()) {
