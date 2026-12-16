@@ -487,17 +487,18 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/anthropologie.com",
       "addedAt": "2026-11-16T20:10:17.525Z",
-      "lastSeen": "2026-12-16T01:57:06.483Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T01:57:06.483Z"
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "APP20",
@@ -509,17 +510,18 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/anthropologie.com",
       "addedAt": "2026-11-16T20:10:17.525Z",
-      "lastSeen": "2026-12-16T01:57:06.483Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T01:57:06.483Z"
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "TAMMY20",
@@ -1181,17 +1183,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/anthropologie.com",
       "addedAt": "2026-12-05T18:45:05.796Z",
-      "lastSeen": "2026-12-12T03:11:13.596Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-12T03:11:13.596Z"
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "CHIC30",
@@ -1286,17 +1289,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://grabcaramel.com/coupons/anthropologie.com",
       "addedAt": "2026-12-14T23:35:38.170Z",
-      "lastSeen": "2026-12-16T01:57:06.483Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T01:57:06.483Z"
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "MJG3NGE2N5",
@@ -1549,6 +1553,52 @@
         "lastTested": null
       },
       "listedAt": "2026-12-16T01:57:06.483Z"
+    },
+    {
+      "code": "SHOPPING30",
+      "description": "30% off Orders at Anthropologie",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/anthropologie.com",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-21T07:35:18.169Z",
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    },
+    {
+      "code": "STEPHANIE30",
+      "description": "30% off Orders at Anthropologie",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/anthropologie.com",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-18T23:08:30.998Z",
+      "listedAt": "2026-12-16T15:55:57.827Z"
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "domain": "asossamplesale.com",
+  "name": "ASOS Sample Sale",
+  "category": "general",
+  "codes": [
+    {
+      "code": "WELCOME10",
+      "description": "10% off Your Purchase with Newsletter Subscription at ASOS Sample Sale",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/asossamplesale.com",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    }
+  ]
+}

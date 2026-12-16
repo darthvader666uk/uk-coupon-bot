@@ -118,19 +118,62 @@
       "source": "caramel",
       "sources": [
         "caramel",
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://grabcaramel.com/coupons/approvedfood.co.uk",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-16T01:57:06.483Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T01:57:06.483Z",
+      "listedAt": "2026-12-16T15:55:57.827Z",
       "verified": true,
       "lastWorkedAt": "2026-11-26T18:27:39.558Z"
+    },
+    {
+      "code": "5CRAF",
+      "description": "5% off All Items Orders at Approved Food",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/approvedfood.co.uk",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    },
+    {
+      "code": "WEL-25",
+      "description": "Limited Offer: 25% off with an Approved Food Discount Code",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/approvedfood.co.uk",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "domain": "beaches.co.uk",
+  "name": "Beaches",
+  "category": "general",
+  "codes": [
+    {
+      "code": "BOOKNOW",
+      "description": "Save £100 per Booking",
+      "type": "fixed",
+      "value": 100,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/beaches.co.uk",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    }
+  ]
+}

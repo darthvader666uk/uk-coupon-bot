@@ -1,0 +1,28 @@
+{
+  "domain": "bitiba.co.uk",
+  "name": "Bitiba",
+  "category": "general",
+  "codes": [
+    {
+      "code": "5-OFF",
+      "description": "Get 5% off Orders over £75",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": 75,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bitiba.co.uk",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    }
+  ]
+}

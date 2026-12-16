@@ -1,0 +1,70 @@
+{
+  "domain": "apatchy.co.uk",
+  "name": "Apatchy",
+  "category": "general",
+  "codes": [
+    {
+      "code": "FREECARDHOLDER",
+      "description": "Free Card Holder over £150 Spend",
+      "type": "fixed",
+      "value": 150,
+      "minSpend": 150,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/apatchy.co.uk",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    },
+    {
+      "code": "FREEKEYRING",
+      "description": "Free Keyring over £85 Spend",
+      "type": "fixed",
+      "value": 85,
+      "minSpend": 85,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/apatchy.co.uk",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    },
+    {
+      "code": "YASMIN10",
+      "description": "10% off All Your Favorite Items at Apatchy",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/apatchy.co.uk",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    }
+  ]
+}

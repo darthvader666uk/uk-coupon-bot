@@ -79,17 +79,18 @@
       "expiry": "2026-12-31T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "couponio"
       ],
       "url": "https://www.hotukdeals.com/vouchers/scancom.co.uk",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-13T20:41:39.017Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-13T20:41:39.017Z"
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "5%VIP",
@@ -207,11 +208,12 @@
       "expiry": "2026-11-27T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "couponio"
       ],
       "url": "https://www.hotukdeals.com/vouchers/scancom.co.uk",
       "addedAt": "2026-11-25T16:23:21.938Z",
-      "lastSeen": "2026-11-27T15:50:24.942Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -219,7 +221,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-23T08:23:03.736Z",
-      "listedAt": null
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "HUKDEXEC",
@@ -266,6 +268,27 @@
       "verified": true,
       "lastWorkedAt": "2026-11-27T14:14:38.174Z",
       "listedAt": "2026-12-13T20:41:39.017Z"
+    },
+    {
+      "code": "EEUKDEALSGUIDE",
+      "description": "EE Unlimited 5G Data SIM (Prepaid to March 2028) with Discount Code",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/scancom.co.uk",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
     }
   ]
 }

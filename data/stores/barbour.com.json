@@ -439,17 +439,18 @@
       "source": "coupert",
       "sources": [
         "coupert",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://uk.coupert.com/promo-code/barbour",
       "addedAt": "2026-11-26T18:14:26.690Z",
-      "lastSeen": "2026-12-16T04:56:20.204Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T04:56:20.204Z",
+      "listedAt": "2026-12-16T15:55:57.827Z",
       "verified": true,
       "lastWorkedAt": "2026-11-26T00:00:00Z"
     },
@@ -599,6 +600,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-14T09:12:08.146Z"
+    },
+    {
+      "code": "WELCOME10",
+      "description": "10% off First Orders at Barbour",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/barbour.com",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
     }
   ]
 }

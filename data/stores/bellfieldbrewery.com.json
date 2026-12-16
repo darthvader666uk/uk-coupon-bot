@@ -1,0 +1,49 @@
+{
+  "domain": "bellfieldbrewery.com",
+  "name": "Bellfield Brewery",
+  "category": "general",
+  "codes": [
+    {
+      "code": "XMASBELLFIELD",
+      "description": "Bellfield Brewery: Free Festive T-Shirt and Tote Bag on Orders over £50 with a Discount Code",
+      "type": "fixed",
+      "value": 50,
+      "minSpend": 50,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bellfieldbrewery.com",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    },
+    {
+      "code": "FREENOVEMBER",
+      "description": "Free Delivery at Bellfield Brewery",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bellfieldbrewery.com",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    }
+  ]
+}

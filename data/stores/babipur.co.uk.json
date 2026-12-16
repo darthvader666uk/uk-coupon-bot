@@ -124,11 +124,12 @@
       "sources": [
         "coupert",
         "knoji",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/babipur.co.uk",
       "addedAt": "2026-09-23T10:34:34.457Z",
-      "lastSeen": "2026-12-13T20:41:39.017Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -136,7 +137,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-13T00:00:00Z",
-      "listedAt": "2026-12-13T20:41:39.017Z"
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "FRUGI15",
@@ -328,11 +329,12 @@
       "sources": [
         "coupert",
         "knoji",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/babipur.co.uk",
       "addedAt": "2026-10-23T10:45:38.341Z",
-      "lastSeen": "2026-12-05T18:45:05.796Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -340,7 +342,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-02T00:00:00Z",
-      "listedAt": "2026-11-24T16:33:07.720Z"
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "COUNCIL40",
@@ -464,18 +466,19 @@
       "sources": [
         "knoji",
         "coupert",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://babipur.knoji.com/",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-12-12T03:11:13.596Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-12T03:11:13.596Z",
+      "listedAt": "2026-12-16T15:55:57.827Z",
       "lastWorkedAt": "2026-11-06T00:00:00Z"
     },
     {
@@ -726,17 +729,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/babipur.co.uk",
       "addedAt": "2026-12-05T18:45:05.796Z",
-      "lastSeen": "2026-12-12T03:11:13.596Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-12T03:11:13.596Z"
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "EXTRA10",
@@ -768,11 +772,12 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/babipur.co.uk",
       "addedAt": "2026-12-13T20:41:39.017Z",
-      "lastSeen": "2026-12-13T20:41:39.017Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -780,7 +785,28 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-12T00:00:00Z",
-      "listedAt": "2026-12-13T20:41:39.017Z"
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    },
+    {
+      "code": "PICNIC",
+      "description": "10% off Sitewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/babipur.co.uk",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
     }
   ]
 }

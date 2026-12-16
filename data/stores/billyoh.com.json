@@ -119,17 +119,18 @@
       "expiry": null,
       "source": "savoo",
       "sources": [
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.savoo.co.uk/brands/billyoh-discount-codes",
       "addedAt": "2026-10-21T10:58:47.715Z",
-      "lastSeen": "2026-12-12T21:26:42.535Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-12T21:26:42.535Z"
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "AUTUMN35",
@@ -161,17 +162,18 @@
       "expiry": "2026-12-17T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/billyoh.com",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-12-10T21:40:17.983Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "BF50",
@@ -270,17 +272,18 @@
       "expiry": null,
       "source": "savoo",
       "sources": [
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.savoo.co.uk/brands/billyoh-discount-codes",
       "addedAt": "2026-12-03T05:49:52.303Z",
-      "lastSeen": "2026-12-12T21:26:42.535Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-12T21:26:42.535Z"
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "DEC40",
@@ -292,17 +295,60 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/billyoh.com",
       "addedAt": "2026-12-05T18:45:05.796Z",
-      "lastSeen": "2026-12-16T04:56:20.204Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T04:56:20.204Z"
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    },
+    {
+      "code": "BONFIRE30",
+      "description": "EXTRA 30% off Sitewide",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/billyoh.com",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    },
+    {
+      "code": "END45",
+      "description": "45% off Sitewide",
+      "type": "percentage",
+      "value": 45,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/billyoh.com",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
     }
   ]
 }

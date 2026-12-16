@@ -12,11 +12,12 @@
       "expiry": "2026-11-30T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/blackpoolpleasurebeach.com",
       "addedAt": "2026-11-24T16:33:07.720Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -24,7 +25,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-23T09:12:38.348Z",
-      "listedAt": null
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "CHAZZA",
@@ -382,6 +383,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-16T04:56:20.204Z"
+    },
+    {
+      "code": "JTH4SNTC",
+      "description": "10% off Orders at Blackpool Pleasure Beach",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/blackpoolpleasurebeach.com",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
     }
   ]
 }

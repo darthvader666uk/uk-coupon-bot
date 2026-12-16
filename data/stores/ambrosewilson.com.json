@@ -35,17 +35,18 @@
       "source": "savoo",
       "sources": [
         "savoo",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.savoo.co.uk/brands/ambrose-wilson-discount-codes",
       "addedAt": "2026-09-12T09:55:54.909Z",
-      "lastSeen": "2026-12-12T03:11:13.596Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-12T03:11:13.596Z"
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "NEWIN25",
@@ -57,18 +58,19 @@
       "source": "knoji",
       "sources": [
         "knoji",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://ambrosewilson.knoji.com/",
       "addedAt": "2026-09-29T12:01:38.582Z",
-      "lastSeen": "2026-12-12T03:11:13.596Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-12T03:11:13.596Z"
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "JOY20",
@@ -256,17 +258,18 @@
       "source": "savoo",
       "sources": [
         "savoo",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.savoo.co.uk/brands/ambrose-wilson-discount-codes",
       "addedAt": "2026-10-22T10:44:37.881Z",
-      "lastSeen": "2026-12-12T03:11:13.596Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-12T03:11:13.596Z"
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "REWARDS10",
@@ -277,17 +280,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/ambrosewilson.com",
       "addedAt": "2026-11-04T17:51:25.811Z",
-      "lastSeen": "2026-12-12T03:11:13.596Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-12T03:11:13.596Z"
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "25NOW",
@@ -452,18 +456,19 @@
       "sources": [
         "knoji",
         "savoo",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://ambrosewilson.knoji.com/",
       "addedAt": "2026-11-23T16:49:22.916Z",
-      "lastSeen": "2026-12-12T03:11:13.596Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-12T03:11:13.596Z"
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "COMEBACK",
@@ -595,6 +600,176 @@
         "lastTested": null
       },
       "listedAt": "2026-12-12T03:11:13.596Z"
+    },
+    {
+      "code": "MORE4U",
+      "description": "40% off Sitewide When You Spend £30",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": 30,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/ambrosewilson.com",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    },
+    {
+      "code": "SPARKLE",
+      "description": "£15 off Sitewide When You Spend £60",
+      "type": "fixed",
+      "value": 15,
+      "minSpend": 60,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/ambrosewilson.com",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    },
+    {
+      "code": "EARLYBF",
+      "description": "30% off Fashion & Home Inc Sale",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/ambrosewilson.com",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    },
+    {
+      "code": "NEW25",
+      "description": "25% off Full Price",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/ambrosewilson.com",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    },
+    {
+      "code": "OURTREAT",
+      "description": "25% off Sitewide When You Spend £30",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": 30,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/ambrosewilson.com",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    },
+    {
+      "code": "SAVE30",
+      "description": "Selected Accounts Only: 30% off Orders",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/ambrosewilson.com",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-17T00:22:36.411Z",
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    },
+    {
+      "code": "BAG20",
+      "description": "Up to 20% off Orders at Ambrose Wilson",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/ambrosewilson.com",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    },
+    {
+      "code": "ENERGY",
+      "description": "Error: Contradiction detected between title and confirmed details.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/ambrosewilson.com",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
     }
   ]
 }

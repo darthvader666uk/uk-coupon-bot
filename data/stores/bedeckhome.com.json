@@ -36,17 +36,18 @@
       "expiry": "2026-12-31T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/bedeckhome.com",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-12-13T20:41:39.017Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-13T20:41:39.017Z",
+      "listedAt": "2026-12-16T15:55:57.827Z",
       "verified": true,
       "lastWorkedAt": "2026-12-03T15:12:58.132Z"
     },
@@ -82,11 +83,12 @@
       "expiry": "2026-11-27T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/bedeckhome.com",
       "addedAt": "2026-11-24T16:33:07.720Z",
-      "lastSeen": "2026-12-13T20:41:39.017Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -94,7 +96,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-05T03:27:11.832Z",
-      "listedAt": "2026-12-13T20:41:39.017Z"
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "BEDECK10",
@@ -158,6 +160,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-16T04:56:20.204Z"
+    },
+    {
+      "code": "KIMBERLEY15",
+      "description": "Extra 15% off Sale Styles at Bedeck",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bedeckhome.com",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
     }
   ]
 }

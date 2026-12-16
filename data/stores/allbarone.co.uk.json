@@ -1,0 +1,28 @@
+{
+  "domain": "allbarone.co.uk",
+  "name": "All Bar One",
+  "category": "general",
+  "codes": [
+    {
+      "code": "ABOGIFT",
+      "description": "20% off Gift Card Orders over £30",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": 30,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/allbarone.co.uk",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
+    }
+  ]
+}

@@ -86,18 +86,19 @@
         "knoji",
         "coupert",
         "caramel",
-        "wethrift"
+        "wethrift",
+        "couponio"
       ],
       "url": "https://riverisland.knoji.com/",
       "addedAt": "2026-09-17T10:36:32.615Z",
-      "lastSeen": "2026-12-16T01:57:06.483Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-16T01:57:06.483Z"
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "HELLOBF",
@@ -903,11 +904,12 @@
         "hukd",
         "knoji",
         "wethrift",
-        "savoo"
+        "savoo",
+        "couponio"
       ],
       "url": "https://www.hotukdeals.com/vouchers/riverisland.com",
       "addedAt": "2026-11-22T14:01:39.395Z",
-      "lastSeen": "2026-12-12T21:26:42.535Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -915,7 +917,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-24T13:17:47.578Z",
-      "listedAt": "2026-12-12T21:26:42.535Z"
+      "listedAt": "2026-12-16T15:55:57.827Z"
     },
     {
       "code": "MNG30",
@@ -1195,6 +1197,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-16T01:57:06.483Z"
+    },
+    {
+      "code": "SOPHCHRIS20",
+      "description": "River Island Coupon: 15% Off Your Purchase",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/riverisland.com",
+      "addedAt": "2026-12-16T15:55:57.827Z",
+      "lastSeen": "2026-12-16T15:55:57.827Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T15:55:57.827Z"
     }
   ]
 }
