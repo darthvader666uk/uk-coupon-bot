@@ -297,17 +297,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "caramel"
       ],
       "url": "https://www.wethrift.com/codes/priceline.com",
       "addedAt": "2026-12-04T18:43:07.773Z",
-      "lastSeen": "2026-12-04T18:43:07.773Z",
+      "lastSeen": "2026-12-16T01:57:06.483Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-04T18:43:07.773Z"
+      "listedAt": "2026-12-16T01:57:06.483Z"
     },
     {
       "code": "TUESINSIDER",
@@ -318,17 +319,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "caramel"
       ],
       "url": "https://www.wethrift.com/codes/priceline.com",
       "addedAt": "2026-12-04T18:43:07.773Z",
-      "lastSeen": "2026-12-04T18:43:07.773Z",
+      "lastSeen": "2026-12-16T01:57:06.483Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-04T18:43:07.773Z"
+      "listedAt": "2026-12-16T01:57:06.483Z"
     },
     {
       "code": "BFINSIDER",
@@ -360,17 +362,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "caramel"
       ],
       "url": "https://www.wethrift.com/codes/priceline.com",
       "addedAt": "2026-12-04T18:43:07.773Z",
-      "lastSeen": "2026-12-04T18:43:07.773Z",
+      "lastSeen": "2026-12-16T01:57:06.483Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-04T18:43:07.773Z"
+      "listedAt": "2026-12-16T01:57:06.483Z"
     },
     {
       "code": "02347XGNCK",
@@ -518,6 +521,69 @@
         "lastTested": null
       },
       "listedAt": "2026-12-04T18:43:07.773Z"
+    },
+    {
+      "code": "EXPERIENCES15",
+      "description": "When you use this Priceline promotional code at checkout, you will receive 15% off experiences. Book by 12/10/24, certain exclusions may apply.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/priceline.com",
+      "addedAt": "2026-12-16T01:57:06.483Z",
+      "lastSeen": "2026-12-16T01:57:06.483Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T01:57:06.483Z"
+    },
+    {
+      "code": "BYESUMMER",
+      "description": "Save 5% on flights and rental car express deals at Priceline.",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/priceline.com",
+      "addedAt": "2026-12-16T01:57:06.483Z",
+      "lastSeen": "2026-12-16T01:57:06.483Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T01:57:06.483Z"
+    },
+    {
+      "code": "CYBERWEEK10",
+      "description": "Take an extra 10% off on Hotel Express Deals when using this Priceline promo code at checkout. Book by 11/23/25.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/priceline.com",
+      "addedAt": "2026-12-16T01:57:06.483Z",
+      "lastSeen": "2026-12-16T01:57:06.483Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T01:57:06.483Z"
     }
   ]
 }

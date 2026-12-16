@@ -37,13 +37,13 @@
       ],
       "url": "https://grabcaramel.com/coupons/shop.vans.co.uk",
       "addedAt": "2026-09-16T20:47:49.537Z",
-      "lastSeen": "2026-12-14T23:35:38.170Z",
+      "lastSeen": "2026-12-16T01:57:06.483Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-14T23:35:38.170Z"
+      "listedAt": "2026-12-16T01:57:06.483Z"
     },
     {
       "code": "YEE7-LGC4-RP",
@@ -429,17 +429,18 @@
       "source": "savoo",
       "sources": [
         "savoo",
-        "knoji"
+        "knoji",
+        "caramel"
       ],
       "url": "https://www.savoo.co.uk/brands/vans-discount-codes",
       "addedAt": "2026-11-18T14:58:03.521Z",
-      "lastSeen": "2026-12-13T20:41:39.017Z",
+      "lastSeen": "2026-12-16T01:57:06.483Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-13T20:41:39.017Z",
+      "listedAt": "2026-12-16T01:57:06.483Z",
       "verified": false
     },
     {
@@ -517,11 +518,12 @@
       "expiry": "2026-12-02T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "caramel"
       ],
       "url": "https://www.hotukdeals.com/vouchers/vans.co.uk",
       "addedAt": "2026-11-28T14:54:58.517Z",
-      "lastSeen": "2026-12-02T00:35:44.303Z",
+      "lastSeen": "2026-12-16T01:57:06.483Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -529,7 +531,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-27T16:01:19.559Z",
-      "listedAt": null
+      "listedAt": "2026-12-16T01:57:06.483Z"
     },
     {
       "code": "EXTRA20",
@@ -540,17 +542,39 @@
       "expiry": null,
       "source": "savoo",
       "sources": [
-        "savoo"
+        "savoo",
+        "caramel"
       ],
       "url": "https://www.savoo.co.uk/brands/vans-discount-codes",
       "addedAt": "2026-12-03T05:49:52.303Z",
-      "lastSeen": "2026-12-13T20:41:39.017Z",
+      "lastSeen": "2026-12-16T01:57:06.483Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-13T20:41:39.017Z"
+      "listedAt": "2026-12-16T01:57:06.483Z"
+    },
+    {
+      "code": "SINGLESDAY",
+      "description": "Take 15% off your purchase usign a coupon code in your cart at Vans UK.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/shop.vans.co.uk",
+      "addedAt": "2026-12-16T01:57:06.483Z",
+      "lastSeen": "2026-12-16T01:57:06.483Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-16T01:57:06.483Z"
     }
   ]
 }
