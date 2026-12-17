@@ -1,0 +1,70 @@
+{
+  "domain": "dipstop.com",
+  "name": "DipStop",
+  "category": "general",
+  "codes": [
+    {
+      "code": "REWARD10",
+      "description": "Up to 10% off Orders at Dipstop, Inc.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/dipstop.com",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    },
+    {
+      "code": "10MILFR",
+      "description": "10% off Orders at Dipstop",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/dipstop.com",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    },
+    {
+      "code": "5OFF",
+      "description": "£5 off Storewide Orders at Dipstop, Inc.",
+      "type": "fixed",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/dipstop.com",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    }
+  ]
+}

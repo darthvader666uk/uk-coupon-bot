@@ -1,0 +1,28 @@
+{
+  "domain": "energybulbs.co.uk",
+  "name": "Big On Electricals",
+  "category": "general",
+  "codes": [
+    {
+      "code": "20OFF",
+      "description": "20% off Qualifying Items at Big on Electricals",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/energybulbs.co.uk",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    }
+  ]
+}

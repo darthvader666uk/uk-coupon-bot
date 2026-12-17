@@ -1,0 +1,72 @@
+{
+  "domain": "davpack.co.uk",
+  "name": "Davpack",
+  "category": "general",
+  "codes": [
+    {
+      "code": "XMAS26",
+      "description": "Davpack: Save up to 40% in the End of Year Sale",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": "2026-12-31T23:59:59.999Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/davpack.co.uk",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-16T22:01:39.033Z",
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    },
+    {
+      "code": "SAVE20",
+      "description": "Save £20 off a £200 Spend",
+      "type": "fixed",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/davpack.co.uk",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    },
+    {
+      "code": "POSTAL5DP",
+      "description": "5% off Postal Packaging Orders over £150 at Davpack",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": 150,
+      "expiry": "2026-12-31T23:59:00.000Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/davpack.co.uk",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    }
+  ]
+}

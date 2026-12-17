@@ -1,0 +1,49 @@
+{
+  "domain": "discount-supplements.co.uk",
+  "name": "Discount Supplements",
+  "category": "general",
+  "codes": [
+    {
+      "code": "SEPTEMBER",
+      "description": "Save 15% Off",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/discount-supplements.co.uk",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    },
+    {
+      "code": "TODAY15",
+      "description": "15% off Orders",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/discount-supplements.co.uk",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    }
+  ]
+}

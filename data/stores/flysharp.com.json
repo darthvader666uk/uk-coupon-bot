@@ -107,6 +107,48 @@
         "lastTested": null
       },
       "listedAt": "2026-12-12T23:42:42.005Z"
+    },
+    {
+      "code": "KIWI20HOTUKDEALS",
+      "description": "Save £20 off orders over £299 with this exclusive Kiwi promo code",
+      "type": "fixed",
+      "value": 20,
+      "minSpend": 299,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/flysharp.com",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    },
+    {
+      "code": "OMIOJP20",
+      "description": "Claim 20% off for new customers with this code",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/flysharp.com",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
     }
   ]
 }

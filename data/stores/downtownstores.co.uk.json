@@ -1,0 +1,28 @@
+{
+  "domain": "downtownstores.co.uk",
+  "name": "Downtown",
+  "category": "general",
+  "codes": [
+    {
+      "code": "COOK20",
+      "description": "20% off Cook and Dine Orders",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/downtownstores.co.uk",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    }
+  ]
+}

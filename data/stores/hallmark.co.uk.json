@@ -407,17 +407,18 @@
       "source": "savoo",
       "sources": [
         "savoo",
-        "wethrift"
+        "wethrift",
+        "couponio"
       ],
       "url": "https://www.savoo.co.uk/brands/hallmark-discount-codes",
       "addedAt": "2026-11-10T14:12:41.909Z",
-      "lastSeen": "2026-12-14T01:41:50.738Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-14T01:41:50.738Z"
+      "listedAt": "2026-12-17T15:25:18.729Z"
     },
     {
       "code": "SUMMER50",
@@ -561,17 +562,18 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "savoo"
+        "savoo",
+        "couponio"
       ],
       "url": "https://www.hotukdeals.com/vouchers/hallmark.co.uk",
       "addedAt": "2026-11-24T16:33:07.720Z",
-      "lastSeen": "2026-12-11T22:46:29.478Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-11T22:46:29.478Z"
+      "listedAt": "2026-12-17T15:25:18.729Z"
     },
     {
       "code": "FREESHIP",
@@ -723,6 +725,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-14T01:41:50.738Z"
+    },
+    {
+      "code": "MVC-HMK-DEL",
+      "description": "Up to 40% off plus Exclusive Free Delivery when you spend £15 with this Hallmark discount code",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": 15,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/hallmark.co.uk",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
     }
   ]
 }

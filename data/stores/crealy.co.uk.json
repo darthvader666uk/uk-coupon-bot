@@ -12,17 +12,18 @@
       "expiry": "2026-12-04T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/crealy.co.uk",
       "addedAt": "2026-11-29T14:59:08.832Z",
-      "lastSeen": "2026-12-03T05:49:52.303Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-17T15:25:18.729Z"
     },
     {
       "code": "LUCKYDIP",
@@ -33,17 +34,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/crealy.co.uk",
       "addedAt": "2026-12-16T04:56:20.204Z",
-      "lastSeen": "2026-12-16T04:56:20.204Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T04:56:20.204Z"
+      "listedAt": "2026-12-17T15:25:18.729Z"
     },
     {
       "code": "SPOOKY13",
@@ -65,6 +67,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-16T04:56:20.204Z"
+    },
+    {
+      "code": "WELCOME10",
+      "description": "Get 10% off Selected Rides & Attractions with a Min £25 Spend",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": 25,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/crealy.co.uk",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
     }
   ]
 }

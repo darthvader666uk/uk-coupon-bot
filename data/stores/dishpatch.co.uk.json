@@ -1,0 +1,28 @@
+{
+  "domain": "dishpatch.co.uk",
+  "name": "Dishpatch",
+  "category": "general",
+  "codes": [
+    {
+      "code": "DISHDEST15",
+      "description": "£15.00 off at Dishpatch",
+      "type": "fixed",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/dishpatch.co.uk",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    }
+  ]
+}

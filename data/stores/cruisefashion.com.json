@@ -12,17 +12,18 @@
       "expiry": "2026-12-31T23:59:59.000Z",
       "source": "codes-co-uk",
       "sources": [
-        "codes-co-uk"
+        "codes-co-uk",
+        "latestdeals"
       ],
       "url": "https://www.codes.co.uk/cruise",
       "addedAt": "2026-12-17T12:18:40.400Z",
-      "lastSeen": "2026-12-17T12:18:40.400Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T12:18:40.400Z"
+      "listedAt": "2026-12-17T15:25:18.729Z"
     },
     {
       "code": "BIRTHDAY20",
@@ -44,6 +45,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-17T12:18:40.400Z"
+    },
+    {
+      "code": "RALPH30",
+      "description": "30% off Polo Ralph Lauren Orders at Cruise",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/cruisefashion.com",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
     }
   ]
 }

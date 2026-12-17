@@ -33,17 +33,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "couponio"
       ],
       "url": "https://www.wethrift.com/codes/homedetail.co.uk",
       "addedAt": "2026-10-31T20:01:33.278Z",
-      "lastSeen": "2026-12-14T01:41:50.738Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-14T01:41:50.738Z"
+      "listedAt": "2026-12-17T15:25:18.729Z"
     },
     {
       "code": "FT15",
@@ -75,17 +76,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "couponio"
       ],
       "url": "https://www.wethrift.com/codes/homedetail.co.uk",
       "addedAt": "2026-12-10T00:44:28.915Z",
-      "lastSeen": "2026-12-14T01:41:50.738Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-14T01:41:50.738Z"
+      "listedAt": "2026-12-17T15:25:18.729Z"
     },
     {
       "code": "ANIL10",
@@ -107,6 +109,48 @@
         "lastTested": null
       },
       "listedAt": "2026-12-14T01:41:50.738Z"
+    },
+    {
+      "code": "CLEAR60",
+      "description": "Get 60% off on Everything at Home Detail",
+      "type": "percentage",
+      "value": 60,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/homedetail.co.uk",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    },
+    {
+      "code": "SPICYS1T",
+      "description": "Take Advantage of Great Discounts on Your Purchase",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/homedetail.co.uk",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
     }
   ]
 }

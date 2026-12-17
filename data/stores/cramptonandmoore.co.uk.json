@@ -13,11 +13,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/cramptonandmoore.co.uk",
       "addedAt": "2026-11-18T14:58:03.521Z",
-      "lastSeen": "2026-12-16T04:56:20.204Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -25,7 +26,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-17T06:16:33.630Z",
-      "listedAt": "2026-12-16T04:56:20.204Z"
+      "listedAt": "2026-12-17T15:25:18.729Z"
     },
     {
       "code": "SAVE100",
@@ -37,11 +38,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/cramptonandmoore.co.uk",
       "addedAt": "2026-11-24T16:33:07.720Z",
-      "lastSeen": "2026-12-16T04:56:20.204Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -49,7 +51,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-08T16:32:02.044Z",
-      "listedAt": "2026-12-16T04:56:20.204Z"
+      "listedAt": "2026-12-17T15:25:18.729Z"
     },
     {
       "code": "SAVE50",
@@ -105,19 +107,43 @@
       "expiry": "2026-12-06T23:59:00.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/cramptonandmoore.co.uk",
       "addedAt": "2026-12-06T15:08:30.897Z",
-      "lastSeen": "2026-12-06T15:08:30.897Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-12-01T07:20:53.719Z",
-      "listedAt": null
+      "lastWorkedAt": "2026-12-04T20:09:13.488Z",
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    },
+    {
+      "code": "SAVE150",
+      "description": "£150 off Samsung 55in S95H OLED TV Orders at Crampton and Moore",
+      "type": "fixed",
+      "value": 150,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/cramptonandmoore.co.uk",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-24T15:59:38.669Z",
+      "listedAt": "2026-12-17T15:25:18.729Z"
     }
   ]
 }

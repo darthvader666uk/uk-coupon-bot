@@ -142,17 +142,18 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/eqvvs.co.uk",
       "addedAt": "2026-11-26T15:57:54.561Z",
-      "lastSeen": "2026-12-12T21:26:42.535Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-17T15:25:18.729Z"
     },
     {
       "code": "GET10",
@@ -163,11 +164,12 @@
       "expiry": "2026-12-14T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/eqvvs.co.uk",
       "addedAt": "2026-12-08T17:30:03.340Z",
-      "lastSeen": "2026-12-14T23:35:38.170Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -175,7 +177,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-07T08:47:17.482Z",
-      "listedAt": null
+      "listedAt": "2026-12-17T15:25:18.729Z"
     },
     {
       "code": "EXTRA10",
@@ -197,6 +199,48 @@
         "lastTested": null
       },
       "listedAt": "2026-12-11T03:15:43.552Z"
+    },
+    {
+      "code": "GET15",
+      "description": "Up to 15% off at Eqvvs",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/eqvvs.co.uk",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    },
+    {
+      "code": "LASTCHANCE",
+      "description": "Apply This Eqvvs Promo Code for an Extra 10% off Selected Orders",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/eqvvs.co.uk",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
     }
   ]
 }

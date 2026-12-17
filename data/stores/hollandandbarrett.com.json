@@ -172,11 +172,12 @@
       "sources": [
         "knoji",
         "savoo",
-        "coupert"
+        "coupert",
+        "couponio"
       ],
       "url": "https://hollandandbarrett.knoji.com/",
       "addedAt": "2026-09-16T10:39:18.435Z",
-      "lastSeen": "2026-11-30T17:43:12.233Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -184,7 +185,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-18T00:00:00Z",
-      "listedAt": "2026-11-20T14:44:37.428Z"
+      "listedAt": "2026-12-17T15:25:18.729Z"
     },
     {
       "code": "BINOID15",
@@ -514,11 +515,12 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "couponio"
       ],
       "url": "https://www.coupert.com/store/hollandandbarrett.com",
       "addedAt": "2026-11-04T13:41:24.576Z",
-      "lastSeen": "2026-11-30T17:43:12.233Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -526,7 +528,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-02T00:00:00Z",
-      "listedAt": "2026-11-11T13:17:03.137Z"
+      "listedAt": "2026-12-17T15:25:18.729Z"
     },
     {
       "code": "DEAL25",
@@ -1066,6 +1068,48 @@
       "verified": true,
       "lastWorkedAt": "2026-12-11T00:00:00Z",
       "listedAt": "2026-12-16T01:57:06.483Z"
+    },
+    {
+      "code": "GET24",
+      "description": "Holland & Barrett Coupon Code: 24% Off When You Spend £35+",
+      "type": "percentage",
+      "value": 24,
+      "minSpend": 35,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/hollandandbarrett.com",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    },
+    {
+      "code": "EXTRA25",
+      "description": "Get up to 25% off on Your Order",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/hollandandbarrett.com",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
     }
   ]
 }

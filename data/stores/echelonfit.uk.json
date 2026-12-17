@@ -1,0 +1,28 @@
+{
+  "domain": "echelonfit.uk",
+  "name": "Echelon",
+  "category": "general",
+  "codes": [
+    {
+      "code": "PERK5",
+      "description": "5% off Storewide Orders at Echelon",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/echelonfit.uk",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    }
+  ]
+}

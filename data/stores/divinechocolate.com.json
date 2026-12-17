@@ -1,0 +1,49 @@
+{
+  "domain": "divinechocolate.com",
+  "name": "Divine Chocolate",
+  "category": "general",
+  "codes": [
+    {
+      "code": "75DIV500",
+      "description": "£75 off Orders over £500 at Divine Chocolate",
+      "type": "fixed",
+      "value": 75,
+      "minSpend": 500,
+      "expiry": "2026-12-31T23:59:00.000Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/divinechocolate.com",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    },
+    {
+      "code": "15AFF100DC",
+      "description": "£15.00 off at Divine Chocolate on Qualifying Orders",
+      "type": "fixed",
+      "value": 15,
+      "minSpend": null,
+      "expiry": "2027-01-05T23:59:00.000Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/divinechocolate.com",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    }
+  ]
+}

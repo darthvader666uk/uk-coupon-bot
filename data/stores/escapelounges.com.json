@@ -15,11 +15,12 @@
         "hukd",
         "coupert",
         "wethrift",
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/escapelounges.com",
       "addedAt": "2026-11-20T14:44:37.428Z",
-      "lastSeen": "2026-12-14T23:35:38.170Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -27,7 +28,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-05T00:00:00Z",
-      "listedAt": "2026-12-14T23:35:38.170Z"
+      "listedAt": "2026-12-17T15:25:18.729Z"
     },
     {
       "code": "ESC4X9K2M7QWEL",
@@ -85,11 +86,12 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/escapelounges.com",
       "addedAt": "2026-11-24T16:33:07.720Z",
-      "lastSeen": "2026-12-06T15:08:30.897Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -97,7 +99,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-05T00:00:00Z",
-      "listedAt": "2026-12-06T15:08:30.897Z"
+      "listedAt": "2026-12-17T15:25:18.729Z"
     },
     {
       "code": "EDIOCT26",
@@ -131,11 +133,12 @@
       "source": "coupert",
       "sources": [
         "coupert",
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/escapelounges.com",
       "addedAt": "2026-11-24T16:33:07.720Z",
-      "lastSeen": "2026-12-16T01:57:06.483Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -143,7 +146,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-03T00:00:00Z",
-      "listedAt": "2026-12-16T01:57:06.483Z"
+      "listedAt": "2026-12-17T15:25:18.729Z"
     },
     {
       "code": "AFFELBF",
@@ -155,17 +158,18 @@
       "source": "coupert",
       "sources": [
         "coupert",
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/escapelounges.com",
       "addedAt": "2026-11-24T16:33:07.720Z",
-      "lastSeen": "2026-11-30T17:43:12.233Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null,
+      "listedAt": "2026-12-17T15:25:18.729Z",
       "verified": true,
       "lastWorkedAt": "2026-11-29T10:24:21.966Z"
     },
@@ -277,6 +281,69 @@
         "lastTested": null
       },
       "listedAt": "2026-12-06T15:08:30.897Z"
+    },
+    {
+      "code": "BLACKFRIDAY2026",
+      "description": "Up to 25% off Everything at Escape Lounges UK",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/escapelounges.com",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    },
+    {
+      "code": "SAVE25",
+      "description": "25% off Your Order at Escape Lounges UK",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/escapelounges.com",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
+    },
+    {
+      "code": "AFFBLCESCAPE",
+      "description": "Save on Your Booking at Escape Lounges UK",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/escapelounges.com",
+      "addedAt": "2026-12-17T15:25:18.729Z",
+      "lastSeen": "2026-12-17T15:25:18.729Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T15:25:18.729Z"
     }
   ]
 }
