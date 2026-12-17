@@ -1,0 +1,49 @@
+{
+  "domain": "coach.com",
+  "name": "Coach",
+  "category": "general",
+  "codes": [
+    {
+      "code": "BLACKFRIDAY",
+      "description": "Black Friday: 20% off Orders",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/coach.com",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "SAVE20",
+      "description": "Extra 20% off Outlet Orders at Coach",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/coach.com",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    }
+  ]
+}

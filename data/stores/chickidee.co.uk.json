@@ -1,0 +1,49 @@
+{
+  "domain": "chickidee.co.uk",
+  "name": "Chickidee",
+  "category": "general",
+  "codes": [
+    {
+      "code": "DFT10",
+      "description": "10% off Orders",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/chickidee.co.uk",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "3FOR2",
+      "description": "Chickidee 3 for 2 on All Scents (Home Fragrance Range)",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/chickidee.co.uk",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    }
+  ]
+}

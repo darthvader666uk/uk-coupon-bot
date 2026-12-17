@@ -1,0 +1,49 @@
+{
+  "domain": "clickk.co.uk",
+  "name": "CLICKK Home Store",
+  "category": "general",
+  "codes": [
+    {
+      "code": "BF20",
+      "description": "20% off Sitewide",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/clickk.co.uk",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "BF20+10",
+      "description": "30% off at CLICKK Home Store on Qualifying Orders",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/clickk.co.uk",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    }
+  ]
+}

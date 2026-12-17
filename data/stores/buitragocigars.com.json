@@ -1,0 +1,28 @@
+{
+  "domain": "buitragocigars.com",
+  "name": "Buitrago Cigars",
+  "category": "general",
+  "codes": [
+    {
+      "code": "I6CKY9UBUA",
+      "description": "Orders over £30 at Buitrago Cigars",
+      "type": "fixed",
+      "value": 30,
+      "minSpend": 30,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/buitragocigars.com",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    }
+  ]
+}

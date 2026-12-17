@@ -229,17 +229,18 @@
       "source": "coupert",
       "sources": [
         "coupert",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://uk.coupert.com/promo-code/buddy-and-lola",
       "addedAt": "2026-11-18T06:00:27.323Z",
-      "lastSeen": "2026-12-16T19:04:54.395Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T19:04:54.395Z"
+      "listedAt": "2026-12-17T01:21:07.936Z"
     },
     {
       "code": "BROTH20",
@@ -250,17 +251,18 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://uk.coupert.com/promo-code/buddy-and-lola",
       "addedAt": "2026-11-18T06:00:27.323Z",
-      "lastSeen": "2026-11-20T06:58:43.352Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-17T01:21:07.936Z"
     },
     {
       "code": "BERTIVY",
@@ -445,17 +447,18 @@
       "source": "coupert",
       "sources": [
         "coupert",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://uk.coupert.com/promo-code/buddy-and-lola",
       "addedAt": "2026-11-26T18:14:26.690Z",
-      "lastSeen": "2026-12-16T04:56:20.204Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T04:56:20.204Z"
+      "listedAt": "2026-12-17T01:21:07.936Z"
     },
     {
       "code": "BIRTHDAY2016",
@@ -627,6 +630,90 @@
         "lastTested": null
       },
       "listedAt": "2026-12-16T04:56:20.204Z"
+    },
+    {
+      "code": "FUSSY20",
+      "description": "20% off Qualifying Items at Buddy & Lola",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/buddyandlola.co.uk",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "ITCH20",
+      "description": "20% off Itchy Skin Supplements",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/buddyandlola.co.uk",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "CALM20",
+      "description": "20% off Calming Powers and Chews",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/buddyandlola.co.uk",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "CHICKEN15",
+      "description": "Buddy & Lola 15% off Chicken Bone Broth Powder",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": "2026-12-31T23:59:59.999Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/buddyandlola.co.uk",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
     }
   ]
 }

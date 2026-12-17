@@ -1,0 +1,28 @@
+{
+  "domain": "thepharmpetco.co.uk",
+  "name": "The Pharm Pet Co.",
+  "category": "general",
+  "codes": [
+    {
+      "code": "AFFPET520",
+      "description": "£5 off Orders Over £20 at The Pharm Pet Co.",
+      "type": "fixed",
+      "value": 5,
+      "minSpend": 20,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/thepharmpetco.co.uk",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    }
+  ]
+}

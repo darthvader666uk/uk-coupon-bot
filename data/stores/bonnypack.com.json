@@ -1,0 +1,28 @@
+{
+  "domain": "bonnypack.com",
+  "name": "Bonnypack",
+  "category": "general",
+  "codes": [
+    {
+      "code": "BONNY10",
+      "description": "Get 10% off with Bonnypack Voucher Code",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bonnypack.com",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    }
+  ]
+}

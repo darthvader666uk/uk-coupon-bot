@@ -1,0 +1,30 @@
+{
+  "domain": "britishmuseum.org",
+  "name": "The British Museum",
+  "category": "general",
+  "codes": [
+    {
+      "code": "BMBF26SE",
+      "description": "20% off Orders over £30",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": 30,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/britishmuseum.org",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-23T09:15:03.714Z",
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    }
+  ]
+}

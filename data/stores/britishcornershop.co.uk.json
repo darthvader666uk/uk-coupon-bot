@@ -1,0 +1,28 @@
+{
+  "domain": "britishcornershop.co.uk",
+  "name": "British Corner Shop",
+  "category": "general",
+  "codes": [
+    {
+      "code": "WORLDWIDEDELIVERY",
+      "description": "£5 off Orders over £75 at British Corner Shop",
+      "type": "fixed",
+      "value": 5,
+      "minSpend": 75,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/britishcornershop.co.uk",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    }
+  ]
+}

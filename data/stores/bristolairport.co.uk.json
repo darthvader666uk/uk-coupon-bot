@@ -12,17 +12,18 @@
       "expiry": "2026-11-18T23:59:00.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/bristolairport.co.uk",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-11-18T14:58:03.521Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null,
+      "listedAt": "2026-12-17T01:21:07.936Z",
       "verified": true,
       "lastWorkedAt": "2026-11-13T11:25:47.060Z"
     },
@@ -35,17 +36,18 @@
       "expiry": "2026-11-25T22:59:00.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/bristolairport.co.uk",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-12-14T23:35:38.170Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-14T23:35:38.170Z"
+      "listedAt": "2026-12-17T01:21:07.936Z"
     },
     {
       "code": "LETSGO",
@@ -77,17 +79,18 @@
       "expiry": "2026-12-01T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/bristolairport.co.uk",
       "addedAt": "2026-11-26T15:57:54.561Z",
-      "lastSeen": "2026-11-29T14:59:08.832Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-17T01:21:07.936Z"
     },
     {
       "code": "REWARDS",
@@ -98,17 +101,60 @@
       "expiry": "2026-12-31T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/bristolairport.co.uk",
       "addedAt": "2026-12-10T21:40:17.983Z",
-      "lastSeen": "2026-12-14T23:35:38.170Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-14T23:35:38.170Z"
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "BRSFRIDAY",
+      "description": "Save 50% This Black Friday with a Bristol Airport Voucher Code for Fast Track",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bristolairport.co.uk",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "SEPT20",
+      "description": "20% off Multi-Storey Car Park Stays This September at Bristol Airport",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bristolairport.co.uk",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
     }
   ]
 }

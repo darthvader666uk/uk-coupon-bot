@@ -35,17 +35,20 @@
       "expiry": "2026-12-02T22:59:00.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/bookfhr.com",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-12-11T22:46:29.478Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-17T01:21:07.936Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-07T17:17:32.754Z"
     },
     {
       "code": "BLACK18",
@@ -121,19 +124,20 @@
       "expiry": "2026-11-25T22:59:00.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/bookfhr.com",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-11-29T14:59:08.832Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null,
+      "listedAt": "2026-12-17T01:21:07.936Z",
       "verified": true,
-      "lastWorkedAt": "2026-11-26T12:18:24.977Z"
+      "lastWorkedAt": "2026-12-07T17:41:25.791Z"
     },
     {
       "code": "FHRXMAS",
@@ -144,17 +148,221 @@
       "expiry": "2026-12-31T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/bookfhr.com",
       "addedAt": "2026-12-11T22:46:29.478Z",
-      "lastSeen": "2026-12-14T23:35:38.170Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-14T23:35:38.170Z"
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "WELCME",
+      "description": "Up to 30% Extra Discount",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bookfhr.com",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "HTLSAVE",
+      "description": "£10 off Hotel Bookings over £40 at Book FHR",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": 40,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bookfhr.com",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "EMAILA",
+      "description": "Up to 50% off Airport Parking Bookings",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bookfhr.com",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-07T17:22:44.666Z",
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "GRPFHR",
+      "description": "Up to 20% off Bookings",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bookfhr.com",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-07T17:24:13.635Z",
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "BLKAFFP",
+      "description": "Up to 10% off Airport Parking Bookings",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bookfhr.com",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-07T17:29:30.437Z",
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "SAVE20",
+      "description": "12% off Airport Parking Bookings",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bookfhr.com",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-07T17:31:16.506Z",
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "BLACK55",
+      "description": "Up to 55% off Bookings",
+      "type": "percentage",
+      "value": 55,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bookfhr.com",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-07T17:45:49.716Z",
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "SUMMER",
+      "description": "Enjoy 20% off All Bookings with This Book FHR Promo Code",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bookfhr.com",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-07T17:42:31.707Z",
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "LOVE18",
+      "description": "Enjoy up to 20% off Bookings with This Book FHR Coupon",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bookfhr.com",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-07T17:44:01.706Z",
+      "listedAt": "2026-12-17T01:21:07.936Z"
     }
   ]
 }

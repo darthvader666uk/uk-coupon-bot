@@ -54,17 +54,18 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://uk.coupert.com/promo-code/cotswold-shoes",
       "addedAt": "2026-11-01T14:49:05.837Z",
-      "lastSeen": "2026-12-12T10:44:13.857Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-12T10:44:13.857Z"
+      "listedAt": "2026-12-17T01:21:07.936Z"
     },
     {
       "code": "HEATWAVE",
@@ -296,6 +297,48 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "BLOOM20",
+      "description": "20% off All Women's Footwear Orders at Cotswold Shoes",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/cotswoldshoes.co.uk",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "FARM20",
+      "description": "20% off Cotswold Agricultural Wellies",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/cotswoldshoes.co.uk",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
     }
   ]
 }

@@ -12,19 +12,20 @@
       "expiry": "2026-11-22T23:59:00.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/chessingtonholidays.co.uk",
       "addedAt": "2026-11-20T14:44:37.428Z",
-      "lastSeen": "2026-12-02T00:35:44.303Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-11-18T08:49:16.901Z",
-      "listedAt": null
+      "lastWorkedAt": "2026-11-19T23:27:32.763Z",
+      "listedAt": "2026-12-17T01:21:07.936Z"
     },
     {
       "code": "30ELVES",
@@ -35,11 +36,12 @@
       "expiry": "2026-11-28T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/chessingtonholidays.co.uk",
       "addedAt": "2026-11-24T16:33:07.720Z",
-      "lastSeen": "2026-12-14T23:35:38.170Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -47,7 +49,28 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-24T06:49:35.248Z",
-      "listedAt": "2026-12-14T23:35:38.170Z"
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "ELVES30",
+      "description": "£30 off Short Breaks in Christmas Period at Chessington Holidays",
+      "type": "fixed",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/chessingtonholidays.co.uk",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
     }
   ]
 }

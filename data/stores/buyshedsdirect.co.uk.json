@@ -443,17 +443,18 @@
       "expiry": "2026-12-22T22:59:00.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/buyshedsdirect.co.uk",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-12-14T23:35:38.170Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-14T23:35:38.170Z"
+      "listedAt": "2026-12-17T01:21:07.936Z"
     },
     {
       "code": "BLACKSAVE",
@@ -466,17 +467,18 @@
       "sources": [
         "hukd",
         "knoji",
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/buyshedsdirect.co.uk",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-11-29T14:59:08.832Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-23T16:49:22.916Z",
+      "listedAt": "2026-12-17T01:21:07.936Z",
       "verified": true
     },
     {
@@ -489,17 +491,18 @@
       "source": "savoo",
       "sources": [
         "savoo",
-        "knoji"
+        "knoji",
+        "latestdeals"
       ],
       "url": "https://www.savoo.co.uk/brands/buy-sheds-direct-discount-codes",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-11-29T14:59:08.832Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-23T16:49:22.916Z",
+      "listedAt": "2026-12-17T01:21:07.936Z",
       "verified": false
     },
     {
@@ -667,11 +670,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/buyshedsdirect.co.uk",
       "addedAt": "2026-11-24T16:33:07.720Z",
-      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -679,7 +683,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-24T03:48:14.808Z",
-      "listedAt": null
+      "listedAt": "2026-12-17T01:21:07.936Z"
     },
     {
       "code": "BH7",
@@ -735,17 +739,18 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/buyshedsdirect.co.uk",
       "addedAt": "2026-11-29T14:59:08.832Z",
-      "lastSeen": "2026-12-14T23:35:38.170Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-14T23:35:38.170Z"
+      "listedAt": "2026-12-17T01:21:07.936Z"
     },
     {
       "code": "FESTIVE5",
@@ -758,11 +763,12 @@
       "sources": [
         "hukd",
         "savoo",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/buyshedsdirect.co.uk",
       "addedAt": "2026-12-06T15:08:30.897Z",
-      "lastSeen": "2026-12-16T04:56:20.204Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -770,7 +776,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-02T03:41:05.442Z",
-      "listedAt": "2026-12-16T04:56:20.204Z"
+      "listedAt": "2026-12-17T01:21:07.936Z"
     },
     {
       "code": "FESTIVE7",
@@ -783,17 +789,18 @@
       "sources": [
         "hukd",
         "savoo",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/buyshedsdirect.co.uk",
       "addedAt": "2026-12-08T17:30:03.340Z",
-      "lastSeen": "2026-12-16T04:56:20.204Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T04:56:20.204Z"
+      "listedAt": "2026-12-17T01:21:07.936Z"
     },
     {
       "code": "HELLO10",
@@ -815,6 +822,48 @@
         "lastTested": null
       },
       "listedAt": "2026-12-16T04:56:20.204Z"
+    },
+    {
+      "code": "BSDOCT7",
+      "description": "7% off Forest Garden Sheds Orders at Buy Sheds Direct",
+      "type": "percentage",
+      "value": 7,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/buyshedsdirect.co.uk",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "STORE7OFF",
+      "description": "7% off Forest Sheds Orders at Buy Sheds Direct",
+      "type": "percentage",
+      "value": 7,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/buyshedsdirect.co.uk",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
     }
   ]
 }

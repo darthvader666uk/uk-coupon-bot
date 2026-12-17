@@ -150,11 +150,12 @@
       "expiry": "2026-12-08T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/bootskitchenappliances.com",
       "addedAt": "2026-11-24T16:33:07.720Z",
-      "lastSeen": "2026-12-11T22:46:29.478Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -162,7 +163,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-24T13:01:15.349Z",
-      "listedAt": null
+      "listedAt": "2026-12-17T01:21:07.936Z"
     },
     {
       "code": "BTSSAMSUNG100",
@@ -196,11 +197,12 @@
       "expiry": "2026-12-01T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/bootskitchenappliances.com",
       "addedAt": "2026-11-29T14:59:08.832Z",
-      "lastSeen": "2026-12-14T23:35:38.170Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -208,7 +210,112 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-26T06:18:27.000Z",
-      "listedAt": "2026-12-14T23:35:38.170Z"
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "BTSSAMSUNC100",
+      "description": "£100 off Samsung Washers and Dryers Together at Boots Kitchen Appliances",
+      "type": "fixed",
+      "value": 100,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bootskitchenappliances.com",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "SIEMENS150",
+      "description": "Up to £150 off Siemens Cooker Hoods at Boots Kitchen Appliances",
+      "type": "fixed",
+      "value": 150,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bootskitchenappliances.com",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "BTSCDA20",
+      "description": "£20 off CDA Hobs Orders at Boots Kitchen Appliances",
+      "type": "fixed",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bootskitchenappliances.com",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "BTSTCL15",
+      "description": "Extra 15% off TCL 55C8L-UK Smart 4K TV Orders at Boots Kitchen Appliances",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bootskitchenappliances.com",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "BTSUS70",
+      "description": "Free LG US70TR Soundbar with Selected LG TV Orders at Boots Kitchen Appliances",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bootskitchenappliances.com",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "domain": "buyspares.co.uk",
+  "name": "BuySpares",
+  "category": "general",
+  "codes": [
+    {
+      "code": "40REPAIR",
+      "description": "Get 10% off When You Spend £40 or More.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": 40,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/buyspares.co.uk",
+      "addedAt": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T01:21:07.936Z"
+    }
+  ]
+}
