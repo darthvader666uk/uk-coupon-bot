@@ -33,17 +33,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/bombas.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-17T16:27:41.905Z"
     },
     {
       "code": "SPOOKY",
@@ -285,17 +286,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/bombas.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-17T16:27:41.905Z"
     },
     {
       "code": "APRIL20",
@@ -548,6 +550,552 @@
         "lastTested": null
       },
       "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "MORGAN20",
+      "description": "Get 20% off your first purchase at Bombas with code MORGAN20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "CONNOR21",
+      "description": "Get 21% off at Bombas with code CONNOR21.",
+      "type": "percentage",
+      "value": 21,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "EMILYJAMES21",
+      "description": "Get 21% off your first purchase at Bombas with code EMILYJAMES21.",
+      "type": "percentage",
+      "value": 21,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "CRYSTALTARA",
+      "description": "Get 20% off your first purchase at Bombas with code CRYSTALTARA.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "MEGANB21",
+      "description": "21% off your first order",
+      "type": "percentage",
+      "value": 21,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "CHARLOTTEDOBRE",
+      "description": "Save 30% on your order at Bombas with code CHARLOTTEDOBRE.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "ALEX21",
+      "description": "Save 21% on your order at Bombas with code ALEX21.",
+      "type": "percentage",
+      "value": 21,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "JUSTDUSTIN",
+      "description": "Save 25% on your order at Bombas with code justdustin.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "THESORRYGIRLS",
+      "description": "Get 20% off your first purchase at Bombas with code THESORRYGIRLS.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "BIGHOLIDAY25",
+      "description": "Get 25% off sitewide at Bombas with code BIGHOLIDAY25.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "CALC21",
+      "description": "Get 21% off your first order at Bombas with code CALC21.",
+      "type": "percentage",
+      "value": 21,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "ALEXH21",
+      "description": "Get 21% off your order at Bombas with code ALEXH21.",
+      "type": "percentage",
+      "value": 21,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "WANDERLUSTALLEY",
+      "description": "Save 25% on your order at Bombas with code wanderlustalley.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "JOSH20",
+      "description": "Save 30% on your order at Bombas with code JOSH20.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "ANGLIN21",
+      "description": "Get 21% off your order at Bombas with code ANGLIN21.",
+      "type": "percentage",
+      "value": 21,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "INGALAM",
+      "description": "Save 25% on your order at Bombas with code INGALAM.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "SYD21",
+      "description": "Get 21% off your first purchase at Bombas with code SYD21.",
+      "type": "percentage",
+      "value": 21,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "MIKEY21",
+      "description": "21% off your first purchase of socks",
+      "type": "percentage",
+      "value": 21,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "SAMANTHAMAC21",
+      "description": "21% off your first purchase of socks",
+      "type": "percentage",
+      "value": 21,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "KELLENRUNSPHILLY",
+      "description": "21% off your first purchase of socks",
+      "type": "percentage",
+      "value": 21,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "TRYGUYS",
+      "description": "20% off your first purchase of socks",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "ANDYKING",
+      "description": "20% off your first purchase of socks",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "DANIELLE21",
+      "description": "21% off your first purchase",
+      "type": "percentage",
+      "value": 21,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "KRAIG21",
+      "description": "21% off your first purchase",
+      "type": "percentage",
+      "value": 21,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "GABS21",
+      "description": "21% off socks",
+      "type": "percentage",
+      "value": 21,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "ANDYC21",
+      "description": "Get 21% off your first purchase at Bombas with code ANDYC21.",
+      "type": "percentage",
+      "value": 21,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bombas.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
     }
   ]
 }

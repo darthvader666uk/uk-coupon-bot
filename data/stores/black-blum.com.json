@@ -12,17 +12,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/black-blum.com",
       "addedAt": "2026-12-16T15:55:57.827Z",
-      "lastSeen": "2026-12-16T19:04:54.395Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T19:04:54.395Z"
+      "listedAt": "2026-12-17T16:27:41.905Z"
     },
     {
       "code": "BELLA10",
@@ -33,17 +34,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/black-blum.com",
       "addedAt": "2026-12-16T15:55:57.827Z",
-      "lastSeen": "2026-12-16T19:04:54.395Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T19:04:54.395Z"
+      "listedAt": "2026-12-17T16:27:41.905Z"
     },
     {
       "code": "KL8P64M5",
@@ -75,17 +77,102 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/black-blum.com",
       "addedAt": "2026-12-16T15:55:57.827Z",
-      "lastSeen": "2026-12-16T19:04:54.395Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T19:04:54.395Z"
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "ROUTINE15",
+      "description": "Save 15% on select items at Black Blum with code ROUTINE15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/black-blum.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "KL5MKSXS",
+      "description": "Save 10% on your order at Black Blum with code KL5MKSXS.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/black-blum.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "PERSONAL",
+      "description": "Get free engraving on storewide items at Black Blum with code PERSONAL.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/black-blum.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "GATEAU15",
+      "description": "15% off",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/black-blum.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
     }
   ]
 }

@@ -12,17 +12,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/bootbuddy.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-17T16:27:41.905Z"
     },
     {
       "code": "CLEAN10",
@@ -33,17 +34,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/bootbuddy.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-17T16:27:41.905Z"
     },
     {
       "code": "BBC4MJ5R",
@@ -75,17 +77,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/bootbuddy.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-17T16:27:41.905Z"
     },
     {
       "code": "SAVE30",
@@ -117,17 +120,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/bootbuddy.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-17T16:27:41.905Z"
     },
     {
       "code": "GIFTBAG",
@@ -149,6 +153,153 @@
         "lastTested": null
       },
       "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "PRESEASON",
+      "description": "Apply code PRESEASON to save 10% at Boot Buddy.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bootbuddy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "BB10",
+      "description": "10% off storewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bootbuddy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "WCFINAL",
+      "description": "Save 10% on your order at Boot Buddy with code WCFINAL.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bootbuddy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "BROWSE10",
+      "description": "Save 10% on your order at Boot Buddy with code BROWSE10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bootbuddy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "HASHTAG",
+      "description": "Save 10% on your order at Boot Buddy with code HASHTAG.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bootbuddy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "10OFF",
+      "description": "Save 10% on your order at Boot Buddy with code 10OFF.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bootbuddy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "SHOECARE15",
+      "description": "15% off top-tier shoe care products",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bootbuddy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
     }
   ]
 }

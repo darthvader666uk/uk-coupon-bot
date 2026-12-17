@@ -12,17 +12,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/bathandunwind.com",
       "addedAt": "2026-12-16T15:55:57.827Z",
-      "lastSeen": "2026-12-16T19:04:54.395Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T19:04:54.395Z"
+      "listedAt": "2026-12-17T16:27:41.905Z"
     },
     {
       "code": "REVITAFLASH",
@@ -33,17 +34,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/bathandunwind.com",
       "addedAt": "2026-12-16T15:55:57.827Z",
-      "lastSeen": "2026-12-16T19:04:54.395Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T19:04:54.395Z"
+      "listedAt": "2026-12-17T16:27:41.905Z"
     },
     {
       "code": "MOTHER",
@@ -149,6 +151,300 @@
         "lastTested": null
       },
       "listedAt": "2026-12-16T19:04:54.395Z"
+    },
+    {
+      "code": "FIRST16",
+      "description": "Save 10% on your order at Bath & Unwind with code FIRST16.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bathandunwind.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "FIRST15",
+      "description": "Get 15% off your first order at Bath & Unwind with code FIRST15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bathandunwind.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "HAIR15",
+      "description": "Save 15% on all Joico at Bath & Unwind with code HAIR15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bathandunwind.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "HOLIDAY",
+      "description": "Get a free travel essentials bag at Bath & Unwind with code HOLIDAY.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bathandunwind.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "EARTHDAY",
+      "description": "20% Off Refills",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bathandunwind.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "BF2024",
+      "description": "20% off sitewide",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bathandunwind.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "VINO20",
+      "description": "20% off select items",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bathandunwind.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "HELLOEASTER",
+      "description": "Up to £30 off sitewide",
+      "type": "fixed",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bathandunwind.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "2PAYDAYS",
+      "description": "25% off",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bathandunwind.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "SUMMER20",
+      "description": "20% off",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bathandunwind.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "CAUDALE",
+      "description": "20% off",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bathandunwind.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "EASTER26",
+      "description": "25% off",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bathandunwind.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "SUMMERFLASH",
+      "description": "Up to 25% off nearly everything",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bathandunwind.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "REFILL",
+      "description": "",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bathandunwind.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
     }
   ]
 }

@@ -12,17 +12,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/bodycandy.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-17T16:27:41.905Z"
     },
     {
       "code": "GREEN26",
@@ -33,17 +34,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/bodycandy.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-17T16:27:41.905Z"
     },
     {
       "code": "CANDY20",
@@ -138,17 +140,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/bodycandy.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-17T16:27:41.905Z"
     },
     {
       "code": "GIFT3",
@@ -390,17 +393,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/bodycandy.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-17T16:27:41.905Z"
     },
     {
       "code": "BC49SP",
@@ -674,6 +678,405 @@
         "lastTested": null
       },
       "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "BC32645",
+      "description": "50% Off",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bodycandy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "GETMORE",
+      "description": "99% off",
+      "type": "percentage",
+      "value": 99,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bodycandy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "BF2025",
+      "description": "Get 50% off everything at BodyCandy with code BF2025.",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bodycandy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "XMAS3",
+      "description": "Get 3 free items with the purchase of 3 at BodyCandy using code XMAS3.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bodycandy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "BDAY24",
+      "description": "Get 50% off everything at Body Candy with code BDAY24.",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bodycandy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "BF2026",
+      "description": "Get 50% off everything at Body Candy with code BF2026.",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bodycandy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "51SALE",
+      "description": "Get 51% off at Body Candy with code 51SALE.",
+      "type": "percentage",
+      "value": 51,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bodycandy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "FRUIT30",
+      "description": "Save 30% on your order at BodyCandy with code FRUIT30.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bodycandy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "TTT50",
+      "description": "Take 50% off at BodyCandy with code TTT50.",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bodycandy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "HAPPYHOUR",
+      "description": "Get 50% off at BodyCandy with code HAPPYHOUR.",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bodycandy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "NVPR21D",
+      "description": "Save 25% on your order at BodyCandy with code NVPR21D.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bodycandy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "RET333",
+      "description": "Save 25% on your order at BodyCandy with code RET333.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bodycandy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "COUPONFOLLOW25",
+      "description": "Take 25% off your order at BodyCandy with code COUPONFOLLOW25.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bodycandy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "JNW50",
+      "description": "Save 50% on your order at BodyCandy with code JNW50.",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bodycandy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "WAYNE25",
+      "description": "Save 25% on your order at BodyCandy with code WAYNE25.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bodycandy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "TT25",
+      "description": "Take 25% off at BodyCandy with code TT25.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bodycandy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "BC255",
+      "description": "Take 25% off at BodyCandy with code BC255.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bodycandy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "GIFT99",
+      "description": "Get Buy 1 Get 1 99% off at Body Candy with code GIFT99.",
+      "type": "percentage",
+      "value": 99,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bodycandy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "INSTANT",
+      "description": "50% off everything",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bodycandy.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
     }
   ]
 }

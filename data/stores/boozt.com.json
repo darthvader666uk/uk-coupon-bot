@@ -197,6 +197,27 @@
       "verified": true,
       "lastWorkedAt": "2026-11-15T17:54:45.473Z",
       "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "DRIVE2026",
+      "description": "Save 10% on your order at Boozt with code DRIVE2026.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/boozt.com",
+      "addedAt": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T16:27:41.905Z"
     }
   ]
 }
