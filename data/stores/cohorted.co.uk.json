@@ -54,17 +54,20 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "codes-co-uk"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/cohorted.co.uk",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-17T12:18:40.400Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-15T14:06:29Z"
     },
     {
       "code": "BELINDAREPORTS",
@@ -128,6 +131,29 @@
         "lastTested": null
       },
       "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "COHORTEDGIFTME",
+      "description": "Get a Free Gift",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/cohorted",
+      "addedAt": "2026-12-17T12:18:40.400Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-09-13T05:33:16.397590Z",
+      "listedAt": "2026-12-17T12:18:40.400Z"
     }
   ]
 }

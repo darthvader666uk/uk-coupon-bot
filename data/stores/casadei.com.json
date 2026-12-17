@@ -9,20 +9,21 @@
       "type": "percentage",
       "value": 15,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "codes-co-uk"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/casadei.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-17T12:18:40.400Z"
     },
     {
       "code": "BENVENUTA",
@@ -30,14 +31,15 @@
       "type": "percentage",
       "value": 15,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-12-31T23:59:59.000Z",
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "codes-co-uk"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/casadei.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -45,7 +47,53 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-05T21:44:32.016Z",
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-17T12:18:40.400Z"
+    },
+    {
+      "code": "CASADEITAKE2",
+      "description": "15% Off",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/casadei",
+      "addedAt": "2026-12-17T12:18:40.400Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2020-11-25T08:26:36.463000Z",
+      "listedAt": "2026-12-17T12:18:40.400Z"
+    },
+    {
+      "code": "AFFEXTRA10",
+      "description": "10% Off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/casadei",
+      "addedAt": "2026-12-17T12:18:40.400Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2024-09-17T00:58:44.353000Z",
+      "listedAt": "2026-12-17T12:18:40.400Z"
     }
   ]
 }

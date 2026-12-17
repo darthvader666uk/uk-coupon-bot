@@ -54,17 +54,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "caramel"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/alibris.com",
       "addedAt": "2026-12-16T15:55:57.827Z",
-      "lastSeen": "2026-12-16T19:04:54.395Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T19:04:54.395Z"
+      "listedAt": "2026-12-17T12:18:40.400Z"
     },
     {
       "code": "SEASONS",
@@ -117,17 +118,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "caramel"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/alibris.com",
       "addedAt": "2026-12-16T15:55:57.827Z",
-      "lastSeen": "2026-12-16T19:04:54.395Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T19:04:54.395Z"
+      "listedAt": "2026-12-17T12:18:40.400Z"
     },
     {
       "code": "DWELLING",
@@ -254,6 +256,174 @@
         "lastTested": null
       },
       "listedAt": "2026-12-16T19:04:54.395Z"
+    },
+    {
+      "code": "THANKS",
+      "description": "Free Gift Storewide at Alibris",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/alibris.com",
+      "addedAt": "2026-12-17T12:18:40.400Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T12:18:40.400Z"
+    },
+    {
+      "code": "SUNSET",
+      "description": "Remember to apply this discount code at checkout to save up to 15% on your select order.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/alibris.com",
+      "addedAt": "2026-12-17T12:18:40.400Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T12:18:40.400Z"
+    },
+    {
+      "code": "WELCOME25",
+      "description": "alibris.com coupon",
+      "type": "fixed",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/alibris.com",
+      "addedAt": "2026-12-17T12:18:40.400Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T12:18:40.400Z"
+    },
+    {
+      "code": "KNETBOOKS5",
+      "description": "alibris.com coupon",
+      "type": "fixed",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/alibris.com",
+      "addedAt": "2026-12-17T12:18:40.400Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T12:18:40.400Z"
+    },
+    {
+      "code": "BIGGERBOOKS",
+      "description": "alibris.com coupon",
+      "type": "fixed",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/alibris.com",
+      "addedAt": "2026-12-17T12:18:40.400Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T12:18:40.400Z"
+    },
+    {
+      "code": "50OFF",
+      "description": "alibris.com coupon",
+      "type": "fixed",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/alibris.com",
+      "addedAt": "2026-12-17T12:18:40.400Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T12:18:40.400Z"
+    },
+    {
+      "code": "YOURFIVE",
+      "description": "alibris.com coupon",
+      "type": "fixed",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/alibris.com",
+      "addedAt": "2026-12-17T12:18:40.400Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T12:18:40.400Z"
+    },
+    {
+      "code": "EO10FNF6HG",
+      "description": "alibris.com coupon",
+      "type": "fixed",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/alibris.com",
+      "addedAt": "2026-12-17T12:18:40.400Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-17T12:18:40.400Z"
     }
   ]
 }

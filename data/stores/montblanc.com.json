@@ -19,15 +19,15 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/montblanc.com",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-16T20:06:53.260Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T20:06:53.260Z",
+      "listedAt": "2026-12-17T12:18:40.400Z",
       "verified": true,
-      "lastWorkedAt": "2026-12-09T08:28:52.316Z"
+      "lastWorkedAt": "2026-12-17T00:00:00Z"
     },
     {
       "code": "MONTBLANCGIFT24",
@@ -50,7 +50,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-09-14T00:00:00Z",
-      "listedAt": "2026-12-05T15:03:02.714Z"
+      "listedAt": null
     },
     {
       "code": "HYAKUWTCH26",
@@ -71,7 +71,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-05T15:03:02.714Z"
+      "listedAt": null
     },
     {
       "code": "TIKTOK33",
@@ -92,7 +92,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-05T15:03:02.714Z"
+      "listedAt": null
     },
     {
       "code": "MTBGIFT26",
@@ -242,7 +242,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-05T15:03:02.714Z"
+      "listedAt": null
     },
     {
       "code": "NEW15",
@@ -280,7 +280,7 @@
       ],
       "url": "https://www.coupert.com/store/montblanc.com",
       "addedAt": "2026-12-02T00:35:44.303Z",
-      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -288,7 +288,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-03T00:00:00Z",
-      "listedAt": "2026-12-05T15:03:02.714Z"
+      "listedAt": "2026-12-17T12:18:40.400Z"
     },
     {
       "code": "MONTBLANC20",
@@ -303,7 +303,7 @@
       ],
       "url": "https://www.coupert.com/store/montblanc.com",
       "addedAt": "2026-12-02T00:35:44.303Z",
-      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -311,7 +311,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-06T00:00:00Z",
-      "listedAt": "2026-12-05T15:03:02.714Z"
+      "listedAt": "2026-12-17T12:18:40.400Z"
     },
     {
       "code": "APP10",
@@ -326,13 +326,15 @@
       ],
       "url": "https://www.coupert.com/store/montblanc.com",
       "addedAt": "2026-12-05T15:03:02.714Z",
-      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-05T15:03:02.714Z"
+      "listedAt": "2026-12-17T12:18:40.400Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-16T00:00:00Z"
     },
     {
       "code": "FRAGRANCESMB",
@@ -344,17 +346,66 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "caramel"
+        "caramel",
+        "coupert"
       ],
       "url": "https://www.wethrift.com/codes/montblanc.com",
       "addedAt": "2026-12-08T21:57:46.037Z",
-      "lastSeen": "2026-12-16T20:06:53.260Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T20:06:53.260Z"
+      "listedAt": "2026-12-17T12:18:40.400Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "code": "MONTBLANCUS",
+      "description": "Enjoy 5% Discount Using Promo Code",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/montblanc.com",
+      "addedAt": "2026-12-17T12:18:40.400Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-17T00:00:00Z",
+      "listedAt": "2026-12-17T12:18:40.400Z"
+    },
+    {
+      "code": "TRAVEL",
+      "description": "Special Montblanc Coupon - Save More Today",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/montblanc.com",
+      "addedAt": "2026-12-17T12:18:40.400Z",
+      "lastSeen": "2026-12-17T12:18:40.400Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-02T00:00:00Z",
+      "listedAt": "2026-12-17T12:18:40.400Z"
     }
   ]
 }
