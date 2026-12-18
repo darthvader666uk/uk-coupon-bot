@@ -12,17 +12,39 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/browns-restaurants.co.uk",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-18T16:19:01.011Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-18T16:19:01.011Z"
+    },
+    {
+      "code": "CHAPELDOWN",
+      "description": "Get a free bottle of Chapel Down Brut at Browns Restaurants when 6 or more people dine, using code CHAPELDOWN.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/browns-restaurants.co.uk",
+      "addedAt": "2026-12-18T16:19:01.011Z",
+      "lastSeen": "2026-12-18T16:19:01.011Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T16:19:01.011Z"
     }
   ]
 }

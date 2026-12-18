@@ -33,17 +33,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/braunhousehold.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-18T16:19:01.011Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-18T16:19:01.011Z"
     },
     {
       "code": "GIFT25",
@@ -170,6 +171,132 @@
         "lastTested": null
       },
       "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "LESSWASTE25",
+      "description": "25% off",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/braunhousehold.com",
+      "addedAt": "2026-12-18T16:19:01.011Z",
+      "lastSeen": "2026-12-18T16:19:01.011Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T16:19:01.011Z"
+    },
+    {
+      "code": "BLEND25",
+      "description": "25% off",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/braunhousehold.com",
+      "addedAt": "2026-12-18T16:19:01.011Z",
+      "lastSeen": "2026-12-18T16:19:01.011Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T16:19:01.011Z"
+    },
+    {
+      "code": "BRAUN4YOU",
+      "description": "20% off",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/braunhousehold.com",
+      "addedAt": "2026-12-18T16:19:01.011Z",
+      "lastSeen": "2026-12-18T16:19:01.011Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T16:19:01.011Z"
+    },
+    {
+      "code": "TEADAY",
+      "description": "20% off",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/braunhousehold.com",
+      "addedAt": "2026-12-18T16:19:01.011Z",
+      "lastSeen": "2026-12-18T16:19:01.011Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T16:19:01.011Z"
+    },
+    {
+      "code": "MIA25",
+      "description": "25% off entire kitchen range",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/braunhousehold.com",
+      "addedAt": "2026-12-18T16:19:01.011Z",
+      "lastSeen": "2026-12-18T16:19:01.011Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T16:19:01.011Z"
+    },
+    {
+      "code": "DIONNE10",
+      "description": "Save 10% on your order at Braun Household with code DIONNE10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/braunhousehold.com",
+      "addedAt": "2026-12-18T16:19:01.011Z",
+      "lastSeen": "2026-12-18T16:19:01.011Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T16:19:01.011Z"
     }
   ]
 }

@@ -12,17 +12,18 @@
       "expiry": "2027-01-25T23:59:59.000Z",
       "source": "codes-co-uk",
       "sources": [
-        "codes-co-uk"
+        "codes-co-uk",
+        "wethrift"
       ],
       "url": "https://www.codes.co.uk/bordelle",
       "addedAt": "2026-12-18T12:04:15.403Z",
-      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-18T16:19:01.011Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-18T12:04:15.403Z"
+      "listedAt": "2026-12-18T16:19:01.011Z"
     },
     {
       "code": "BF20",
@@ -54,11 +55,12 @@
       "expiry": "2031-09-15T23:59:59.000Z",
       "source": "codes-co-uk",
       "sources": [
-        "codes-co-uk"
+        "codes-co-uk",
+        "wethrift"
       ],
       "url": "https://www.codes.co.uk/bordelle",
       "addedAt": "2026-12-18T12:04:15.403Z",
-      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-18T16:19:01.011Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -66,7 +68,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-15T13:20:40Z",
-      "listedAt": "2026-12-18T12:04:15.403Z"
+      "listedAt": "2026-12-18T16:19:01.011Z"
     },
     {
       "code": "LL-G6Z2M7UU",
@@ -109,6 +111,111 @@
         "lastTested": null
       },
       "listedAt": "2026-12-18T12:04:15.403Z"
+    },
+    {
+      "code": "FREESHIP",
+      "description": "Get free shipping at Bordelle with code Freeship.",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bordelle.co.uk",
+      "addedAt": "2026-12-18T16:19:01.011Z",
+      "lastSeen": "2026-12-18T16:19:01.011Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T16:19:01.011Z"
+    },
+    {
+      "code": "WINTER40",
+      "description": "Save 40% on best selling styles at Bordelle with code WINTER40.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bordelle.co.uk",
+      "addedAt": "2026-12-18T16:19:01.011Z",
+      "lastSeen": "2026-12-18T16:19:01.011Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T16:19:01.011Z"
+    },
+    {
+      "code": "EXTRA20",
+      "description": "Get an extra 20% off at Bordelle with code EXTRA20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bordelle.co.uk",
+      "addedAt": "2026-12-18T16:19:01.011Z",
+      "lastSeen": "2026-12-18T16:19:01.011Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T16:19:01.011Z"
+    },
+    {
+      "code": "TREAT15",
+      "description": "Take 15% off site-wide at Bordelle with code TREAT15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bordelle.co.uk",
+      "addedAt": "2026-12-18T16:19:01.011Z",
+      "lastSeen": "2026-12-18T16:19:01.011Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T16:19:01.011Z"
+    },
+    {
+      "code": "SHELLYEAH",
+      "description": "25% off Siren And Melusina",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/bordelle.co.uk",
+      "addedAt": "2026-12-18T16:19:01.011Z",
+      "lastSeen": "2026-12-18T16:19:01.011Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T16:19:01.011Z"
     }
   ]
 }
