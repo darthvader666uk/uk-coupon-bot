@@ -81,11 +81,12 @@
       "expiry": "2026-11-12T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "codes-co-uk"
       ],
       "url": "https://www.hotukdeals.com/vouchers/britishcondoms.com",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-12-11T22:46:29.478Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -93,7 +94,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-28T08:16:33.865Z",
-      "listedAt": null
+      "listedAt": "2026-12-18T12:04:15.403Z"
     },
     {
       "code": "9MYU9RMS",
@@ -191,17 +192,20 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.wethrift.com/codes/britishcondoms.uk",
       "addedAt": "2026-12-12T03:11:13.596Z",
-      "lastSeen": "2026-12-16T04:56:20.204Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T04:56:20.204Z"
+      "listedAt": "2026-12-18T12:04:15.403Z",
+      "verified": true,
+      "lastWorkedAt": "2025-11-06T08:43:19.739254Z"
     },
     {
       "code": "99RHKRSX",
@@ -687,6 +691,50 @@
         "lastTested": null
       },
       "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "EMAIL10",
+      "description": "10% Off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/british-condoms",
+      "addedAt": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2023-04-17T08:05:18.320000Z",
+      "listedAt": "2026-12-18T12:04:15.403Z"
+    },
+    {
+      "code": "WELCOME10",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/british-condoms",
+      "addedAt": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T12:04:15.403Z"
     }
   ]
 }

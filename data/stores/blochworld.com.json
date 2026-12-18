@@ -54,17 +54,20 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.wethrift.com/codes/blochworld.com",
       "addedAt": "2026-12-17T16:27:41.905Z",
-      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T16:27:41.905Z"
+      "listedAt": "2026-12-18T12:04:15.403Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-15T14:15:40Z"
     },
     {
       "code": "ETH10",
@@ -86,6 +89,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "DISC15",
+      "description": "Save 15% on Your Order",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": "2031-05-13T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/bloch",
+      "addedAt": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T12:04:15.403Z"
     }
   ]
 }

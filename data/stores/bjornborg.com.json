@@ -181,17 +181,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.wethrift.com/codes/bjornborg.com",
       "addedAt": "2026-12-17T16:27:41.905Z",
-      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T16:27:41.905Z"
+      "listedAt": "2026-12-18T12:04:15.403Z"
     },
     {
       "code": "KAJA20",
@@ -255,6 +256,73 @@
         "lastTested": null
       },
       "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "COMEBACK25",
+      "description": "25% off",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/bjorn-borg",
+      "addedAt": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T12:04:15.403Z"
+    },
+    {
+      "code": "BERDIKE20",
+      "description": "20% Off",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/bjorn-borg",
+      "addedAt": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2025-02-19T19:28:10Z",
+      "listedAt": "2026-12-18T12:04:15.403Z"
+    },
+    {
+      "code": "FSFACC7",
+      "description": "Free Shipping",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/bjorn-borg",
+      "addedAt": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2025-02-03T02:35:35.797000Z",
+      "listedAt": "2026-12-18T12:04:15.403Z"
     }
   ]
 }

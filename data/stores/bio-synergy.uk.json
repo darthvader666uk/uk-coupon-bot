@@ -164,20 +164,21 @@
       "type": "percentage",
       "value": 10,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.wethrift.com/codes/bio-synergy.uk",
       "addedAt": "2026-12-17T16:27:41.905Z",
-      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T16:27:41.905Z"
+      "listedAt": "2026-12-18T12:04:15.403Z"
     },
     {
       "code": "FIRST10",
@@ -209,17 +210,20 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.wethrift.com/codes/bio-synergy.uk",
       "addedAt": "2026-12-17T16:27:41.905Z",
-      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T16:27:41.905Z"
+      "listedAt": "2026-12-18T12:04:15.403Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-15T13:22:18Z"
     },
     {
       "code": "ENGLAND",

@@ -13,17 +13,20 @@
       "source": "latestdeals",
       "sources": [
         "latestdeals",
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/bonsoiroflondon.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T16:27:41.905Z"
+      "listedAt": "2026-12-18T12:04:15.403Z",
+      "verified": true,
+      "lastWorkedAt": "2022-11-02T00:37:24.260000Z"
     },
     {
       "code": "PAULINEBELANDRES",
@@ -130,6 +133,29 @@
         "lastTested": null
       },
       "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "LOUNGE",
+      "description": "10% Off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/bonsoir-of-london",
+      "addedAt": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2023-07-06T08:03:53.957000Z",
+      "listedAt": "2026-12-18T12:04:15.403Z"
     }
   ]
 }

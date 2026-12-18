@@ -276,18 +276,19 @@
       "expiry": null,
       "source": "knoji",
       "sources": [
-        "knoji"
+        "knoji",
+        "caramel"
       ],
       "url": "https://geox.knoji.com/",
       "addedAt": "2026-10-25T10:33:12.100Z",
-      "lastSeen": "2026-11-23T16:49:22.916Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-23T16:49:22.916Z"
+      "listedAt": "2026-12-18T12:04:15.403Z"
     },
     {
       "code": "EXTRA10%",
@@ -302,13 +303,13 @@
       ],
       "url": "https://grabcaramel.com/coupons/geox.com",
       "addedAt": "2026-11-05T13:48:53.775Z",
-      "lastSeen": "2026-12-17T12:18:40.400Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T12:18:40.400Z"
+      "listedAt": "2026-12-18T12:04:15.403Z"
     },
     {
       "code": "FALL20",
@@ -485,6 +486,90 @@
       },
       "verified": false,
       "listedAt": "2026-11-23T16:49:22.916Z"
+    },
+    {
+      "code": "WELCOME10",
+      "description": "Save £10 off on Your First order",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/geox.com",
+      "addedAt": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T12:04:15.403Z"
+    },
+    {
+      "code": "30SPECIAL",
+      "description": "Get another 30% off on Men's and Women's clothing if you order men's shoes and use the promo code today.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/geox.com",
+      "addedAt": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T12:04:15.403Z"
+    },
+    {
+      "code": "BDAY23USA",
+      "description": "Apply this coupon code during checkout to get a 20% discount on all your orders.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/geox.com",
+      "addedAt": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T12:04:15.403Z"
+    },
+    {
+      "code": "SPRING18",
+      "description": "Save 10% off on the newest collections for the entire family when you apply the promo code. Limited-time offer.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/geox.com",
+      "addedAt": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T12:04:15.403Z"
     }
   ]
 }

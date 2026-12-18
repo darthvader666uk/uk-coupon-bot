@@ -95,20 +95,21 @@
       "type": "fixed",
       "value": 70,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "codes-co-uk"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/bluecrestwellness.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-18T12:04:15.403Z"
     },
     {
       "code": "NL2410",
@@ -137,20 +138,21 @@
       "type": "percentage",
       "value": 10,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.wethrift.com/codes/bluecrestwellness.com",
       "addedAt": "2026-12-17T16:27:41.905Z",
-      "lastSeen": "2026-12-17T16:27:41.905Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T16:27:41.905Z"
+      "listedAt": "2026-12-18T12:04:15.403Z"
     },
     {
       "code": "BLUE15",
@@ -235,6 +237,29 @@
         "lastTested": null
       },
       "listedAt": "2026-12-17T16:27:41.905Z"
+    },
+    {
+      "code": "BC12",
+      "description": "12% off Exclusive Code",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/bluecrest-wellness",
+      "addedAt": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-01T18:32:56.991522Z",
+      "listedAt": "2026-12-18T12:04:15.403Z"
     }
   ]
 }
