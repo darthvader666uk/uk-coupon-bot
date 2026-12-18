@@ -1,0 +1,28 @@
+{
+  "domain": "eurekadirect.co.uk",
+  "name": "Eureka",
+  "category": "general",
+  "codes": [
+    {
+      "code": "WELCOMEEK10",
+      "description": "Save 10% off Purchase",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/eurekadirect.co.uk",
+      "addedAt": "2026-12-18T15:03:18.210Z",
+      "lastSeen": "2026-12-18T15:03:18.210Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T15:03:18.210Z"
+    }
+  ]
+}

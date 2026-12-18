@@ -1,0 +1,49 @@
+{
+  "domain": "farmfoods.co.uk",
+  "name": "Farmfoods",
+  "category": "general",
+  "codes": [
+    {
+      "code": "DIRECTFROMLINK",
+      "description": "Farmfoods Vouchers £2.50 off £25 Spend / £5 off £50 Spend / £10 off £100 Spend",
+      "type": "fixed",
+      "value": 2.5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/farmfoods.co.uk",
+      "addedAt": "2026-12-18T15:03:18.210Z",
+      "lastSeen": "2026-12-18T15:03:18.210Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T15:03:18.210Z"
+    },
+    {
+      "code": "SIGN-UP-TO-NEWSLETTER",
+      "description": "Farmfoods Discount Codes: Get up to £5 off (Read Post)",
+      "type": "fixed",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/farmfoods.co.uk",
+      "addedAt": "2026-12-18T15:03:18.210Z",
+      "lastSeen": "2026-12-18T15:03:18.210Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T15:03:18.210Z"
+    }
+  ]
+}

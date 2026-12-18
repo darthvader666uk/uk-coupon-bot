@@ -12,17 +12,18 @@
       "expiry": "2026-11-27T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/farrar-tanner.co.uk",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-11-26T15:57:54.561Z",
+      "lastSeen": "2026-12-18T15:03:18.210Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-18T15:03:18.210Z"
     },
     {
       "code": "WELCOMEBACK20",
@@ -77,17 +78,18 @@
       "sources": [
         "coupert",
         "hukd",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://uk.coupert.com/promo-code/farrar-tanner",
       "addedAt": "2026-11-28T16:42:27.397Z",
-      "lastSeen": "2026-12-11T03:15:43.552Z",
+      "lastSeen": "2026-12-18T15:03:18.210Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-11T03:15:43.552Z",
+      "listedAt": "2026-12-18T15:03:18.210Z",
       "verified": true,
       "lastWorkedAt": "2026-11-28T12:22:12.635Z"
     },
@@ -111,6 +113,27 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "20RW",
+      "description": "Save 20% off Robert Welch Collection",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/farrar-tanner.co.uk",
+      "addedAt": "2026-12-18T15:03:18.210Z",
+      "lastSeen": "2026-12-18T15:03:18.210Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T15:03:18.210Z"
     }
   ]
 }

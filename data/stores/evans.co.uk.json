@@ -172,19 +172,20 @@
       "expiry": "2026-11-18T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/evans.co.uk",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-11-18T14:58:03.521Z",
+      "lastSeen": "2026-12-18T15:03:18.210Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-11-05T02:53:54.229Z",
-      "listedAt": null
+      "lastWorkedAt": "2026-11-06T23:16:16.210Z",
+      "listedAt": "2026-12-18T15:03:18.210Z"
     },
     {
       "code": "GETSTARTED15",
@@ -391,19 +392,20 @@
       "expiry": "2026-11-30T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/evans.co.uk",
       "addedAt": "2026-11-20T14:44:37.428Z",
-      "lastSeen": "2026-11-30T17:43:12.233Z",
+      "lastSeen": "2026-12-18T15:03:18.210Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-11-20T13:34:34.039Z",
-      "listedAt": null
+      "lastWorkedAt": "2026-11-21T07:30:21.580Z",
+      "listedAt": "2026-12-18T15:03:18.210Z"
     },
     {
       "code": "EVAPP5",
@@ -416,11 +418,12 @@
       "sources": [
         "hukd",
         "knoji",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/evans.co.uk",
       "addedAt": "2026-11-24T16:33:07.720Z",
-      "lastSeen": "2026-12-11T03:15:43.552Z",
+      "lastSeen": "2026-12-18T15:03:18.210Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -428,7 +431,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-24T12:54:30.081Z",
-      "listedAt": "2026-12-11T03:15:43.552Z"
+      "listedAt": "2026-12-18T15:03:18.210Z"
     },
     {
       "code": "JESSI30",
@@ -483,11 +486,12 @@
       "expiry": "2026-12-21T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/evans.co.uk",
       "addedAt": "2026-12-08T17:30:03.340Z",
-      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-18T15:03:18.210Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -495,7 +499,28 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-07T08:34:40.789Z",
-      "listedAt": "2026-12-18T12:04:15.403Z"
+      "listedAt": "2026-12-18T15:03:18.210Z"
+    },
+    {
+      "code": "SHIP50",
+      "description": "Free Delivery on £50+ Orders at Evans Clothing",
+      "type": "fixed",
+      "value": 50,
+      "minSpend": 50,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/evans.co.uk",
+      "addedAt": "2026-12-18T15:03:18.210Z",
+      "lastSeen": "2026-12-18T15:03:18.210Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T15:03:18.210Z"
     }
   ]
 }

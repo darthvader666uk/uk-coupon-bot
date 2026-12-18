@@ -54,17 +54,60 @@
       "expiry": null,
       "source": "savoo",
       "sources": [
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.savoo.co.uk/brands/fine-food-specialist-discount-codes",
       "addedAt": "2026-12-12T21:26:42.535Z",
-      "lastSeen": "2026-12-12T21:26:42.535Z",
+      "lastSeen": "2026-12-18T15:03:18.210Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-12T21:26:42.535Z"
+      "listedAt": "2026-12-18T15:03:18.210Z"
+    },
+    {
+      "code": "HELLO5",
+      "description": "5% off Store-Wide at Fine Food Specialist",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/finefoodspecialist.co.uk",
+      "addedAt": "2026-12-18T15:03:18.210Z",
+      "lastSeen": "2026-12-18T15:03:18.210Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T15:03:18.210Z"
+    },
+    {
+      "code": "10FOIEGRAS",
+      "description": "Fine Food Specialist 10% off Foie Gras Discount Code",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/finefoodspecialist.co.uk",
+      "addedAt": "2026-12-18T15:03:18.210Z",
+      "lastSeen": "2026-12-18T15:03:18.210Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-18T15:03:18.210Z"
     }
   ]
 }
