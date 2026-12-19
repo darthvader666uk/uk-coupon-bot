@@ -78,14 +78,15 @@
       "type": "percentage",
       "value": 15,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-03-31T15:59:00.000Z",
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/iscooterglobal.co.uk",
       "addedAt": "2026-12-04T06:44:57.759Z",
-      "lastSeen": "2026-12-04T06:44:57.759Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -93,7 +94,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-04T00:00:00Z",
-      "listedAt": "2026-12-04T06:44:57.759Z"
+      "listedAt": "2026-12-19T14:20:20.578Z"
     },
     {
       "code": "WELCOME20",
@@ -262,20 +263,21 @@
       "type": "percentage",
       "value": 15,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-03-31T15:59:00.000Z",
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/iscooterglobal.co.uk",
       "addedAt": "2026-12-04T06:44:57.759Z",
-      "lastSeen": "2026-12-04T06:44:57.759Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-04T06:44:57.759Z"
+      "listedAt": "2026-12-19T14:20:20.578Z"
     },
     {
       "code": "NY10",
@@ -575,17 +577,18 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/iscooterglobal.co.uk",
       "addedAt": "2026-12-04T06:44:57.759Z",
-      "lastSeen": "2026-12-04T06:44:57.759Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-04T06:44:57.759Z"
+      "listedAt": "2026-12-19T14:20:20.578Z"
     },
     {
       "code": "NOTT3",
@@ -637,14 +640,15 @@
       "type": "fixed",
       "value": 149.99,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-03-31T15:59:00.000Z",
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/iscooterglobal.co.uk",
       "addedAt": "2026-12-04T06:44:57.759Z",
-      "lastSeen": "2026-12-04T06:44:57.759Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -652,7 +656,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-03T00:00:00Z",
-      "listedAt": "2026-12-04T06:44:57.759Z"
+      "listedAt": "2026-12-19T14:20:20.578Z"
     },
     {
       "code": "MT200",
@@ -970,6 +974,489 @@
         "lastTested": null
       },
       "listedAt": "2026-12-14T01:41:50.738Z"
+    },
+    {
+      "code": "ONLINECODES10%",
+      "description": "Get 10% off at iScooter",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2026-12-31T23:59:00.000Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "ISCOOTER15",
+      "description": "4% off Sitewide at iScooter",
+      "type": "percentage",
+      "value": 4,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "10%W9AIR",
+      "description": "Extra 10% off W9Air Orders at iScooter",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2027-06-29T22:59:00.000Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "10%M50",
+      "description": "Extra 10% off Orders at iScooter",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2027-06-29T22:59:00.000Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "10%EB1S",
+      "description": "Extra 10% off EB1S Orders at iScooter",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2027-06-29T22:59:00.000Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "10%IX7PRO",
+      "description": "Extra 10% off iX7 Pro Orders at iScooter",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2027-06-29T22:59:00.000Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "OFFROAD30",
+      "description": "Save £30 on Electric Scooters",
+      "type": "fixed",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "IX5SC30",
+      "description": "Get the Iscooter Ix5 off Road Electric Scooter with iScooter Discount Code",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "DX100",
+      "description": "£499.99 Moped-Style Commuter with Seat and Cargo Basket at iScooter",
+      "type": "fixed",
+      "value": 499.99,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "IX4SC30",
+      "description": "Get the iScooter Ix4 off Road Electric Scooter with iScooter Promo Code",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "12%IF1",
+      "description": "Extra 12% off iF1 Purchases at iScooter",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": "2027-01-31T07:12:00.000Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "12%IX4",
+      "description": "12% off Qualifying Items at iScooter",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": "2027-01-31T07:21:00.000Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "12%IX5",
+      "description": "Extra 12% off iX5S Orders at iScooter",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": "2027-01-31T07:24:00.000Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "I10PLUS15%",
+      "description": "Extra 15% off i10Plus at iScooter",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": "2026-12-31T15:59:00.000Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "F7ULTRA15%",
+      "description": "15% off F7Ultra Orders at iScooter",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": "2027-03-31T15:59:00.000Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "15%DX5",
+      "description": "15% off DX5 Series Purchases at iScooter",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": "2027-03-31T15:59:00.000Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "15%X11",
+      "description": "15% off X11 Purchases at iScooter",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": "2027-03-31T15:59:00.000Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "15%EB1S",
+      "description": "15% off Orders at iScooter",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": "2027-03-31T15:59:00.000Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "NEWFLASH",
+      "description": "5% off Sitewide at iScooter",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "NEW10",
+      "description": "Save £10 off Scooters and Bikes",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "ISCOOTER5",
+      "description": "Enjoy Extra 5% off Sitewide with the iScooter Voucher Code and Free Shipping",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "NEW15",
+      "description": "Enjoy 15% off with an iScooter Coupon in the UK!",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "LD10%",
+      "description": "iScooter Exclusive Extra 10% Off EVERYTHING Inc Up To 50% Sale With Code LD10%",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/iscooterglobal.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
     }
   ]
 }

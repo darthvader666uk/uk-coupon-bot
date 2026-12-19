@@ -624,19 +624,20 @@
       "sources": [
         "wethrift",
         "hukd",
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/jdsports.co.uk",
       "addedAt": "2026-10-31T20:01:33.278Z",
-      "lastSeen": "2026-12-15T04:21:29.986Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-11-19T14:13:08.674Z",
-      "listedAt": "2026-12-15T04:21:29.986Z"
+      "lastWorkedAt": "2026-11-26T22:04:03.472Z",
+      "listedAt": "2026-12-19T14:20:20.578Z"
     },
     {
       "code": "JD7654872W",
@@ -865,17 +866,18 @@
         "caramel",
         "coupert",
         "hukd",
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/jdsports.co.uk",
       "addedAt": "2026-10-31T20:01:33.278Z",
-      "lastSeen": "2026-12-19T11:26:01.758Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-19T11:26:01.758Z",
+      "listedAt": "2026-12-19T14:20:20.578Z",
       "verified": true,
       "lastWorkedAt": "2026-12-14T05:07:17.180Z"
     },
@@ -934,11 +936,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/jdsports.co.uk",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -946,7 +949,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-08T16:50:36.597Z",
-      "listedAt": "2026-12-18T12:04:15.403Z"
+      "listedAt": "2026-12-19T14:20:20.578Z"
     },
     {
       "code": "ROUND2",
@@ -958,11 +961,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/jdsports.co.uk",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -970,7 +974,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-15T14:17:06.023Z",
-      "listedAt": "2026-12-18T12:04:15.403Z"
+      "listedAt": "2026-12-19T14:20:20.578Z"
     },
     {
       "code": "BLC348267058",
@@ -1199,17 +1203,18 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://uk.coupert.com/promo-code/jd-sports",
       "addedAt": "2026-11-20T16:43:24.561Z",
-      "lastSeen": "2026-11-25T07:01:30.838Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-19T14:20:20.578Z"
     },
     {
       "code": "GET15",
@@ -1514,6 +1519,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-19T11:26:01.758Z"
+    },
+    {
+      "code": "CLEARPAY15",
+      "description": "£15 off Orders over £75 with Clearpay",
+      "type": "fixed",
+      "value": 15,
+      "minSpend": 75,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/jdsports.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
     }
   ]
 }

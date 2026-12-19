@@ -994,17 +994,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/katespade.co.uk",
       "addedAt": "2026-10-31T20:01:33.278Z",
-      "lastSeen": "2026-11-27T19:31:51.605Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-27T19:31:51.605Z"
+      "listedAt": "2026-12-19T14:20:20.578Z"
     },
     {
       "code": "ELISE10",
@@ -1101,17 +1102,18 @@
       "source": "caramel",
       "sources": [
         "caramel",
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://grabcaramel.com/coupons/katespade.co.uk",
       "addedAt": "2026-11-11T13:17:03.137Z",
-      "lastSeen": "2026-12-19T11:26:01.758Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-19T11:26:01.758Z",
+      "listedAt": "2026-12-19T14:20:20.578Z",
       "verified": true,
       "lastWorkedAt": "2026-11-13T03:18:54.849Z"
     },
@@ -1188,17 +1190,18 @@
       "source": "caramel",
       "sources": [
         "caramel",
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://grabcaramel.com/coupons/katespade.co.uk",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-19T11:26:01.758Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-19T11:26:01.758Z",
+      "listedAt": "2026-12-19T14:20:20.578Z",
       "verified": true,
       "lastWorkedAt": "2026-12-03T15:51:17.012Z"
     },
@@ -1233,17 +1236,18 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/katespade.co.uk",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-19T11:26:01.758Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-19T11:26:01.758Z",
+      "listedAt": "2026-12-19T14:20:20.578Z",
       "verified": true,
       "lastWorkedAt": "2026-12-03T17:34:56.684Z"
     },
@@ -1675,11 +1679,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/katespade.co.uk",
       "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-12-19T11:26:01.758Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -1687,7 +1692,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-24T11:41:09.980Z",
-      "listedAt": "2026-12-19T11:26:01.758Z"
+      "listedAt": "2026-12-19T14:20:20.578Z"
     },
     {
       "code": "MYYEAR",
@@ -1709,6 +1714,90 @@
         "lastTested": null
       },
       "listedAt": "2026-12-19T11:26:01.758Z"
+    },
+    {
+      "code": "BLINK25",
+      "description": "Up to 50% off plus an Extra 25% off Orders",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/katespade.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "TINSEL20",
+      "description": "20% off All Outlet Items at Kate Spade",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/katespade.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "XXTESTXX",
+      "description": "Extra £20 off Orders at Kate Spade",
+      "type": "fixed",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/katespade.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
+    },
+    {
+      "code": "15FORYOU",
+      "description": "Up to 70% Off, plus an Extra 20% off Select Items at Kate Spade",
+      "type": "percentage",
+      "value": 70,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/katespade.co.uk",
+      "addedAt": "2026-12-19T14:20:20.578Z",
+      "lastSeen": "2026-12-19T14:20:20.578Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T14:20:20.578Z"
     }
   ]
 }
