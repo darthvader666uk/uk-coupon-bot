@@ -9,20 +9,21 @@
       "type": "fixed",
       "value": 150,
       "minSpend": 150,
-      "expiry": null,
+      "expiry": "2027-12-31T23:59:59.000Z",
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "codes-co-uk"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/apatchy.co.uk",
       "addedAt": "2026-12-16T15:55:57.827Z",
-      "lastSeen": "2026-12-16T19:04:54.395Z",
+      "lastSeen": "2026-12-19T11:26:01.758Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T19:04:54.395Z"
+      "listedAt": "2026-12-19T11:26:01.758Z"
     },
     {
       "code": "FREEKEYRING",
@@ -30,20 +31,21 @@
       "type": "fixed",
       "value": 85,
       "minSpend": 85,
-      "expiry": null,
+      "expiry": "2027-12-31T23:59:59.000Z",
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "codes-co-uk"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/apatchy.co.uk",
       "addedAt": "2026-12-16T15:55:57.827Z",
-      "lastSeen": "2026-12-16T19:04:54.395Z",
+      "lastSeen": "2026-12-19T11:26:01.758Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T19:04:54.395Z"
+      "listedAt": "2026-12-19T11:26:01.758Z"
     },
     {
       "code": "YASMIN10",
@@ -65,6 +67,69 @@
         "lastTested": null
       },
       "listedAt": "2026-12-16T19:04:54.395Z"
+    },
+    {
+      "code": "USA25",
+      "description": "Save 25% Sitewide",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/apatchy",
+      "addedAt": "2026-12-19T11:26:01.758Z",
+      "lastSeen": "2026-12-19T11:26:01.758Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T11:26:01.758Z"
+    },
+    {
+      "code": "NEW10",
+      "description": "Save 10% on Orders",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/apatchy",
+      "addedAt": "2026-12-19T11:26:01.758Z",
+      "lastSeen": "2026-12-19T11:26:01.758Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T11:26:01.758Z"
+    },
+    {
+      "code": "ENJOY10",
+      "description": "Save 10% Sitewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2027-12-31T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/apatchy",
+      "addedAt": "2026-12-19T11:26:01.758Z",
+      "lastSeen": "2026-12-19T11:26:01.758Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T11:26:01.758Z"
     }
   ]
 }

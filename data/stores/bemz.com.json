@@ -74,21 +74,22 @@
       "type": "percentage",
       "value": 7,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-01-01T23:59:59.000Z",
       "source": "latestdeals",
       "sources": [
         "latestdeals",
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/bemz.com",
       "addedAt": "2026-12-16T15:55:57.827Z",
-      "lastSeen": "2026-12-18T16:19:01.011Z",
+      "lastSeen": "2026-12-19T11:26:01.758Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-18T16:19:01.011Z"
+      "listedAt": "2026-12-19T11:26:01.758Z"
     },
     {
       "code": "DRGKLM15",
@@ -243,20 +244,21 @@
       "type": "percentage",
       "value": 7,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.wethrift.com/codes/bemz.com",
       "addedAt": "2026-12-17T16:27:41.905Z",
-      "lastSeen": "2026-12-18T16:19:01.011Z",
+      "lastSeen": "2026-12-19T11:26:01.758Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-18T16:19:01.011Z"
+      "listedAt": "2026-12-19T11:26:01.758Z"
     },
     {
       "code": "HPRW24SE",
@@ -299,6 +301,71 @@
         "lastTested": null
       },
       "listedAt": "2026-12-18T16:19:01.011Z"
+    },
+    {
+      "code": "J8B4N0H5P",
+      "description": "Save 10% on All Purchases",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/bemz",
+      "addedAt": "2026-12-19T11:26:01.758Z",
+      "lastSeen": "2026-12-19T11:26:01.758Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-05-10T13:11:00Z",
+      "listedAt": "2026-12-19T11:26:01.758Z"
+    },
+    {
+      "code": "FRWQCHK",
+      "description": "7% Off Bemz Items Voucher Code",
+      "type": "percentage",
+      "value": 7,
+      "minSpend": null,
+      "expiry": "2027-01-01T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/bemz",
+      "addedAt": "2026-12-19T11:26:01.758Z",
+      "lastSeen": "2026-12-19T11:26:01.758Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T11:26:01.758Z"
+    },
+    {
+      "code": "PDVWSKIF",
+      "description": "Enjoy 7% Off Bemz Items!",
+      "type": "percentage",
+      "value": 7,
+      "minSpend": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/bemz",
+      "addedAt": "2026-12-19T11:26:01.758Z",
+      "lastSeen": "2026-12-19T11:26:01.758Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T11:26:01.758Z"
     }
   ]
 }

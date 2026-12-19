@@ -58,18 +58,19 @@
       "expiry": null,
       "source": "knoji",
       "sources": [
-        "knoji"
+        "knoji",
+        "savoo"
       ],
       "url": "https://evertondirect.knoji.com/",
       "addedAt": "2026-09-22T10:37:19.445Z",
-      "lastSeen": "2026-11-20T14:44:37.428Z",
+      "lastSeen": "2026-12-19T11:26:01.758Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-20T14:44:37.428Z"
+      "listedAt": "2026-12-19T11:26:01.758Z"
     },
     {
       "code": "EVEWELCOME",
@@ -556,6 +557,27 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "BFREWIND",
+      "description": "Up to 60% off Black Friday Rewind at Everton Direct",
+      "type": "percentage",
+      "value": 60,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/everton-direct-discount-codes",
+      "addedAt": "2026-12-19T11:26:01.758Z",
+      "lastSeen": "2026-12-19T11:26:01.758Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T11:26:01.758Z"
     }
   ]
 }
