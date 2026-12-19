@@ -33,17 +33,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/chintiandparker.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-19T15:31:56.884Z"
     },
     {
       "code": "BDAY15",
@@ -75,17 +76,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/chintiandparker.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-19T15:31:56.884Z"
     },
     {
       "code": "EARLYBIRD",
@@ -117,17 +119,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/chintiandparker.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-19T15:31:56.884Z"
     },
     {
       "code": "CIARA25",
@@ -151,6 +154,132 @@
       "verified": true,
       "lastWorkedAt": "2024-02-19T01:32:15.550000Z",
       "listedAt": "2026-12-17T12:18:40.400Z"
+    },
+    {
+      "code": "SNOOPY15",
+      "description": "Save 15% on the Snoopy sale at Chinti & Parker with code SNOOPY15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/chintiandparker.com",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "CPFRIENDS25",
+      "description": "Save 25% on your order at Chinti & Parker with code CPFRIENDS25.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/chintiandparker.com",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "AWSPECIAL25",
+      "description": "Get 25% off select items at Chinti & Parker with code AWSPECIAL25.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/chintiandparker.com",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "CASHMERE15",
+      "description": "Save 15% on cashmere at Chinti & Parker with code CASHMERE15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/chintiandparker.com",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "XMAS25",
+      "description": "Save £25 on your order at Chinti and Parker with code XMAS25.",
+      "type": "fixed",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/chintiandparker.com",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "BF10",
+      "description": "Enjoy an extra 10% off at chintiandparker with code BF10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/chintiandparker.com",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
     }
   ]
 }

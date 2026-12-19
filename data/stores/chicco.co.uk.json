@@ -13,17 +13,18 @@
       "source": "latestdeals",
       "sources": [
         "latestdeals",
-        "codes-co-uk"
+        "codes-co-uk",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/chicco.co.uk",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T12:18:40.400Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T12:18:40.400Z",
+      "listedAt": "2026-12-19T15:31:56.884Z",
       "verified": true,
       "lastWorkedAt": "2026-12-13T18:23:00Z"
     },
@@ -122,17 +123,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/chicco.co.uk",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-19T15:31:56.884Z"
     },
     {
       "code": "PINKBEAR",
@@ -240,6 +242,27 @@
       "verified": true,
       "lastWorkedAt": "2026-06-26T21:53:00Z",
       "listedAt": "2026-12-17T12:18:40.400Z"
+    },
+    {
+      "code": "AMBER15",
+      "description": "15% off",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/chicco.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
     }
   ]
 }

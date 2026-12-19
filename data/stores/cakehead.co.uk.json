@@ -12,11 +12,12 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/cakehead.co.uk",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -24,7 +25,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-19T19:17:51.346Z",
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-19T15:31:56.884Z"
     },
     {
       "code": "SPOOKY10",
@@ -46,6 +47,111 @@
         "lastTested": null
       },
       "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "CAKEHEAD10",
+      "description": "Save 10% on your order at Cakehead with code CAKEHEAD10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cakehead.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "JOYFUL2025",
+      "description": "Save 10% on your order at Cakehead with code joyful2025.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cakehead.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "SWEETWEEKEND",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cakehead.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "THINKINGOFYOU",
+      "description": "10% off gift-boxes",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cakehead.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "EARLY10",
+      "description": "10% off everything",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cakehead.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
     }
   ]
 }

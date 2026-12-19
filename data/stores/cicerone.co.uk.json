@@ -75,17 +75,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/cicerone.co.uk",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-19T15:31:56.884Z"
     },
     {
       "code": "FBM20",
@@ -117,17 +118,354 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/cicerone.co.uk",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "RAMBLERS20",
+      "description": "20% off storewide",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cicerone.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "WANDERWOMAN",
+      "description": "15% off Book of the Bothy and all guidebooks",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cicerone.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "VALUE15",
+      "description": "15% off Essential Guidebooks",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cicerone.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "CHALLENGE15",
+      "description": "15% off guidebooks",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cicerone.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "WEEKTREK15",
+      "description": "15% off",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cicerone.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "SCOTLAND15",
+      "description": "15% off",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cicerone.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "ALTERNATIVE15",
+      "description": "15% off selected guidebooks",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cicerone.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "XMAS15",
+      "description": "15% off selected guidebooks and ebooks",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cicerone.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "FEB26",
+      "description": "25% off Cicerone releases",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cicerone.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "OCTOBER25",
+      "description": "25% off selected preorders",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cicerone.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "WALES10",
+      "description": "10% off Wales walking guidebooks",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cicerone.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "PCT15",
+      "description": "15% off Pacific Crest Trail guidebook",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cicerone.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "NORDIC15",
+      "description": "15% off",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cicerone.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "PILGRIM15",
+      "description": "15% off Pilgrim Trails guidebooks and eBooks",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cicerone.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "DDWALKING10",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cicerone.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "SUMMER26",
+      "description": "25% off upcoming guidebooks",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/cicerone.co.uk",
+      "addedAt": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-19T15:31:56.884Z"
     }
   ]
 }
