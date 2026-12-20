@@ -1050,17 +1050,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "couponio"
       ],
       "url": "https://grabcaramel.com/coupons/wingstop.com",
       "addedAt": "2026-12-16T01:57:06.483Z",
-      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-20T14:31:03.189Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-20T11:29:31.180Z"
+      "listedAt": "2026-12-20T14:31:03.189Z"
     },
     {
       "code": "SALE10",
@@ -1103,6 +1104,48 @@
         "lastTested": null
       },
       "listedAt": "2026-12-20T11:29:31.180Z"
+    },
+    {
+      "code": "WINGMILLION",
+      "description": "Get Free Wings On Your Order",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/wingstop.com",
+      "addedAt": "2026-12-20T14:31:03.189Z",
+      "lastSeen": "2026-12-20T14:31:03.189Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T14:31:03.189Z"
+    },
+    {
+      "code": "CODE10",
+      "description": "Wingstop Promo Code: 10% Off Your Order",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/wingstop.com",
+      "addedAt": "2026-12-20T14:31:03.189Z",
+      "lastSeen": "2026-12-20T14:31:03.189Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T14:31:03.189Z"
     }
   ]
 }

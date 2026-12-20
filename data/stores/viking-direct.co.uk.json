@@ -529,17 +529,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "couponio"
       ],
       "url": "https://grabcaramel.com/coupons/viking-direct.co.uk",
       "addedAt": "2026-10-02T11:56:13.373Z",
-      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-20T14:31:03.189Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-20T11:29:31.180Z"
+      "listedAt": "2026-12-20T14:31:03.189Z"
     },
     {
       "code": "VGB-UK15NEW",
@@ -828,11 +829,12 @@
       "expiry": "2026-12-23T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "couponio"
       ],
       "url": "https://www.hotukdeals.com/vouchers/viking-direct.co.uk",
       "addedAt": "2026-12-10T21:40:17.983Z",
-      "lastSeen": "2026-12-19T11:26:01.758Z",
+      "lastSeen": "2026-12-20T14:31:03.189Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -840,7 +842,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-08T10:29:41.319Z",
-      "listedAt": "2026-12-19T11:26:01.758Z"
+      "listedAt": "2026-12-20T14:31:03.189Z"
     },
     {
       "code": "VGB-7RVC3C",
@@ -926,6 +928,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-20T11:29:31.180Z"
+    },
+    {
+      "code": "VGB-SATI2026UK",
+      "description": "Get 10% Off with Viking Direct UK",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/viking-direct.co.uk",
+      "addedAt": "2026-12-20T14:31:03.189Z",
+      "lastSeen": "2026-12-20T14:31:03.189Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T14:31:03.189Z"
     }
   ]
 }

@@ -33,17 +33,18 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "couponio"
       ],
       "url": "https://uk.coupert.com/promo-code/up-running",
       "addedAt": "2026-12-13T23:26:10.920Z",
-      "lastSeen": "2026-12-13T23:26:10.920Z",
+      "lastSeen": "2026-12-20T14:31:03.189Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-13T23:26:10.920Z"
+      "listedAt": "2026-12-20T14:31:03.189Z"
     },
     {
       "code": "EASTSHEEN10",
@@ -107,6 +108,48 @@
         "lastTested": null
       },
       "listedAt": "2026-12-13T23:26:10.920Z"
+    },
+    {
+      "code": "EDINBURGH10",
+      "description": "10% Off (Storewide) at Up & Running",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/upandrunning.co.uk",
+      "addedAt": "2026-12-20T14:31:03.189Z",
+      "lastSeen": "2026-12-20T14:31:03.189Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T14:31:03.189Z"
+    },
+    {
+      "code": "BRISTOL10",
+      "description": "10% Off (Storewide) at Up & Running",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/upandrunning.co.uk",
+      "addedAt": "2026-12-20T14:31:03.189Z",
+      "lastSeen": "2026-12-20T14:31:03.189Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T14:31:03.189Z"
     }
   ]
 }

@@ -274,19 +274,41 @@
       "sources": [
         "codes-co-uk",
         "caramel",
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.codes.co.uk/bluebella",
       "addedAt": "2026-12-18T12:04:15.403Z",
-      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-20T14:31:03.189Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-20T11:29:31.180Z",
+      "listedAt": "2026-12-20T14:31:03.189Z",
       "verified": true,
       "lastWorkedAt": "2026-12-17T06:36:16.721Z"
+    },
+    {
+      "code": "AFUK20",
+      "description": "20% off Orders over £100",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": 100,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/bluebella.com",
+      "addedAt": "2026-12-20T14:31:03.189Z",
+      "lastSeen": "2026-12-20T14:31:03.189Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T14:31:03.189Z"
     }
   ]
 }

@@ -344,6 +344,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-20T11:29:31.180Z"
+    },
+    {
+      "code": "AFVCUK70-2S5XTW",
+      "description": "£5 off Orders Over £70 at Gymshark",
+      "type": "fixed",
+      "value": 5,
+      "minSpend": 70,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/uk.gymshark.com",
+      "addedAt": "2026-12-20T14:31:03.189Z",
+      "lastSeen": "2026-12-20T14:31:03.189Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T14:31:03.189Z"
     }
   ]
 }
