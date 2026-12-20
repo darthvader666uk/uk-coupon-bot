@@ -16,15 +16,15 @@
       ],
       "url": "https://www.coupert.com/store/thedorsetmeatcompany.co.uk",
       "addedAt": "2026-09-17T10:36:32.615Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-11-28T00:00:00Z",
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "lastWorkedAt": "2026-12-20T00:00:00Z",
+      "listedAt": "2026-12-20T11:29:31.180Z"
     },
     {
       "code": "ATLANTA10",
@@ -39,7 +39,7 @@
       ],
       "url": "https://www.coupert.com/store/thedorsetmeatcompany.co.uk",
       "addedAt": "2026-09-17T10:36:32.615Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -47,7 +47,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-28T00:00:00Z",
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-12-20T11:29:31.180Z"
     },
     {
       "code": "MONTY30",
@@ -63,15 +63,15 @@
       ],
       "url": "https://www.coupert.com/store/thedorsetmeatcompany.co.uk",
       "addedAt": "2026-09-17T10:36:32.615Z",
-      "lastSeen": "2026-12-06T18:31:40.368Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-11-27T00:00:00Z",
-      "listedAt": "2026-12-06T18:31:40.368Z"
+      "lastWorkedAt": "2026-12-19T00:00:00Z",
+      "listedAt": "2026-12-20T11:29:31.180Z"
     },
     {
       "code": "DORSET10",
@@ -94,7 +94,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-28T00:00:00Z",
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-11-10T14:12:41.909Z"
     },
     {
       "code": "NEWLOOK30",
@@ -168,17 +168,20 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "coupert"
       ],
       "url": "https://www.wethrift.com/codes/thedorsetmeatcompany.co.uk",
       "addedAt": "2026-11-03T17:41:39.039Z",
-      "lastSeen": "2026-12-06T18:31:40.368Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-06T18:31:40.368Z"
+      "listedAt": "2026-12-20T11:29:31.180Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-19T00:00:00Z"
     },
     {
       "code": "CODE10",
@@ -214,15 +217,36 @@
       ],
       "url": "https://www.coupert.com/store/thedorsetmeatcompany.co.uk",
       "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-11-28T00:00:00Z",
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "lastWorkedAt": "2026-12-20T00:00:00Z",
+      "listedAt": "2026-12-20T11:29:31.180Z"
+    },
+    {
+      "code": "EXTRA10",
+      "description": "10%–15% off your order",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/thedorsetmeatcompany.co.uk",
+      "addedAt": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T11:29:31.180Z"
     }
   ]
 }

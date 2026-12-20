@@ -22,7 +22,70 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": null
+    },
+    {
+      "code": "APRILTEN",
+      "description": "10% off orders over £95",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": 95,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/stovesupermarket.co.uk",
+      "addedAt": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T11:29:31.180Z"
+    },
+    {
+      "code": "APRIL10",
+      "description": "Extra 10% Off Your Order",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/stovesupermarket.co.uk",
+      "addedAt": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T11:29:31.180Z"
+    },
+    {
+      "code": "DURACELL5",
+      "description": "Discount amount and eligible purchase not specified",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/stovesupermarket.co.uk",
+      "addedAt": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T11:29:31.180Z"
     }
   ]
 }

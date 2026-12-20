@@ -22,7 +22,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": null
     },
     {
       "code": "WELCOME15",
@@ -37,13 +37,13 @@
       ],
       "url": "https://www.coupert.com/store/sidekicks.co.uk",
       "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-12-20T11:29:31.180Z"
     },
     {
       "code": "WELCOME10",
@@ -58,13 +58,76 @@
       ],
       "url": "https://www.coupert.com/store/sidekicks.co.uk",
       "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-12-20T11:29:31.180Z"
+    },
+    {
+      "code": "KHULM10",
+      "description": "Enter Email to Receive 10% Off on Your First Order - Side Kicks Promo code",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/sidekicks.co.uk",
+      "addedAt": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T11:29:31.180Z"
+    },
+    {
+      "code": "SUBSCRIBE20",
+      "description": "",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/sidekicks.co.uk",
+      "addedAt": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T11:29:31.180Z"
+    },
+    {
+      "code": "OCTOBER",
+      "description": "Enter Email to Get a Special Voucher Code",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/sidekicks.co.uk",
+      "addedAt": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T11:29:31.180Z"
     }
   ]
 }

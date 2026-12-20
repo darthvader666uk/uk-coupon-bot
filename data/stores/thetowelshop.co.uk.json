@@ -12,17 +12,18 @@
       "expiry": "2026-11-15T23:59:00.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "codes-co-uk"
       ],
       "url": "https://www.hotukdeals.com/vouchers/thetowelshop.co.uk",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-11-22T14:01:39.395Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-20T11:29:31.180Z"
     },
     {
       "code": "HAVE5",
@@ -33,17 +34,18 @@
       "expiry": "2027-01-31T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "codes-co-uk"
       ],
       "url": "https://www.hotukdeals.com/vouchers/thetowelshop.co.uk",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-19T11:26:01.758Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-19T11:26:01.758Z",
+      "listedAt": "2026-12-20T11:29:31.180Z",
       "verified": true,
       "lastWorkedAt": "2026-12-03T14:48:10.703Z"
     },
@@ -56,11 +58,12 @@
       "expiry": "2026-11-23T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "codes-co-uk"
       ],
       "url": "https://www.hotukdeals.com/vouchers/thetowelshop.co.uk",
       "addedAt": "2026-11-22T14:01:39.395Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -68,7 +71,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-21T06:30:11.913Z",
-      "listedAt": null
+      "listedAt": "2026-12-20T11:29:31.180Z"
     },
     {
       "code": "BF26",
@@ -102,11 +105,12 @@
       "expiry": "2026-11-30T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "codes-co-uk"
       ],
       "url": "https://www.hotukdeals.com/vouchers/thetowelshop.co.uk",
       "addedAt": "2026-11-28T14:54:58.517Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -114,7 +118,28 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-26T02:59:05.283Z",
-      "listedAt": null
+      "listedAt": "2026-12-20T11:29:31.180Z"
+    },
+    {
+      "code": "BF10",
+      "description": "Save 10% Sitewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/the-towel-shop",
+      "addedAt": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T11:29:31.180Z"
     }
   ]
 }

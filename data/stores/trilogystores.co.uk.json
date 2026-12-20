@@ -30,20 +30,21 @@
       "type": "percentage",
       "value": 10,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-01-30T23:59:59.000Z",
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "codes-co-uk"
       ],
       "url": "https://uk.coupert.com/promo-code/trilogy",
       "addedAt": "2026-10-31T14:11:25.661Z",
-      "lastSeen": "2026-12-13T23:26:10.920Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-13T23:26:10.920Z"
+      "listedAt": "2026-12-20T11:29:31.180Z"
     },
     {
       "code": "MVC10",
@@ -115,20 +116,21 @@
       "type": "percentage",
       "value": 10,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-02-01T23:59:59.000Z",
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "codes-co-uk"
       ],
       "url": "https://uk.coupert.com/promo-code/trilogy",
       "addedAt": "2026-11-15T15:20:44.701Z",
-      "lastSeen": "2026-12-13T23:26:10.920Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-13T23:26:10.920Z"
+      "listedAt": "2026-12-20T11:29:31.180Z"
     },
     {
       "code": "EXTRA20",
@@ -136,20 +138,21 @@
       "type": "percentage",
       "value": 20,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-02-01T23:59:59.000Z",
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "codes-co-uk"
       ],
       "url": "https://uk.coupert.com/promo-code/trilogy",
       "addedAt": "2026-11-15T15:20:44.701Z",
-      "lastSeen": "2026-12-10T09:00:54.088Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-20T11:29:31.180Z"
     },
     {
       "code": "SAVE10",
@@ -276,6 +279,27 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "ACTIVATED",
+      "description": "Save Up to 40% on Designer Jackets",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": "2027-01-31T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/trilogy",
+      "addedAt": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T11:29:31.180Z"
     }
   ]
 }

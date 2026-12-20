@@ -96,20 +96,23 @@
       "type": "percentage",
       "value": 5,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "hukd"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/faithjewellers.co.uk",
       "addedAt": "2026-12-18T15:03:18.210Z",
-      "lastSeen": "2026-12-18T23:54:50.424Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-18T23:54:50.424Z"
+      "listedAt": "2026-12-20T11:29:31.180Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-18T04:10:36.692Z"
     },
     {
       "code": "HAVE20",

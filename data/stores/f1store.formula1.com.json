@@ -13,17 +13,18 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.hotukdeals.com/vouchers/f1store.formula1.com",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-18T12:04:15.403Z",
+      "listedAt": "2026-12-20T11:29:31.180Z",
       "verified": true,
       "lastWorkedAt": "2026-12-10T19:59:26.439Z"
     },
@@ -36,11 +37,12 @@
       "expiry": "2026-11-20T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "codes-co-uk"
       ],
       "url": "https://www.hotukdeals.com/vouchers/f1store.formula1.com",
       "addedAt": "2026-11-18T14:58:03.521Z",
-      "lastSeen": "2026-11-26T15:57:54.561Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -48,7 +50,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-16T08:11:14.261Z",
-      "listedAt": null
+      "listedAt": "2026-12-20T11:29:31.180Z"
     },
     {
       "code": "BF70",
@@ -105,11 +107,12 @@
       "expiry": "2026-11-30T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "codes-co-uk"
       ],
       "url": "https://www.hotukdeals.com/vouchers/f1store.formula1.com",
       "addedAt": "2026-11-29T14:59:08.832Z",
-      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -117,7 +120,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-18T08:46:49.758Z",
-      "listedAt": "2026-12-18T12:04:15.403Z"
+      "listedAt": "2026-12-20T11:29:31.180Z"
     },
     {
       "code": "CM70",
@@ -147,20 +150,21 @@
       "type": "percentage",
       "value": 15,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.wethrift.com/codes/f1store.formula1.com",
       "addedAt": "2026-12-03T12:20:24.221Z",
-      "lastSeen": "2026-12-11T03:15:43.552Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-11T03:15:43.552Z"
+      "listedAt": "2026-12-20T11:29:31.180Z"
     },
     {
       "code": "SAS10F1STORE",
@@ -168,20 +172,42 @@
       "type": "percentage",
       "value": 10,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.wethrift.com/codes/f1store.formula1.com",
       "addedAt": "2026-12-03T12:20:24.221Z",
-      "lastSeen": "2026-12-11T03:15:43.552Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-11T03:15:43.552Z"
+      "listedAt": "2026-12-20T11:29:31.180Z"
+    },
+    {
+      "code": "F1SAVE",
+      "description": "Save Up to 50%",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/the-formula-1-store",
+      "addedAt": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T11:29:31.180Z"
     }
   ]
 }

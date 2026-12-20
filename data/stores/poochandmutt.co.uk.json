@@ -682,7 +682,7 @@
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-12-13T20:41:39.017Z"
+      "listedAt": "2026-12-04T18:43:07.773Z"
     },
     {
       "code": "SAVE35",
@@ -1383,11 +1383,12 @@
       "expiry": "2026-12-30T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "savoo"
       ],
       "url": "https://www.hotukdeals.com/vouchers/poochandmutt.co.uk",
       "addedAt": "2026-12-19T11:26:01.758Z",
-      "lastSeen": "2026-12-19T11:26:01.758Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -1395,7 +1396,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-17T09:15:52.467Z",
-      "listedAt": "2026-12-19T11:26:01.758Z"
+      "listedAt": "2026-12-20T11:29:31.180Z"
     },
     {
       "code": "AFP12NEW",
@@ -1442,6 +1443,48 @@
       "verified": true,
       "lastWorkedAt": "2026-12-17T05:31:48.407Z",
       "listedAt": "2026-12-19T11:26:01.758Z"
+    },
+    {
+      "code": "AFP6S2S",
+      "description": "Extra 5% off Pooch & Mutt Subscriptions",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/pooch-and-mutt-discount-codes",
+      "addedAt": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T11:29:31.180Z"
+    },
+    {
+      "code": "FOOD12",
+      "description": "Up to 12% off All Dog Food at Pooch & Mutt",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/pooch-and-mutt-discount-codes",
+      "addedAt": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T11:29:31.180Z"
     }
   ]
 }

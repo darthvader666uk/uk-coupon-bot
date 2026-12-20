@@ -18,15 +18,15 @@
       ],
       "url": "https://www.coupert.com/store/proteinpackage.co.uk",
       "addedAt": "2026-09-16T20:47:49.537Z",
-      "lastSeen": "2026-12-04T18:43:07.773Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-09-09T00:00:00Z",
-      "listedAt": "2026-12-04T18:43:07.773Z"
+      "lastWorkedAt": "2026-12-19T00:00:00Z",
+      "listedAt": "2026-12-20T11:29:31.180Z"
     },
     {
       "code": "NEWYEAR26",
@@ -160,7 +160,7 @@
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-11-24T16:33:07.720Z"
     },
     {
       "code": "COMEBACK",
@@ -291,7 +291,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": null
     },
     {
       "code": "PROTEINDAY5",
@@ -306,13 +306,55 @@
       ],
       "url": "https://www.coupert.com/store/proteinpackage.co.uk",
       "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-11-28T14:54:58.517Z"
+      "listedAt": "2026-12-20T11:29:31.180Z"
+    },
+    {
+      "code": "NEW10",
+      "description": "10% Off Your Purchase",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/proteinpackage.co.uk",
+      "addedAt": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T11:29:31.180Z"
+    },
+    {
+      "code": "RNENUKTT",
+      "description": "Notable Savings with Coupon Codes at proteinpackage.co.uk",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/proteinpackage.co.uk",
+      "addedAt": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-20T11:29:31.180Z"
     }
   ]
 }
