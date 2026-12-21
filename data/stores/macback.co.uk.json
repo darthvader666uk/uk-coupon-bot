@@ -12,17 +12,18 @@
       "expiry": null,
       "source": "savoo",
       "sources": [
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.savoo.co.uk/brands/macback-discount-codes",
       "addedAt": "2026-09-10T10:20:27.653Z",
-      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-18T12:04:15.403Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "DMD20",
@@ -34,18 +35,19 @@
       "source": "savoo",
       "sources": [
         "savoo",
-        "knoji"
+        "knoji",
+        "latestdeals"
       ],
       "url": "https://www.savoo.co.uk/brands/macback-discount-codes",
       "addedAt": "2026-09-10T10:20:27.653Z",
-      "lastSeen": "2026-11-29T14:59:08.832Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-24T16:33:07.720Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "ADD10NOW",
@@ -57,18 +59,19 @@
       "source": "savoo",
       "sources": [
         "savoo",
-        "knoji"
+        "knoji",
+        "latestdeals"
       ],
       "url": "https://www.savoo.co.uk/brands/macback-discount-codes",
       "addedAt": "2026-09-10T10:20:27.653Z",
-      "lastSeen": "2026-11-24T16:33:07.720Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-24T16:33:07.720Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "EXIT50",
@@ -145,18 +148,19 @@
       "expiry": null,
       "source": "knoji",
       "sources": [
-        "knoji"
+        "knoji",
+        "latestdeals"
       ],
       "url": "https://macback.knoji.com/",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-11-24T16:33:07.720Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-24T16:33:07.720Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "THANKYOU10",
@@ -212,11 +216,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "knoji"
+        "knoji",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/macback.co.uk",
       "addedAt": "2026-11-13T13:56:08.358Z",
-      "lastSeen": "2026-11-27T15:50:24.942Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -224,7 +229,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-27T06:28:22.323Z",
-      "listedAt": "2026-11-24T16:33:07.720Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "ACTIONOVER13",
@@ -269,6 +274,216 @@
       },
       "verified": false,
       "listedAt": "2026-11-24T16:33:07.720Z"
+    },
+    {
+      "code": "VIP10",
+      "description": "Save Extra £10 off",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/macback.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "7ON",
+      "description": "Extra £7 on Trade-Ins at MacBack",
+      "type": "fixed",
+      "value": 7,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/macback.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "BON10",
+      "description": "£10 Extra on Trade Ins",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/macback.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "VIP25",
+      "description": "£25 Extra When You Sell Your Tech",
+      "type": "fixed",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/macback.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "SAVVY10",
+      "description": "Get an Additional £10 Bonus on Trade-Ins at MacBack",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/macback.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "15ONNOW",
+      "description": "£15 Extra with Trade Ins",
+      "type": "fixed",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/macback.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "BONUS10",
+      "description": "£10 Extra on Trade-Ins",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/macback.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "VIP20",
+      "description": "£10 Bonus with Trade-Ins at MacBack",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/macback.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "5ON",
+      "description": "£5 Extra on Trade Ins",
+      "type": "fixed",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/macback.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "10ON",
+      "description": "£10 Extra on Trade-Ins",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/macback.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
     }
   ]
 }

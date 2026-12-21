@@ -441,6 +441,48 @@
       "verified": true,
       "lastWorkedAt": "2026-12-03T04:06:16.279Z",
       "listedAt": null
+    },
+    {
+      "code": "MEDELA10",
+      "description": "Save 10% with Medela Discount Code",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/medela.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "BANK20",
+      "description": "20% off Full-Priced Medela Breast Feeding Essentials at Medela",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/medela.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
     }
   ]
 }

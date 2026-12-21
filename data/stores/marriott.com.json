@@ -141,17 +141,18 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/marriott.com",
       "addedAt": "2026-12-08T21:57:46.037Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T13:54:38.791Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "S2449",
@@ -163,17 +164,18 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/marriott.com",
       "addedAt": "2026-12-08T21:57:46.037Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T13:54:38.791Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "E4000",
@@ -311,17 +313,18 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/marriott.com",
       "addedAt": "2026-12-08T21:57:46.037Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T13:54:38.791Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "8LG",
@@ -354,17 +357,18 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/marriott.com",
       "addedAt": "2026-12-08T21:57:46.037Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T13:54:38.791Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "SUMMERS26",
@@ -672,17 +676,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://grabcaramel.com/coupons/marriott.com",
       "addedAt": "2026-12-21T13:54:38.791Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T13:54:38.791Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "S5743",
@@ -851,6 +856,174 @@
         "lastTested": null
       },
       "listedAt": "2026-12-21T13:54:38.791Z"
+    },
+    {
+      "code": "SPD35",
+      "description": "Up to £35 off Flight Fees at Marriott",
+      "type": "fixed",
+      "value": 35,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/marriott.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "11P",
+      "description": "20% off Purchases at Marriott",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/marriott.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "FC100",
+      "description": "£100 off First Class Airfare Orders at Marriott",
+      "type": "fixed",
+      "value": 100,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/marriott.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "BUSINESS100",
+      "description": "Up to £100 off Flight Fees on Business Class at Marriott",
+      "type": "fixed",
+      "value": 100,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/marriott.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "BREAK25",
+      "description": "Up to £25 off Flight Fees at Marriott",
+      "type": "fixed",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/marriott.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "AIR50",
+      "description": "Up to £50 off Flights at Marriott",
+      "type": "fixed",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/marriott.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "E6469",
+      "description": "Up to £200 Daily Credit with 2+ Nights in Premium Room at Marriott",
+      "type": "fixed",
+      "value": 200,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/marriott.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "TEAMDINNER",
+      "description": "Up to £200 Team Meal Credit on 1030 Rooms at Marriott",
+      "type": "fixed",
+      "value": 200,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/marriott.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
     }
   ]
 }

@@ -148,11 +148,12 @@
       "expiry": "2026-11-16T23:59:00.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/logitech.com",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -160,7 +161,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-18T11:19:46.169Z",
-      "listedAt": "2026-12-21T13:54:38.791Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "WELCOME10",
@@ -193,11 +194,12 @@
       "expiry": "2026-12-01T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/logitech.com",
       "addedAt": "2026-11-16T14:24:39.411Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -205,7 +207,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-11T17:19:44.303Z",
-      "listedAt": "2026-12-21T13:54:38.791Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "COLORS",
@@ -693,6 +695,29 @@
         "lastTested": null
       },
       "listedAt": "2026-12-16T20:06:53.260Z"
+    },
+    {
+      "code": "BLGWIN",
+      "description": "10% off PRO Series Gear at Logitech",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/logitech.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-21T20:17:32.042Z",
+      "listedAt": "2026-12-21T17:54:33.463Z"
     }
   ]
 }

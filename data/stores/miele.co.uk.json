@@ -13,17 +13,18 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/miele.co.uk",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-16T20:06:53.260Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T20:06:53.260Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "BFWK326",
@@ -35,17 +36,18 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/miele.co.uk",
       "addedAt": "2026-11-19T15:07:13.847Z",
-      "lastSeen": "2026-12-16T20:06:53.260Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T20:06:53.260Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "GUARDBF26",
@@ -57,17 +59,18 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/miele.co.uk",
       "addedAt": "2026-11-25T07:26:47.666Z",
-      "lastSeen": "2026-12-16T20:06:53.260Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T20:06:53.260Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "BFWK226",
@@ -162,17 +165,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/miele.co.uk",
       "addedAt": "2026-11-25T07:26:47.666Z",
-      "lastSeen": "2026-12-16T20:06:53.260Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T20:06:53.260Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "DISH2026",
@@ -183,17 +187,20 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/miele.co.uk",
       "addedAt": "2026-11-25T07:26:47.666Z",
-      "lastSeen": "2026-12-16T20:06:53.260Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T20:06:53.260Z"
+      "listedAt": "2026-12-21T17:54:33.463Z",
+      "verified": true,
+      "lastWorkedAt": "2026-11-06T20:14:35.429Z"
     },
     {
       "code": "SHIPFREE",
@@ -204,17 +211,186 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/miele.co.uk",
       "addedAt": "2026-11-25T07:26:47.666Z",
-      "lastSeen": "2026-12-16T20:06:53.260Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T20:06:53.260Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "BFWEEK1",
+      "description": "£30 off Orders at Miele",
+      "type": "fixed",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/miele.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "WINTER25",
+      "description": "£200 off TEL785 with Purchase at Miele",
+      "type": "fixed",
+      "value": 200,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/miele.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "BFWEEK25",
+      "description": "25% off Your Order with Available Savings at Miele",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/miele.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "BFVAC24",
+      "description": "£30 off Orders at Miele",
+      "type": "fixed",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/miele.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "DUOBH30",
+      "description": "30% off DuoFlex TotalCare with Purchase at Miele",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/miele.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "ACUP24",
+      "description": "20% off Laundry Care & Detergents Orders at Miele",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/miele.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "BFWEEK3",
+      "description": "£40 off Orders at Miele",
+      "type": "fixed",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/miele.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "BFAC23",
+      "description": "20% off Accessories and Cleaning Products Orders at Miele",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/miele.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
     }
   ]
 }

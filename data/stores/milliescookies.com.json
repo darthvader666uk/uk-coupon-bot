@@ -57,11 +57,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/milliescookies.com",
       "addedAt": "2026-11-19T15:07:13.847Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -69,7 +70,112 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-16T06:19:36.192Z",
-      "listedAt": "2026-12-21T13:54:38.791Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "MILLIESCM26",
+      "description": "Save 30% off",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/milliescookies.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "FREEDEL26",
+      "description": "Free Weekday Delivery on Millie's Cookies",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/milliescookies.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "30OFF2026",
+      "description": "Save 30% off Orders",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/milliescookies.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "DOT-K3W-CBV-9TS",
+      "description": "40% off Giant and Personalised Cookies Orders at Millie's",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/milliescookies.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "HALLOWEEN20",
+      "description": "20% off Halloween Treat Pre-Orders at Millie's",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/milliescookies.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
     }
   ]
 }

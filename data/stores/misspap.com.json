@@ -129,17 +129,18 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/misspap.co.uk",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T13:54:38.791Z",
+      "listedAt": "2026-12-21T17:54:33.463Z",
       "verified": true,
       "lastWorkedAt": "2026-12-06T14:04:53.983Z"
     },
@@ -154,11 +155,12 @@
       "sources": [
         "hukd",
         "wethrift",
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/misspap.co.uk",
       "addedAt": "2026-11-16T14:24:39.411Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -166,7 +168,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-16T08:26:24.387Z",
-      "listedAt": "2026-12-21T13:54:38.791Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "MP20NEWIN",
@@ -1293,6 +1295,48 @@
       "verified": true,
       "lastWorkedAt": "2026-12-21T12:15:17.032Z",
       "listedAt": "2026-12-21T13:54:38.791Z"
+    },
+    {
+      "code": "SAVEME12",
+      "description": "Save on Your next Order at Misspap",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/misspap.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "MPDS10",
+      "description": "Save on Must-Have Items at Misspap",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/misspap.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
     }
   ]
 }

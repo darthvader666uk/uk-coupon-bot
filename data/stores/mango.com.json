@@ -37,17 +37,18 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/mango.com",
       "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "HELLO10",
@@ -229,17 +230,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://grabcaramel.com/coupons/mango.com",
       "addedAt": "2026-12-14T23:35:38.170Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T13:54:38.791Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "UNIDAYS",
@@ -250,17 +252,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://grabcaramel.com/coupons/mango.com",
       "addedAt": "2026-12-14T23:35:38.170Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T13:54:38.791Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "THANKYOU20",
@@ -408,6 +411,27 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "BF26A",
+      "description": "Extra 10% off Orders at Mango",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/mango.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
     }
   ]
 }

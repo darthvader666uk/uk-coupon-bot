@@ -34,17 +34,18 @@
       "expiry": null,
       "source": "codes-co-uk",
       "sources": [
-        "codes-co-uk"
+        "codes-co-uk",
+        "couponio"
       ],
       "url": "https://www.codes.co.uk/h-s-johnson",
       "addedAt": "2026-12-16T16:43:01.501Z",
-      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T16:43:01.501Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "8VAL8",
@@ -195,6 +196,48 @@
         "lastTested": null
       },
       "listedAt": "2026-12-19T23:23:40.091Z"
+    },
+    {
+      "code": "10FATHER",
+      "description": "H.S.Johnson Voucher Code: -10% on Selected Products",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/hsjohnson.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "SAVE10",
+      "description": "H.S.Johnson Voucher Code: 10% Off Everything",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/hsjohnson.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
     }
   ]
 }

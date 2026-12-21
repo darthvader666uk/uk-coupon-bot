@@ -157,11 +157,12 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/mackweldon.com",
       "addedAt": "2026-10-09T12:44:22.562Z",
-      "lastSeen": "2026-12-07T17:48:53.471Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -169,7 +170,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-30T00:00:00Z",
-      "listedAt": "2026-11-08T12:30:54.216Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "WIDEOPEN",
@@ -230,11 +231,12 @@
       "sources": [
         "coupert",
         "caramel",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://uk.coupert.com/promo-code/mack-weldon",
       "addedAt": "2026-10-09T14:54:36.034Z",
-      "lastSeen": "2026-12-16T20:06:53.260Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -242,7 +244,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-08T00:00:00Z",
-      "listedAt": "2026-12-16T20:06:53.260Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "ADBE9",
@@ -544,11 +546,12 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/mackweldon.com",
       "addedAt": "2026-10-24T10:14:28.255Z",
-      "lastSeen": "2026-12-11T22:46:29.478Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -556,7 +559,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-06T00:00:00Z",
-      "listedAt": "2026-12-11T22:46:29.478Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "TPG20",
@@ -730,11 +733,12 @@
       "source": "coupert",
       "sources": [
         "coupert",
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/mackweldon.com",
       "addedAt": "2026-12-07T17:48:53.471Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -742,7 +746,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-11T00:00:00Z",
-      "listedAt": "2026-12-21T13:54:38.791Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "MWEMPLOYEE",
@@ -816,17 +820,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/mackweldon.com",
       "addedAt": "2026-12-08T21:57:46.037Z",
-      "lastSeen": "2026-12-08T21:57:46.037Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "NODUNKS",
@@ -896,6 +901,90 @@
       "verified": true,
       "lastWorkedAt": "2026-12-06T00:00:00Z",
       "listedAt": "2026-12-11T22:46:29.478Z"
+    },
+    {
+      "code": "ADAM25",
+      "description": "25% off All Orders at Mack Weldon",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/mackweldon.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "MACK-6UK2E8",
+      "description": "25% off All Orders over £125 at Mack Weldon",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": 125,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/mackweldon.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "VQNR37626H14",
+      "description": "Save on Your next Purchase at Mack Weldon",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/mackweldon.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "WKLX7F5U",
+      "description": "20% off Your Purchase at Mack Weldon",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/mackweldon.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
     }
   ]
 }

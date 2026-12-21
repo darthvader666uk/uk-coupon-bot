@@ -162,17 +162,18 @@
       "sources": [
         "caramel",
         "savoo",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://grabcaramel.com/coupons/mainlinemenswear.co.uk",
       "addedAt": "2026-09-16T20:47:49.537Z",
-      "lastSeen": "2026-12-16T20:06:53.260Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T20:06:53.260Z"
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "DAILYDEALSTRACKSUITS",
@@ -267,17 +268,18 @@
       "expiry": null,
       "source": "savoo",
       "sources": [
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.savoo.co.uk/brands/mainline-menswear-discount-codes",
       "addedAt": "2026-11-09T14:41:34.419Z",
-      "lastSeen": "2026-11-27T15:50:24.942Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "NEW15",
@@ -351,17 +353,18 @@
       "expiry": null,
       "source": "savoo",
       "sources": [
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.savoo.co.uk/brands/mainline-menswear-discount-codes",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-11-27T15:50:24.942Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-21T17:54:33.463Z"
     },
     {
       "code": "SPARK10",
@@ -372,17 +375,20 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://grabcaramel.com/coupons/mainlinemenswear.co.uk",
       "addedAt": "2026-12-13T20:41:39.017Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T13:54:38.791Z"
+      "listedAt": "2026-12-21T17:54:33.463Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-16T10:09:17.070Z"
     },
     {
       "code": "VC15SS",
@@ -425,6 +431,90 @@
         "lastTested": null
       },
       "listedAt": "2026-12-21T13:54:38.791Z"
+    },
+    {
+      "code": "SINGLES11",
+      "description": "Save 11% across the Site",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/mainlinemenswear.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "SCREAM10",
+      "description": "10% off Orders",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/mainlinemenswear.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "DAILYDEALSB1",
+      "description": "20% off BOSS and HUGO Orders over £250",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": 250,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/mainlinemenswear.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "FUTURE15T",
+      "description": "15% off Tracksuit Orders over £250 at Mainline Menswear",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": 250,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/mainlinemenswear.co.uk",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
     }
   ]
 }

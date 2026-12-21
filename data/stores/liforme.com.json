@@ -78,11 +78,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/liforme.com",
       "addedAt": "2026-12-04T06:44:57.759Z",
-      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -90,7 +91,28 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-04T02:06:52.989Z",
-      "listedAt": null
+      "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "YOGI20",
+      "description": "20% off First Yoga Mat Orders at Liforme",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/liforme.com",
+      "addedAt": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-21T17:54:33.463Z"
     }
   ]
 }
