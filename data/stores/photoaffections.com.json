@@ -33,11 +33,12 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/photoaffections.com",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -45,7 +46,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-20T07:13:06.738Z",
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-22T17:31:37.342Z"
     },
     {
       "code": "NEW2026",
@@ -56,17 +57,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/photoaffections.com",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-22T17:31:37.342Z"
     },
     {
       "code": "CYBERNOW",
@@ -77,17 +79,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/photoaffections.com",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-22T17:31:37.342Z"
     },
     {
       "code": "BESTCARDS",
@@ -224,17 +227,438 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/photoaffections.com",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "HOLIDAYDEAL",
+      "description": "Get 40% off plus free shipping at PhotoAffections with code HOLIDAYDEAL.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/photoaffections.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "CHEERFUL",
+      "description": "Take 35% off select items at Photo Affections with code CHEERFUL.",
+      "type": "percentage",
+      "value": 35,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/photoaffections.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "SEASONSMILES",
+      "description": "Get 40% off plus free shipping at PhotoAffections with code SEASONSMILES.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/photoaffections.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "TIMELESS",
+      "description": "Get 40% off all photo gifts at PhotoAffections with code TIMELESS.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/photoaffections.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "DECDEAL",
+      "description": "Take 35% off select items at Photo Affections with code DECDEAL.",
+      "type": "percentage",
+      "value": 35,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/photoaffections.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "BFSALE26",
+      "description": "Take 35% off select items at Photo Affections with code BFSALE26.",
+      "type": "percentage",
+      "value": 35,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/photoaffections.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "WINTER26",
+      "description": "Take 35% off select items at Photo Affections with code WINTER26.",
+      "type": "percentage",
+      "value": 35,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/photoaffections.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "CWSALE",
+      "description": "Take 35% off select items at Photo Affections with code CWSALE.",
+      "type": "percentage",
+      "value": 35,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/photoaffections.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "2026WISHES",
+      "description": "Take 40% off your order at PhotoAffections with promo code 2026WISHES.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/photoaffections.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "TKU8P4",
+      "description": "Save 5% on your order at Photo Affections with code TKU8P4.",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/photoaffections.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "BFCHEER",
+      "description": "Get 40% off plus free shipping at Photo Affections with code BFCHEER.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/photoaffections.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "BESTGIFTS",
+      "description": "Save 40% on all holiday photo gifts at PhotoAffections with code BESTGIFTS.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/photoaffections.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "MERRYCARDS",
+      "description": "Take 40% off at Photo Affections with code MERRYCARDS.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/photoaffections.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "TREEDECOR",
+      "description": "Take 40% off select items at Photo Affections with code TREEDECOR.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/photoaffections.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "SENDGIFTS",
+      "description": "Take 40% off all products at Photo Affections with code SENDGIFTS.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/photoaffections.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "GETSOCKS",
+      "description": "Take 40% off select items at Photo Affections with code GETSOCKS.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/photoaffections.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "PRIMESALE",
+      "description": "Save up to 45% on your entire order at Photo Affections with code PRIMESALE, minimum order applies.",
+      "type": "percentage",
+      "value": 45,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/photoaffections.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "PUMPKIN",
+      "description": "Take 30% off at Photo Affections with code PUMPKIN.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/photoaffections.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "CYBERCARDS",
+      "description": "Get 40% off plus free shipping at PhotoAffections with code CYBERCARDS.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/photoaffections.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "2026CALENDAR",
+      "description": "40% off your order of cards",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/photoaffections.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
     }
   ]
 }

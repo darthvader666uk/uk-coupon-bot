@@ -12,17 +12,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/pipandnut.com",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-22T17:31:37.342Z"
     },
     {
       "code": "SCURRYPROTEIN_30",
@@ -54,17 +55,102 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/pipandnut.com",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "DRIRONSQUIRREL",
+      "description": "Save 10% on your order at Pip & Nut with code DRIRONSQUIRREL.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pipandnut.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "CLEMENTINEROSENUTRITION",
+      "description": "20% off all orders",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pipandnut.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "PANCAKESANDPIP",
+      "description": "20% off",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pipandnut.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "JESSMSQUIRRELS",
+      "description": "20% off",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pipandnut.com",
+      "addedAt": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T17:31:37.342Z"
     }
   ]
 }
