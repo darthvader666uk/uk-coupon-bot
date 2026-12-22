@@ -90,11 +90,12 @@
       "sources": [
         "coupert",
         "knoji",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/patisserie-valerie.co.uk",
       "addedAt": "2026-09-16T20:47:49.537Z",
-      "lastSeen": "2026-12-20T15:50:18.778Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -102,7 +103,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-09-09T00:00:00Z",
-      "listedAt": "2026-12-20T15:50:18.778Z"
+      "listedAt": "2026-12-22T02:41:48.056Z"
     },
     {
       "code": "FRIEND15",
@@ -115,11 +116,12 @@
       "sources": [
         "coupert",
         "knoji",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/patisserie-valerie.co.uk",
       "addedAt": "2026-09-18T10:23:42.347Z",
-      "lastSeen": "2026-12-20T15:50:18.778Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -127,7 +129,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-10-09T00:00:00Z",
-      "listedAt": "2026-12-20T15:50:18.778Z"
+      "listedAt": "2026-12-22T02:41:48.056Z"
     },
     {
       "code": "CEN10",
@@ -139,11 +141,12 @@
       "source": "coupert",
       "sources": [
         "coupert",
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/patisserie-valerie.co.uk",
       "addedAt": "2026-09-18T10:23:42.347Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -151,7 +154,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-09-07T00:00:00Z",
-      "listedAt": "2026-12-21T13:54:38.791Z"
+      "listedAt": "2026-12-22T02:41:48.056Z"
     },
     {
       "code": "MARIAM15",
@@ -164,11 +167,12 @@
       "sources": [
         "coupert",
         "knoji",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/patisserie-valerie.co.uk",
       "addedAt": "2026-09-18T10:23:42.347Z",
-      "lastSeen": "2026-12-20T15:50:18.778Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -176,7 +180,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-09-17T00:00:00Z",
-      "listedAt": "2026-12-20T15:50:18.778Z"
+      "listedAt": "2026-12-22T02:41:48.056Z"
     },
     {
       "code": "BISC15",
@@ -430,17 +434,18 @@
       "expiry": "2026-12-03T00:00:00.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/patisserie-valerie.co.uk",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-19T11:26:01.758Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null,
+      "listedAt": "2026-12-22T02:41:48.056Z",
       "verified": true,
       "lastWorkedAt": "2026-12-10T07:37:37.293Z"
     },
@@ -551,6 +556,342 @@
         "lastTested": null
       },
       "listedAt": "2026-12-20T15:50:18.778Z"
+    },
+    {
+      "code": "LASTCALL",
+      "description": "10% off on Orders",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/patisserie-valerie.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "DOMINIC15",
+      "description": "Enjoy 15% off Orders with a Patisserie Valerie Coupon!",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/patisserie-valerie.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "BASKET10",
+      "description": "Up to 10% off at Patisserie Valerie",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/patisserie-valerie.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "RAM10",
+      "description": "10% off Ramadan Savings at Patisserie Valerie",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/patisserie-valerie.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "SUMMER15",
+      "description": "Free Delivery on £25+ Orders at Patisserie Valerie",
+      "type": "fixed",
+      "value": 25,
+      "minSpend": 25,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/patisserie-valerie.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "KW2304-UEF2Q4",
+      "description": "Unlock Savings on Your Must-Have Items with Patisserie Valerie Code!",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/patisserie-valerie.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "AQ30REG",
+      "description": "30% off Your Purchase at Patisserie Valerie",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/patisserie-valerie.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "ADBM9",
+      "description": "10% off at Patisserie Valerie on Qualifying Orders",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/patisserie-valerie.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "ADBM8",
+      "description": "10% off at Patisserie Valerie on Qualifying Orders",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/patisserie-valerie.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "ADBM1",
+      "description": "10% off at Patisserie Valerie on Qualifying Orders",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/patisserie-valerie.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "FLY5",
+      "description": "£5.00 off at Patisserie Valerie on Qualifying Orders",
+      "type": "fixed",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/patisserie-valerie.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "SPOOKY10",
+      "description": "10% off Halloween cakes and treats.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/patisserie-valerie.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "TOPCASHBACK15",
+      "description": "15% off Orders at Patisserie Valerie",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/patisserie-valerie.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "SUMMERFREE",
+      "description": "Free Weekday Delivery on Selected Orders at Patisserie Valerie",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/patisserie-valerie.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "SEPTFREE",
+      "description": "Spend £25 or More to Enjoy FREE Delivery",
+      "type": "fixed",
+      "value": 25,
+      "minSpend": 25,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/patisserie-valerie.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "AUGUSTFREE",
+      "description": "FREE Weekday Delivery",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/patisserie-valerie.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
     }
   ]
 }

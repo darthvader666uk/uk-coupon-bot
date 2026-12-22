@@ -368,11 +368,12 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/oddbox.co.uk",
       "addedAt": "2026-12-20T11:29:31.180Z",
-      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -380,7 +381,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-12T00:00:00Z",
-      "listedAt": "2026-12-20T11:29:31.180Z"
+      "listedAt": "2026-12-22T02:41:48.056Z"
     },
     {
       "code": "ODDANDPROUD50",
@@ -391,11 +392,12 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/oddbox.co.uk",
       "addedAt": "2026-12-20T11:29:31.180Z",
-      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -403,7 +405,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-12T00:00:00Z",
-      "listedAt": "2026-12-20T11:29:31.180Z"
+      "listedAt": "2026-12-22T02:41:48.056Z"
     },
     {
       "code": "BROCCOLI50",
@@ -450,6 +452,69 @@
       "verified": true,
       "lastWorkedAt": "2026-12-12T00:00:00Z",
       "listedAt": "2026-12-20T11:29:31.180Z"
+    },
+    {
+      "code": "UNCOMMON",
+      "description": "50% off on Orders",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/oddbox.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "HEALTH50",
+      "description": "50% off Selected Items at Oddbox",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/oddbox.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "HOMEGROWN50",
+      "description": "Save 50% off First Order",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/oddbox.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
     }
   ]
 }

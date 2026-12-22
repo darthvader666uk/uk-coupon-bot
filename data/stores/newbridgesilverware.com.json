@@ -97,17 +97,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/newbridgesilverware.com",
       "addedAt": "2026-11-11T08:20:16.325Z",
-      "lastSeen": "2026-11-25T07:26:47.666Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-22T02:41:48.056Z"
     },
     {
       "code": "10OFF55IEAFF",
@@ -150,6 +151,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-16T20:06:53.260Z"
+    },
+    {
+      "code": "NBSSAVINGS",
+      "description": "10% off Orders",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/newbridgesilverware.com",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
     }
   ]
 }

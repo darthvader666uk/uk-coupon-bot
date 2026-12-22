@@ -25,6 +25,27 @@
       "verified": true,
       "lastWorkedAt": "2026-11-05T16:29:03.931Z",
       "listedAt": null
+    },
+    {
+      "code": "BIRTHDAY20",
+      "description": "Get 20% off Storewide with a Nuby Coupon at Nuby UK",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/nuby.com",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
     }
   ]
 }

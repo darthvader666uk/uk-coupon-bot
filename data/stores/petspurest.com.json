@@ -139,17 +139,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/petspurest.com",
       "addedAt": "2026-12-04T18:43:07.773Z",
-      "lastSeen": "2026-12-04T18:43:07.773Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-22T02:41:48.056Z"
     },
     {
       "code": "JAXJASP",
@@ -265,17 +266,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/petspurest.com",
       "addedAt": "2026-12-20T15:50:18.778Z",
-      "lastSeen": "2026-12-20T15:50:18.778Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-20T15:50:18.778Z"
+      "listedAt": "2026-12-22T02:41:48.056Z"
     },
     {
       "code": "CRUMPET",
@@ -297,6 +299,90 @@
         "lastTested": null
       },
       "listedAt": "2026-12-20T15:50:18.778Z"
+    },
+    {
+      "code": "EXTRA5",
+      "description": "5% off at Pets Purest on Qualifying Orders",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/petspurest.com",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "HUNTER",
+      "description": "10% off at Pets Purest on Qualifying Orders",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/petspurest.com",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "HECTOR",
+      "description": "10% off at Pets Purest on Qualifying Orders",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/petspurest.com",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "THRIVE",
+      "description": "Pets Purest 30% off First Organic Turmeric Subscription Order",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/petspurest.com",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
     }
   ]
 }

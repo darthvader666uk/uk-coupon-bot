@@ -1,0 +1,28 @@
+{
+  "domain": "ocbutcher.co.uk",
+  "name": "O&C Butcher",
+  "category": "general",
+  "codes": [
+    {
+      "code": "EXTRA10",
+      "description": "O&C Butcher Extra 10% off Sale",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2026-12-31T23:59:59.999Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/ocbutcher.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    }
+  ]
+}

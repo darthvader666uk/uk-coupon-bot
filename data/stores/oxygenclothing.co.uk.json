@@ -33,17 +33,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/oxygenclothing.co.uk",
       "addedAt": "2026-11-25T07:26:47.666Z",
-      "lastSeen": "2026-12-20T15:50:18.778Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-20T15:50:18.778Z"
+      "listedAt": "2026-12-22T02:41:48.056Z"
     },
     {
       "code": "ERINTIKTOK15",
@@ -170,6 +171,48 @@
         "lastTested": null
       },
       "listedAt": "2026-12-19T23:23:40.091Z"
+    },
+    {
+      "code": "NEW10",
+      "description": "10% off New Season at Oxygen Clothing",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/oxygenclothing.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "WEEK10",
+      "description": "Get 10% off at Oxygen Clothing",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/oxygenclothing.co.uk",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
     }
   ]
 }

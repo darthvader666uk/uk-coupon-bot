@@ -1,0 +1,28 @@
+{
+  "domain": "pand.co",
+  "name": "P&Co",
+  "category": "general",
+  "codes": [
+    {
+      "code": "LASTCHANCE10",
+      "description": "P&Co 10% off Discount Code",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/pand.co",
+      "addedAt": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T02:41:48.056Z"
+    }
+  ]
+}
