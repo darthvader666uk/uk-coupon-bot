@@ -75,17 +75,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "caramel"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/modlily.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-22T13:25:03.836Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-22T13:25:03.836Z"
     },
     {
       "code": "WELCOME15",
@@ -310,17 +311,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "caramel"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/modlily.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-22T13:25:03.836Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-22T13:25:03.836Z"
     },
     {
       "code": "FLOWER15",
@@ -604,6 +606,69 @@
       "verified": true,
       "lastWorkedAt": "2026-12-17T07:26:57.414Z",
       "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "LEXXII86",
+      "description": "Get extra 10% off sitewide when you use this Modlily code.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/modlily.com",
+      "addedAt": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T13:25:03.836Z"
+    },
+    {
+      "code": "MCP30",
+      "description": "Take an extra 15% off on 2+ items, extra 25% off on 3+ items or extra 30% off on 4+ items at modlily.com.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/modlily.com",
+      "addedAt": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T13:25:03.836Z"
+    },
+    {
+      "code": "MAMAS15",
+      "description": "15% Off Storewide at Modlily",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/modlily.com",
+      "addedAt": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-22T13:25:03.836Z"
     }
   ]
 }
