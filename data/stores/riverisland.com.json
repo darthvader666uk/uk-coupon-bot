@@ -773,11 +773,12 @@
         "knoji",
         "wethrift",
         "savoo",
-        "couponio"
+        "couponio",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/riverisland.com",
       "addedAt": "2026-11-22T14:01:39.395Z",
-      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -785,7 +786,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-24T13:17:47.578Z",
-      "listedAt": "2026-12-22T17:31:37.342Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "MNG30",
@@ -907,17 +908,18 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/riverisland.com",
       "addedAt": "2026-12-04T18:43:07.773Z",
-      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T17:31:37.342Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "DEBBIE15",
@@ -1234,6 +1236,48 @@
         "lastTested": null
       },
       "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "BTSNDD",
+      "description": "Free Delivery with Back to School",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/riverisland.com",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "STAY25",
+      "description": "River Island 25% off Discount Code",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": "2027-12-02T23:59:59.999Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/riverisland.com",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
     }
   ]
 }

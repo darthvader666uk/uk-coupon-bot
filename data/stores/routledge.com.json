@@ -13,19 +13,20 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/routledge.com",
       "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-11-24T04:44:53.075Z",
-      "listedAt": "2026-12-22T17:31:37.342Z"
+      "lastWorkedAt": "2026-11-24T13:11:34.788Z",
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "ADC26",
@@ -36,17 +37,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/routledge.com",
       "addedAt": "2026-12-04T18:43:07.773Z",
-      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T17:31:37.342Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "26AFLY4",
@@ -636,6 +638,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "BESTRD20",
+      "description": "Save 20% off Best Read Collection",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/routledge.com",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
     }
   ]
 }

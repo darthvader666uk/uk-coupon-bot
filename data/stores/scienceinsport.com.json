@@ -54,31 +54,6 @@
       "listedAt": "2026-12-22T17:31:37.342Z"
     },
     {
-      "code": "HYDROFREE",
-      "description": "Free Go Hydro Tablets on Any 30-Pack of Gels Purchase",
-      "type": "unknown",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "coupert",
-      "sources": [
-        "coupert",
-        "wethrift",
-        "knoji"
-      ],
-      "url": "https://www.coupert.com/store/scienceinsport.com",
-      "addedAt": "2026-09-18T10:23:42.347Z",
-      "lastSeen": "2026-11-22T17:43:06.620Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
-      "lastWorkedAt": "2026-07-13T00:00:00Z",
-      "listedAt": "2026-11-08T08:53:45.483Z"
-    },
-    {
       "code": "FREEBOTTLE101",
       "description": "Free Gift Storewide at Science In Sport",
       "type": "unknown",
@@ -88,11 +63,12 @@
       "source": "coupert",
       "sources": [
         "coupert",
-        "knoji"
+        "knoji",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/scienceinsport.com",
       "addedAt": "2026-09-19T10:04:40.460Z",
-      "lastSeen": "2026-11-23T16:49:22.916Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -100,7 +76,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-09-14T00:00:00Z",
-      "listedAt": "2026-11-23T16:49:22.916Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "SISFUEL26",
@@ -263,27 +239,6 @@
         "lastTested": null
       },
       "listedAt": "2026-12-22T17:31:37.342Z"
-    },
-    {
-      "code": "INRY3SN",
-      "description": "Save on your order at Science in Sport with code INRY3SN.",
-      "type": "unknown",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "wethrift",
-      "sources": [
-        "wethrift"
-      ],
-      "url": "https://www.wethrift.com/codes/scienceinsport.com",
-      "addedAt": "2026-11-03T17:41:39.039Z",
-      "lastSeen": "2026-11-22T17:43:06.620Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "listedAt": null
     },
     {
       "code": "SYD5",
@@ -736,6 +691,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "RECOVER",
+      "description": "Free Shaker Bottle When You Buy Recovery Products, with Science in Sport Coupon",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/scienceinsport.com",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
     }
   ]
 }

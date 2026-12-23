@@ -151,11 +151,12 @@
       "source": "coupert",
       "sources": [
         "coupert",
-        "knoji"
+        "knoji",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/qwertee.com",
       "addedAt": "2026-10-05T13:09:57.832Z",
-      "lastSeen": "2026-11-23T16:49:22.916Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -163,7 +164,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-10-05T00:00:00Z",
-      "listedAt": "2026-11-23T16:49:22.916Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "CINEMATE",
@@ -195,11 +196,12 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/qwertee.com",
       "addedAt": "2026-10-08T12:52:52.863Z",
-      "lastSeen": "2026-12-08T07:00:07.055Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -207,7 +209,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-10-05T00:00:00Z",
-      "listedAt": null
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "NICOVALMONT",
@@ -219,18 +221,19 @@
       "source": "coupert",
       "sources": [
         "coupert",
-        "knoji"
+        "knoji",
+        "latestdeals"
       ],
       "url": "https://uk.coupert.com/promo-code/qwertee-com",
       "addedAt": "2026-10-18T13:37:21.092Z",
-      "lastSeen": "2026-11-23T16:49:22.916Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-23T16:49:22.916Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "SHEEVE",
@@ -789,6 +792,90 @@
         "lastTested": null
       },
       "listedAt": "2026-12-13T23:26:10.920Z"
+    },
+    {
+      "code": "UGLYVOTING",
+      "description": "£1 off Any T-Shirt",
+      "type": "fixed",
+      "value": 1,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/qwertee.com",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "ZG1QKND8JTT61",
+      "description": "Save on Must-Have Items at Qwertee",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/qwertee.com",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "JOSHTDI",
+      "description": "Save on Must-Have Items at Qwertee",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/qwertee.com",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "PINKPIXIELOU",
+      "description": "Save on Your next Purchase at Qwertee",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/qwertee.com",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
     }
   ]
 }

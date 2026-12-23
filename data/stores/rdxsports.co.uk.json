@@ -12,17 +12,18 @@
       "expiry": "2026-12-31T22:59:00.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/rdxsports.co.uk",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T13:54:38.791Z",
+      "listedAt": "2026-12-23T00:50:55.407Z",
       "verified": true,
       "lastWorkedAt": "2026-12-06T15:44:10.280Z"
     },
@@ -79,11 +80,12 @@
       "expiry": "2027-05-01T22:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/rdxsports.co.uk",
       "addedAt": "2026-11-22T14:01:39.395Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -91,7 +93,574 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-20T12:30:13.101Z",
-      "listedAt": "2026-12-21T13:54:38.791Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "GIFT36",
+      "description": "Enjoy 36% off Storewide with an RDX Coupon at RDX Sports UK",
+      "type": "percentage",
+      "value": 36,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "SAVE10",
+      "description": "Save 10% Off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "10OFF",
+      "description": "Get 10% off Storewide with RDX Voucher Code at RDX Sports UK",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "NEWYEAR",
+      "description": "Save 10% Off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "RDX10",
+      "description": "Enjoy a 10% Discount on Your next Purchase",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "LASTCHANCE",
+      "description": "Save up 10%",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "ARTOFBOXING10",
+      "description": "10% off Sitewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "PANDORA",
+      "description": "Save 10% across the Site",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "SUPERSAVINGS10",
+      "description": "Save 10% across the Site",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "RDXSPORTS10",
+      "description": "Enjoy 10% off Storewide with RDX Discount Code at RDX Sports UK",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "WELCOME20",
+      "description": "10% off Storewide at RDX",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "HOTDEALS1010",
+      "description": "10% off Storewide at RDX Sports UK",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "ACTNOW10",
+      "description": "10% off Everything at RDX",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "SHOPPO10",
+      "description": "10% off on Orders at RDX",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "WD10",
+      "description": "10% off on Orders",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "RDXBLC12",
+      "description": "12% off on Orders at RDX",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "MATEO10",
+      "description": "10% off Qualifying Items at RDX",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "CART10",
+      "description": "10% off Qualifying Items at RDX",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "SIMPLY10",
+      "description": "Enjoy 10% off Select Categories with an RDX Coupon at RDX Sports UK",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "PIQE10",
+      "description": "10% off Qualifying Items at RDX",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "GOLD12",
+      "description": "Enjoy an Additional 12% off with RDX Discount Code for UK Customers",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "SC12",
+      "description": "Enjoy an Extra 12% Discount with an RDX Coupon on Your Shopping",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "10WOSI",
+      "description": "Get 10% off Storewide with the RDX Discount Code",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "COUPERT10",
+      "description": "10% off on Orders",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "NEW10",
+      "description": "Enjoy a 10% Discount on Your next Purchase",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "SUMMER10",
+      "description": "10% off on Orders at RDX",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "HOTDROP",
+      "description": "10% off on Orders",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rdxsports.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
     }
   ]
 }

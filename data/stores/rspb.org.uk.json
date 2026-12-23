@@ -1,0 +1,49 @@
+{
+  "domain": "rspb.org.uk",
+  "name": "Rspb",
+  "category": "general",
+  "codes": [
+    {
+      "code": "GIFT15",
+      "description": "15% off When You Spend £20",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": 20,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rspb.org.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "BLUE26",
+      "description": "26% off Your Orders at Rspb",
+      "type": "percentage",
+      "value": 26,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rspb.org.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    }
+  ]
+}

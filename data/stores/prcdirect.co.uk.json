@@ -55,11 +55,12 @@
       "expiry": "2026-12-02T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/prcdirect.co.uk",
       "addedAt": "2026-11-17T15:12:09.578Z",
-      "lastSeen": "2026-11-27T15:50:24.942Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -67,7 +68,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-16T07:03:51.874Z",
-      "listedAt": null
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "BLACK200",
@@ -79,11 +80,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/prcdirect.co.uk",
       "addedAt": "2026-11-17T15:12:09.578Z",
-      "lastSeen": "2026-12-07T17:48:53.471Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -91,7 +93,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-16T07:06:11.313Z",
-      "listedAt": null
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "BLACK50",
@@ -126,17 +128,18 @@
       "expiry": "2026-12-01T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/prcdirect.co.uk",
       "addedAt": "2026-11-17T15:12:09.578Z",
-      "lastSeen": "2026-11-27T15:50:24.942Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "BLACK10P",
@@ -171,17 +174,18 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/prcdirect.co.uk",
       "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T13:25:03.836Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "BLACK100",
@@ -193,11 +197,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/prcdirect.co.uk",
       "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-12-07T17:48:53.471Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -205,7 +210,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-19T09:57:52.106Z",
-      "listedAt": null
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "BLACK20P",
@@ -217,17 +222,18 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/prcdirect.co.uk",
       "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T13:25:03.836Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "BLACK10",
@@ -313,6 +319,69 @@
         "lastTested": null
       },
       "listedAt": "2026-12-19T23:23:40.091Z"
+    },
+    {
+      "code": "AUTUMN400",
+      "description": "£400 off Orders at PRC Direct",
+      "type": "fixed",
+      "value": 400,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/prcdirect.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "BLACK150",
+      "description": "£150 off Selected Products during Black Friday Sale at PRC Direct",
+      "type": "fixed",
+      "value": 150,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/prcdirect.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "BLACK1000",
+      "description": "£1,000 off Big Screen RGB Televisions Orders at PRC Direct",
+      "type": "fixed",
+      "value": 1,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/prcdirect.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
     }
   ]
 }

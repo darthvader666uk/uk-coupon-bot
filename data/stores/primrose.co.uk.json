@@ -37,17 +37,18 @@
       "sources": [
         "savoo",
         "hukd",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.savoo.co.uk/brands/primrose-discount-codes",
       "addedAt": "2026-09-30T11:55:13.825Z",
-      "lastSeen": "2026-12-04T18:43:07.773Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "AU100",
@@ -60,17 +61,18 @@
       "sources": [
         "savoo",
         "hukd",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.savoo.co.uk/brands/primrose-discount-codes",
       "addedAt": "2026-09-30T11:55:13.825Z",
-      "lastSeen": "2026-12-04T18:43:07.773Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "SHADE20",
@@ -152,17 +154,20 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/primrose.co.uk",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-23T00:50:55.407Z",
+      "verified": true,
+      "lastWorkedAt": "2026-11-13T03:40:17.760Z"
     },
     {
       "code": "GARDEN100",
@@ -680,17 +685,18 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/primrose.co.uk",
       "addedAt": "2026-12-04T18:43:07.773Z",
-      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T17:31:37.342Z",
+      "listedAt": "2026-12-23T00:50:55.407Z",
       "verified": true,
       "lastWorkedAt": "2026-12-09T12:21:15.307Z"
     },
@@ -735,6 +741,48 @@
         "lastTested": null
       },
       "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "WELCOME10",
+      "description": "10% off Selected Items with Primrose Voucher Code",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/primrose.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "BULBS30",
+      "description": "30% off Bulbs Orders at Primrose",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/primrose.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
     }
   ]
 }

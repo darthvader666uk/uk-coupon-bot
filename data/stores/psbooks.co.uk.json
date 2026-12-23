@@ -1,0 +1,28 @@
+{
+  "domain": "psbooks.co.uk",
+  "name": "PS Books",
+  "category": "general",
+  "codes": [
+    {
+      "code": "FLASH10",
+      "description": "Save 10% off Orders",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/psbooks.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    }
+  ]
+}

@@ -12,11 +12,12 @@
       "expiry": "2026-12-31T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/scancom.co.uk",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -24,7 +25,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-03T14:55:52.743Z",
-      "listedAt": "2026-12-21T13:54:38.791Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "SCANCOMVIP",
@@ -209,11 +210,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "couponio"
+        "couponio",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/scancom.co.uk",
       "addedAt": "2026-11-25T16:23:21.938Z",
-      "lastSeen": "2026-12-16T19:04:54.395Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -221,7 +223,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-23T08:23:03.736Z",
-      "listedAt": "2026-12-16T19:04:54.395Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "HUKDEXEC",
@@ -255,11 +257,12 @@
       "expiry": "2026-12-31T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/scancom.co.uk",
       "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -267,7 +270,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-27T14:14:38.174Z",
-      "listedAt": "2026-12-21T13:54:38.791Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "EEUKDEALSGUIDE",
@@ -278,17 +281,18 @@
       "expiry": null,
       "source": "couponio",
       "sources": [
-        "couponio"
+        "couponio",
+        "latestdeals"
       ],
       "url": "https://couponio.uk/store/scancom.co.uk",
       "addedAt": "2026-12-16T15:55:57.827Z",
-      "lastSeen": "2026-12-16T19:04:54.395Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T19:04:54.395Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "SCANCOM5",
@@ -299,17 +303,81 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/scancom.co.uk",
       "addedAt": "2026-12-22T17:31:37.342Z",
-      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T17:31:37.342Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "HUKDMAXED",
+      "description": "Three 1000GB 5G Data SIM for £2.46 per Month at Scancom",
+      "type": "fixed",
+      "value": 2.46,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/scancom.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "HUKDVIRAL",
+      "description": "Up to 64% off Selected SIMs at Scancom",
+      "type": "percentage",
+      "value": 64,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/scancom.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "HUKDSAVE",
+      "description": "EE 30-Day Rolling SIM: Unlimited UK Data, 25GB EU Roaming",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/scancom.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
     }
   ]
 }

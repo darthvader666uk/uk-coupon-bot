@@ -140,17 +140,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/purrandmutt.com",
       "addedAt": "2026-12-22T17:31:37.342Z",
-      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T17:31:37.342Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "COVE20",
@@ -581,17 +582,60 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/purrandmutt.com",
       "addedAt": "2026-12-22T17:31:37.342Z",
-      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T17:31:37.342Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "EARLY26",
+      "description": "20% off at Purr & Mutt on Qualifying Orders",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/purrandmutt.com",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "TREAT10",
+      "description": "10% off at Purr & Mutt on Qualifying Orders",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/purrandmutt.com",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
     }
   ]
 }

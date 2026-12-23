@@ -13,18 +13,19 @@
       "source": "knoji",
       "sources": [
         "knoji",
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://rarelondon.knoji.com/",
       "addedAt": "2026-11-10T14:12:41.909Z",
-      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-22T13:25:03.836Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "WEEKEND15",
@@ -36,18 +37,19 @@
       "source": "knoji",
       "sources": [
         "knoji",
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://rarelondon.knoji.com/",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-22T13:25:03.836Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "WELCOME15",
@@ -90,6 +92,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-22T13:25:03.836Z"
+    },
+    {
+      "code": "BFVIP20",
+      "description": "20% off Qualifying Items at Rare London",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rarelondon.com",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "domain": "rowlandspharmacy.co.uk",
+  "name": "Rowlands Pharmacy",
+  "category": "general",
+  "codes": [
+    {
+      "code": "WELCOME10",
+      "description": "10% off Sitewide at Rowlands Pharmacy",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/rowlandspharmacy.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    }
+  ]
+}

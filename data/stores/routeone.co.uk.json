@@ -100,17 +100,18 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://uk.coupert.com/promo-code/route-one",
       "addedAt": "2026-10-26T14:52:06.363Z",
-      "lastSeen": "2026-12-13T23:26:10.920Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-13T23:26:10.920Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "GOSKATE",
@@ -496,17 +497,18 @@
       "sources": [
         "coupert",
         "wethrift",
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://uk.coupert.com/promo-code/route-one",
       "addedAt": "2026-11-13T08:07:32.444Z",
-      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T17:31:37.342Z",
+      "listedAt": "2026-12-23T00:50:55.407Z",
       "verified": true,
       "lastWorkedAt": "2026-12-05T08:44:37.578Z"
     },
@@ -522,17 +524,18 @@
         "wethrift",
         "coupert",
         "knoji",
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/routeone.co.uk",
       "addedAt": "2026-11-14T16:23:36.263Z",
-      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T17:31:37.342Z",
+      "listedAt": "2026-12-23T00:50:55.407Z",
       "verified": true,
       "lastWorkedAt": "2026-12-05T08:41:42.746Z"
     },
@@ -611,17 +614,18 @@
       "source": "coupert",
       "sources": [
         "coupert",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://uk.coupert.com/promo-code/route-one",
       "addedAt": "2026-11-21T16:57:05.547Z",
-      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T17:31:37.342Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "BF15",
@@ -633,17 +637,18 @@
       "source": "coupert",
       "sources": [
         "coupert",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://uk.coupert.com/promo-code/route-one",
       "addedAt": "2026-11-23T19:50:20.865Z",
-      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T17:31:37.342Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "AUTUMN",
@@ -852,17 +857,18 @@
       "sources": [
         "wethrift",
         "coupert",
-        "couponio"
+        "couponio",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/routeone.co.uk",
       "addedAt": "2026-12-04T18:43:07.773Z",
-      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T17:31:37.342Z"
+      "listedAt": "2026-12-23T00:50:55.407Z"
     },
     {
       "code": "FIRST10",
@@ -947,6 +953,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-22T17:31:37.342Z"
+    },
+    {
+      "code": "AUTUMN15",
+      "description": "15% off Qualifying Items at Route One",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/routeone.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
     }
   ]
 }

@@ -23,6 +23,69 @@
         "lastTested": null
       },
       "listedAt": "2026-12-19T23:23:40.091Z"
+    },
+    {
+      "code": "LOGICPBS5250",
+      "description": "5% off Orders over £250 at Professional Building Supplies",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": 250,
+      "expiry": "2027-12-31T00:00:00.000Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/professionalbuildingsupplies.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "VCUKPBS15450",
+      "description": "£15 off Orders over £450 at Professional Building Supplies",
+      "type": "fixed",
+      "value": 15,
+      "minSpend": 450,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/professionalbuildingsupplies.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "AFF5EXTRACLEAR",
+      "description": "Extra 5% off Clearance Items at Professional Building Supplies",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": "2027-01-01T00:00:00.000Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/professionalbuildingsupplies.co.uk",
+      "addedAt": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T00:50:55.407Z"
     }
   ]
 }
