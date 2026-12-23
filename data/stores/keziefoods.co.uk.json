@@ -1,0 +1,28 @@
+{
+  "domain": "keziefoods.co.uk",
+  "name": "Kezie",
+  "category": "general",
+  "codes": [
+    {
+      "code": "WELCOME10",
+      "description": "Save 10% off Purchase",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/keziefoods.co.uk",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    }
+  ]
+}

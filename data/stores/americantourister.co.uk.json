@@ -79,11 +79,12 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "couponio"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/americantourister.co.uk",
       "addedAt": "2026-12-16T19:04:54.395Z",
-      "lastSeen": "2026-12-16T19:04:54.395Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -91,7 +92,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-12T20:15:36.384Z",
-      "listedAt": "2026-12-16T19:04:54.395Z"
+      "listedAt": "2026-12-23T15:55:12.736Z"
     },
     {
       "code": "EXTRA15",
@@ -113,6 +114,90 @@
         "lastTested": null
       },
       "listedAt": "2026-12-19T11:26:01.758Z"
+    },
+    {
+      "code": "EXTRA10",
+      "description": "American Tourister Summer Discount Code: Extra 10% Off [Including Sale]",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/americantourister.co.uk",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "BD079",
+      "description": "Offer Code: 15% Discount on Travel Insurance with Holiday Extras",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/americantourister.co.uk",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "BDAYUK-K7H9-Z244-HNM5-AXQP",
+      "description": "American Tourister 20% off Birthday Discount",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/americantourister.co.uk",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "BDAYUK-WKDK-WCUH-LIG9-AUYG",
+      "description": "American Tourister 20% off Birthday Discount Code",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/americantourister.co.uk",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
     }
   ]
 }

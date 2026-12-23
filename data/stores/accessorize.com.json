@@ -110,18 +110,19 @@
       "sources": [
         "knoji",
         "wethrift",
-        "hukd"
+        "hukd",
+        "couponio"
       ],
       "url": "https://accessorize.knoji.com/",
       "addedAt": "2026-09-17T10:36:32.615Z",
-      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-22T13:25:03.836Z",
+      "listedAt": "2026-12-23T15:55:12.736Z",
       "lastWorkedAt": "2026-12-19T10:11:53.580Z"
     },
     {
@@ -135,18 +136,19 @@
       "sources": [
         "knoji",
         "savoo",
-        "hukd"
+        "hukd",
+        "couponio"
       ],
       "url": "https://accessorize.knoji.com/",
       "addedAt": "2026-10-28T12:04:45.735Z",
-      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-22T13:25:03.836Z",
+      "listedAt": "2026-12-23T15:55:12.736Z",
       "lastWorkedAt": "2026-12-19T10:14:07.357Z"
     },
     {
@@ -534,6 +536,90 @@
         "lastTested": null
       },
       "listedAt": "2026-12-13T01:51:01.735Z"
+    },
+    {
+      "code": "WELCOME15",
+      "description": "15% Available Now at Accessorize No Email Required",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/accessorize.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "ACCZ10WEL",
+      "description": "accessorize.com Is Offering 10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/accessorize.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "CYBER30",
+      "description": "Snatch 30% off Your Order with Accessorize Discount Code",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/accessorize.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "CYBER25",
+      "description": "Score 25% off with Coupon at Accessorize",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/accessorize.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
     }
   ]
 }

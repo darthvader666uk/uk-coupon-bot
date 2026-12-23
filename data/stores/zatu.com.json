@@ -82,17 +82,18 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "couponio"
       ],
       "url": "https://www.coupert.com/store/board-game.co.uk",
       "addedAt": "2026-10-07T12:39:06.346Z",
-      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T16:43:01.501Z"
+      "listedAt": "2026-12-23T15:55:12.736Z"
     },
     {
       "code": "EDGE10",
@@ -456,6 +457,132 @@
       "verified": true,
       "lastWorkedAt": "2026-12-22T05:49:41.914Z",
       "listedAt": "2026-12-22T13:25:03.836Z"
+    },
+    {
+      "code": "KRAKEN10",
+      "description": "Enjoy 10% off All Your Purchases",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/zatu.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "FINAL10",
+      "description": "Zatu Games 10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/zatu.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "FLAME10",
+      "description": "Zatu Games Voucher: Get 10% off Your Purchase",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/zatu.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "QUACKS",
+      "description": "Zatu Games Promo Code: All Your Purchases Get 5% off",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/zatu.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "GETDEAL15",
+      "description": "15% off with Email Sign up - Zatu Voucher Code",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/zatu.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "AUTUMN10",
+      "description": "10% off First Order Zatu Voucher Code",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/zatu.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
     }
   ]
 }

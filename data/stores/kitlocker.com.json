@@ -167,11 +167,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "knoji"
+        "knoji",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/kitlocker.com",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-11-30T17:43:12.233Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -179,7 +180,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-24T11:47:25.059Z",
-      "listedAt": "2026-11-14T12:52:43.546Z"
+      "listedAt": "2026-12-23T15:55:12.736Z"
     },
     {
       "code": "BLACKFRIDAY",
@@ -211,11 +212,12 @@
       "expiry": "2026-11-27T23:59:00.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/kitlocker.com",
       "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-11-30T17:43:12.233Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -223,7 +225,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-28T07:10:23.461Z",
-      "listedAt": null
+      "listedAt": "2026-12-23T15:55:12.736Z"
     },
     {
       "code": "WINTER",
@@ -257,11 +259,12 @@
       "expiry": "2026-11-30T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/kitlocker.com",
       "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-11-30T17:43:12.233Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -269,7 +272,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-19T15:16:40.028Z",
-      "listedAt": null
+      "listedAt": "2026-12-23T15:55:12.736Z"
     },
     {
       "code": "XMAS10",
@@ -280,11 +283,12 @@
       "expiry": "2026-12-12T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/kitlocker.com",
       "addedAt": "2026-12-12T21:26:42.535Z",
-      "lastSeen": "2026-12-12T21:26:42.535Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -292,7 +296,427 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-10T11:41:00.370Z",
-      "listedAt": null
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "EXTRA10",
+      "description": "Kitlocker Black Friday Sale - Extra 10% off Everything",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/kitlocker.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "PWL5OFF",
+      "description": "5% off Your Purchases at Kitlocker",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/kitlocker.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "BFWELKRWT2S",
+      "description": "10% off Orders at Kitlocker",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/kitlocker.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "PAYDAY10",
+      "description": "10% Off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/kitlocker.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "PAYDAY5",
+      "description": "£5 off Orders over £70 at Kitlocker",
+      "type": "fixed",
+      "value": 5,
+      "minSpend": 70,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/kitlocker.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "LOCKERSAVE10",
+      "description": "10% off Your Order at Kitlocker",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/kitlocker.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "FLASHYCB",
+      "description": "10% off Storewide at Kitlocker",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/kitlocker.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "CAPTURE5",
+      "description": "5% off Orders at Kitlocker",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/kitlocker.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "CAB6PNPHRZDW",
+      "description": "5% off Storewide at Kitlocker",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/kitlocker.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "OPMQB15",
+      "description": "Up to 15% off Clearance Items at Kitlocker",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/kitlocker.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "NTOB5",
+      "description": "5% off First Orders at Kitlocker",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/kitlocker.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "AH5BLCY5C",
+      "description": "5% off Orders at Kitlocker",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/kitlocker.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "MATCHKIT10",
+      "description": "10% off Orders at Kitlocker",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/kitlocker.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "CIQZWC25",
+      "description": "£25 off Orders over £80 at Kitlocker",
+      "type": "fixed",
+      "value": 25,
+      "minSpend": 80,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/kitlocker.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "PARKSHIP",
+      "description": "Free Delivery on Adult Park Set Orders at Kitlocker",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/kitlocker.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "HUKDSET",
+      "description": "Free Delivery on Adult Park Set Orders at Kitlocker",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/kitlocker.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "JACKETS10",
+      "description": "10% off Men's Jackets at Kitlocker",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/kitlocker.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "JUSTFORYOU",
+      "description": "Free Shipping on Selected Items at Kitlocker",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/kitlocker.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "SOCKSHIP",
+      "description": "Kitlocker: Nike Socks 6-Pack for £14.99, plus Free-Delivery Promo Code",
+      "type": "fixed",
+      "value": 14.99,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/kitlocker.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
+    },
+    {
+      "code": "FREEDELIVERY",
+      "description": "Kitlocker Free UK Delivery Offer",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/kitlocker.com",
+      "addedAt": "2026-12-23T15:55:12.736Z",
+      "lastSeen": "2026-12-23T15:55:12.736Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T15:55:12.736Z"
     }
   ]
 }
