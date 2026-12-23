@@ -13,17 +13,18 @@
       "source": "latestdeals",
       "sources": [
         "latestdeals",
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/dvf.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-23T13:09:26.453Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T13:09:26.453Z"
+      "listedAt": "2026-12-23T17:13:19.596Z"
     },
     {
       "code": "FRIENDS25",
@@ -139,17 +140,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/dvf.com",
       "addedAt": "2026-12-18T12:04:15.403Z",
-      "lastSeen": "2026-12-23T13:09:26.453Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T13:09:26.453Z"
+      "listedAt": "2026-12-23T17:13:19.596Z"
     },
     {
       "code": "GRACE15",
@@ -160,17 +162,123 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/dvf.com",
       "addedAt": "2026-12-18T12:04:15.403Z",
-      "lastSeen": "2026-12-23T13:09:26.453Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T13:09:26.453Z"
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "THELOVELIST",
+      "description": "15% off storewide",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dvf.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "SUNNY20",
+      "description": "20% off",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dvf.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "DVF20",
+      "description": "Take 20% off Dresses at Diane von Furstenberg with code DVF20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dvf.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "DRESSES20",
+      "description": "Take 20% off dresses at DVF with code DRESSES20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dvf.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "FESTIVE20",
+      "description": "Get 20% off sitewide at DVF with code FESTIVE20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dvf.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
     }
   ]
 }

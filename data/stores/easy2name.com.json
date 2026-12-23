@@ -75,17 +75,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/easy2name.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-18T23:54:50.424Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-18T23:54:50.424Z"
+      "listedAt": "2026-12-23T17:13:19.596Z"
     },
     {
       "code": "AMYGEORGIA15",
@@ -96,17 +97,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/easy2name.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-18T23:54:50.424Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-18T23:54:50.424Z"
+      "listedAt": "2026-12-23T17:13:19.596Z"
     },
     {
       "code": "BUCKLEY15",
@@ -138,17 +140,18 @@
       "expiry": "2026-12-18T23:59:59.999Z",
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/easy2name.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-18T23:54:50.424Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-18T23:54:50.424Z"
+      "listedAt": "2026-12-23T17:13:19.596Z"
     },
     {
       "code": "BDAYDEAL",
@@ -180,17 +183,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/easy2name.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-18T23:54:50.424Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-18T23:54:50.424Z"
+      "listedAt": "2026-12-23T17:13:19.596Z"
     },
     {
       "code": "FLASH25",
@@ -212,6 +216,426 @@
         "lastTested": null
       },
       "listedAt": "2026-12-18T23:54:50.424Z"
+    },
+    {
+      "code": "KEVINANDCRAIG15",
+      "description": "Save 15% on your order at Easy2Name with code KEVINANDCRAIG15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easy2name.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "SARAHBARKER15",
+      "description": "Use code SARAHBARKER15 to save on your order at Easy2Name.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easy2name.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "HOMEATBENTINCK15",
+      "description": "Use discount code HOMEATBENTINCK15 to save on your order at Easy2Name.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easy2name.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "E2N-26CLO",
+      "description": "Get free shipping on your entire order at Easy2Name with code E2N-26CLO.",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easy2name.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "E2N-BF-26",
+      "description": "Take 25% off at Easy2Name with code E2N-BF-26.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easy2name.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "OUSMAN15",
+      "description": "Save 15% on your order at Easy2Name with code OUSMAN15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easy2name.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "FDSHAREME",
+      "description": "Save 10% on your order at Easy2Name with code FDSHAREME.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easy2name.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "JADEM15",
+      "description": "15% off",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easy2name.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "E2N-GIFT26",
+      "description": "Get 15% off your entire order at Easy2Name with code E2N-GIFT26.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easy2name.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "BLACK25",
+      "description": "Get 25% off everything at easy2namelabels with code BLACK25.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easy2name.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "LIV15",
+      "description": "Get 15% off at Easy2Name with code LIV15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easy2name.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "NORFOLKCOUNTRYMUM15",
+      "description": "15% off your order",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easy2name.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "E2N-NEW26",
+      "description": "10% off the entire range",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easy2name.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "E2N-SINGLE26",
+      "description": "Get 20% off the entire range at Easy2Name with code E2N-SINGLE26.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easy2name.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "E2N-SPOOKY26",
+      "description": "Get 20% off the entire range at Easy2Name with code E2N-SPOOKY26.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easy2name.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "E2N-BEST26",
+      "description": "Get 15% off plus free shipping on your entire range at Easy2Name with code E2N-BEST26.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easy2name.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "E2N-LAST26",
+      "description": "Get 25% off the entire range at Easy2Name with code E2N-LAST26.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easy2name.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "SARAHSFAMILTRAVELS15",
+      "description": "Save 15% on your order at Easy2Name with code SARAHSFAMILTRAVELS15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easy2name.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "E2N-26EARLY",
+      "description": "25% off",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easy2name.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "E2N-LOST26",
+      "description": "Get 20% off your entire assortment at Easy2Name with code E2N-LOST26.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easy2name.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
     }
   ]
 }

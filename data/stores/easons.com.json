@@ -12,17 +12,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/easons.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-18T23:54:50.424Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-18T23:54:50.424Z"
+      "listedAt": "2026-12-23T17:13:19.596Z"
     },
     {
       "code": "COMEBACK10",
@@ -33,17 +34,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/easons.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-18T23:54:50.424Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-18T23:54:50.424Z"
+      "listedAt": "2026-12-23T17:13:19.596Z"
     },
     {
       "code": "GIFT2",
@@ -75,11 +77,12 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/easons.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-18T23:54:50.424Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -87,7 +90,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-15T07:14:58.166Z",
-      "listedAt": "2026-12-18T23:54:50.424Z"
+      "listedAt": "2026-12-23T17:13:19.596Z"
     },
     {
       "code": "HELLO10",
@@ -130,6 +133,279 @@
         "lastTested": null
       },
       "listedAt": "2026-12-18T23:54:50.424Z"
+    },
+    {
+      "code": "EML15PRY",
+      "description": "15% off storewide",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easons.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "SCHOOLBOOKS",
+      "description": "5% off everything",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easons.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "FD10",
+      "description": "10% off A Lethal Legacy book",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easons.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "BOOK25",
+      "description": "25% off thousands of titles, including Books",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easons.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "SPORT20",
+      "description": "Get 20% off selected sports pre-orders at Eason with code SPORT20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easons.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "KIDS20",
+      "description": "20% off Children's & Teen books",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easons.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "SAVE10",
+      "description": "10% off Yankee Candle",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easons.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "SPRING20",
+      "description": "20% off Spring Titles",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easons.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "EASONBF30",
+      "description": "30% off storewide",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easons.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "BF2026",
+      "description": "Get an extra discount on any qualifying basket at Eason with code BF2026.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easons.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "SPRING25",
+      "description": "25% off top new paperback titles",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easons.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "BOOK30",
+      "description": "30% off thousands of Non-stickered Books",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easons.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "OCT20",
+      "description": "Get 20% off October pre-order selections at Eason with code OCT20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/easons.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
     }
   ]
 }

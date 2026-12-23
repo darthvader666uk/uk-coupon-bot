@@ -35,17 +35,18 @@
       "source": "latestdeals",
       "sources": [
         "latestdeals",
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/entirelypets.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-23T13:09:26.453Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T13:09:26.453Z"
+      "listedAt": "2026-12-23T17:13:19.596Z"
     },
     {
       "code": "NOITCH",
@@ -57,17 +58,18 @@
       "source": "latestdeals",
       "sources": [
         "latestdeals",
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/entirelypets.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-18T23:54:50.424Z"
+      "listedAt": "2026-12-23T17:13:19.596Z"
     },
     {
       "code": "EP10",
@@ -78,17 +80,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/entirelypets.com",
       "addedAt": "2026-12-18T12:04:15.403Z",
-      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-23T17:13:19.596Z"
     },
     {
       "code": "CART12",
@@ -141,17 +144,165 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/entirelypets.com",
       "addedAt": "2026-12-19T11:26:01.758Z",
-      "lastSeen": "2026-12-23T13:09:26.453Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T13:09:26.453Z"
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "10OFF55",
+      "description": "Use code 10OFF55 to save on your order at Entirely Pets.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/entirelypets.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "20OFF105",
+      "description": "Use code 20off105 to save on your order at Entirely Pets.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/entirelypets.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "NEW10",
+      "description": "Save 10% on your order at Entirely Pets with code new10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/entirelypets.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "SOCIAL15",
+      "description": "Save 15% on your order at Entirely Pets with code SOCIAL15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/entirelypets.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "HEALTHY10",
+      "description": "Save 10% on your order at Entirely Pets with code HEALTHY10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/entirelypets.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "SALE15",
+      "description": "Save 15% on your order at Entirely Pets with code SALE15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/entirelypets.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "MEMDAY20",
+      "description": "20% off trusted pet wellness essentials",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/entirelypets.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
     }
   ]
 }

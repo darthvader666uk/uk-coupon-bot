@@ -441,17 +441,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/equipfoods.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-18T23:54:50.424Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-18T23:54:50.424Z"
+      "listedAt": "2026-12-23T17:13:19.596Z"
     },
     {
       "code": "MACKENZIEWELLNESS",
@@ -614,11 +615,12 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "wethrift"
       ],
       "url": "https://www.coupert.com/store/equipfoods.com",
       "addedAt": "2026-12-18T12:04:15.403Z",
-      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -626,7 +628,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-18T00:00:00Z",
-      "listedAt": "2026-12-18T12:04:15.403Z"
+      "listedAt": "2026-12-23T17:13:19.596Z"
     },
     {
       "code": "WELCOME10",
@@ -936,11 +938,12 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "wethrift"
       ],
       "url": "https://www.coupert.com/store/equipfoods.com",
       "addedAt": "2026-12-18T12:04:15.403Z",
-      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -948,7 +951,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-17T00:00:00Z",
-      "listedAt": "2026-12-18T12:04:15.403Z"
+      "listedAt": "2026-12-23T17:13:19.596Z"
     },
     {
       "code": "SFFQTPBQ",
@@ -972,6 +975,468 @@
       "verified": true,
       "lastWorkedAt": "2026-12-16T00:00:00Z",
       "listedAt": "2026-12-18T12:04:15.403Z"
+    },
+    {
+      "code": "DANA15",
+      "description": "Save on your order at Equip with coupon code DANA15.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "MOM247",
+      "description": "Save 25% on your order at Equip Foods with code MOM247.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "MEGANN",
+      "description": "Take 15% off your first order at equipfoods with code MEGANN.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "SERENA",
+      "description": "Save on your order at Equip with code SERENA.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "HOMEWITHNOELLE",
+      "description": "Get up to 40% off sitewide at Equip Foods with code HOMEWITHNOELLE, including 40% off new subscriptions.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "KELLYDEFEE",
+      "description": "Save on your order at equip with code KELLYDEFEE.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "MARIAMEQUIP",
+      "description": "Get 30% off at Equip Foods with code MARIAMEQUIP.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "LULUGODIN",
+      "description": "Save on your order at equipfoods with code LULUGODIN.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "KETOMARY",
+      "description": "Use code KETOMARY to save on your order at Equip Foods.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "MARYBETH",
+      "description": "Apply code MARYBETH to save 20% on your order at equipfoods.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "SOPH15",
+      "description": "Use code SOPH15 to save on Equip protein at Equip Foods.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "THREESPROUTS",
+      "description": "Save on your order at Equip with code THREESPROUTS.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "PAULNORDGRENFIT",
+      "description": "Apply code PAULNORDGRENFIT to save 15% at Equip Foods.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "LUISAPUIG",
+      "description": "Take 40% off at Equip Foods with code LUISAPUIG.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "MARGARETSPRING",
+      "description": "Save on your order at Equip Foods with code MARGARETSPRING.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "THECARNITARIAN",
+      "description": "Save 20% on Banana Prime Protein at Equip Foods with code THECARNITARIAN.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "PRIMALFOX",
+      "description": "Save on your order at Equip with code PRIMALFOX.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "MAMABEAR",
+      "description": "Apply code MAMABEAR to get up to 30% off your order at Equip Foods.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "JKLINE",
+      "description": "Get 40% off your first subscription order at equipfoods.com with code JKLINE.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "BROOKLYNB24",
+      "description": "Take an extra 15% off at Equip Foods with code BROOKLYNB24.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "IHACKEDDIABETES",
+      "description": "Apply discount code IHACKEDDIABETES to save 40% on your Equip Foods order.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
+    },
+    {
+      "code": "AIDENLEMON20",
+      "description": "Save 15% on your order at Equip with code AIDENLEMON20.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/equipfoods.com",
+      "addedAt": "2026-12-23T17:13:19.596Z",
+      "lastSeen": "2026-12-23T17:13:19.596Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T17:13:19.596Z"
     }
   ]
 }
