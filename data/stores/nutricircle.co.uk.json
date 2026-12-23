@@ -17,15 +17,15 @@
       ],
       "url": "https://www.coupert.com/store/nutricircle.co.uk",
       "addedAt": "2026-09-17T10:36:32.615Z",
-      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-23T13:09:26.453Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-12-20T00:00:00Z",
-      "listedAt": "2026-12-20T11:29:31.180Z"
+      "lastWorkedAt": "2026-12-23T00:00:00Z",
+      "listedAt": "2026-12-23T13:09:26.453Z"
     },
     {
       "code": "NUTRIFIRST",
@@ -41,7 +41,7 @@
       ],
       "url": "https://www.coupert.com/store/nutricircle.co.uk",
       "addedAt": "2026-09-20T10:20:57.109Z",
-      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-23T13:09:26.453Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -49,7 +49,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-29T00:00:00Z",
-      "listedAt": "2026-12-20T11:29:31.180Z"
+      "listedAt": "2026-12-23T13:09:26.453Z"
     },
     {
       "code": "BARSEXTRA10",
@@ -110,15 +110,15 @@
       ],
       "url": "https://www.coupert.com/store/nutricircle.co.uk",
       "addedAt": "2026-12-20T11:29:31.180Z",
-      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-23T13:09:26.453Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-12-20T00:00:00Z",
-      "listedAt": "2026-12-20T11:29:31.180Z"
+      "lastWorkedAt": "2026-12-23T00:00:00Z",
+      "listedAt": "2026-12-23T13:09:26.453Z"
     },
     {
       "code": "PRE10",
@@ -139,7 +139,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-20T11:29:31.180Z"
+      "listedAt": null
     },
     {
       "code": "DE-PHDSMARTBAR",
@@ -154,15 +154,15 @@
       ],
       "url": "https://www.coupert.com/store/nutricircle.co.uk",
       "addedAt": "2026-12-20T11:29:31.180Z",
-      "lastSeen": "2026-12-20T11:29:31.180Z",
+      "lastSeen": "2026-12-23T13:09:26.453Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-12-16T00:00:00Z",
-      "listedAt": "2026-12-20T11:29:31.180Z"
+      "lastWorkedAt": "2026-12-22T00:00:00Z",
+      "listedAt": "2026-12-23T13:09:26.453Z"
     },
     {
       "code": "VOUCHER20",
@@ -183,7 +183,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-20T11:29:31.180Z"
+      "listedAt": null
     },
     {
       "code": "SAVING5",
@@ -204,7 +204,53 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-20T11:29:31.180Z"
+      "listedAt": null
+    },
+    {
+      "code": "DE-EHP2FOR20",
+      "description": "All Shoppers Get 20% Off at Nutricircle",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/nutricircle.co.uk",
+      "addedAt": "2026-12-23T13:09:26.453Z",
+      "lastSeen": "2026-12-23T13:09:26.453Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-22T00:00:00Z",
+      "listedAt": "2026-12-23T13:09:26.453Z"
+    },
+    {
+      "code": "MIA5",
+      "description": "All Shoppers Get 5% Off Eligible Nutricircle Orders",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/nutricircle.co.uk",
+      "addedAt": "2026-12-23T13:09:26.453Z",
+      "lastSeen": "2026-12-23T13:09:26.453Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-23T00:00:00Z",
+      "listedAt": "2026-12-23T13:09:26.453Z"
     }
   ]
 }

@@ -138,17 +138,39 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "caramel"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/pureelectric.com",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T13:09:26.453Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T00:50:55.407Z"
+      "listedAt": "2026-12-23T13:09:26.453Z"
+    },
+    {
+      "code": "ADBT4",
+      "description": "Get 10% off your purchase sitewide using a coupon code on your cart at Pure Electric.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/pureelectric.com",
+      "addedAt": "2026-12-23T13:09:26.453Z",
+      "lastSeen": "2026-12-23T13:09:26.453Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T13:09:26.453Z"
     }
   ]
 }

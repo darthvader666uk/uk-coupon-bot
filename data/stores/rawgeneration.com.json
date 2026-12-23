@@ -54,17 +54,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "caramel"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/rawgeneration.com",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-23T13:09:26.453Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T00:50:55.407Z"
+      "listedAt": "2026-12-23T13:09:26.453Z"
     },
     {
       "code": "TAILYNNVICTORIA",
@@ -296,6 +297,48 @@
         "lastTested": null
       },
       "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "WELCOME15",
+      "description": "Get 15% off your purchase using a coupon code in your cart at Raw Generation.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/rawgeneration.com",
+      "addedAt": "2026-12-23T13:09:26.453Z",
+      "lastSeen": "2026-12-23T13:09:26.453Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T13:09:26.453Z"
+    },
+    {
+      "code": "SUMMERSHIP",
+      "description": "Score amazing summer savings with free shipping on Juice Cleanses and Green Packs at RawGeneration.com with this promo code. Refresh and rejuvenate your body with their delicious and nutritious",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/rawgeneration.com",
+      "addedAt": "2026-12-23T13:09:26.453Z",
+      "lastSeen": "2026-12-23T13:09:26.453Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-23T13:09:26.453Z"
     }
   ]
 }
