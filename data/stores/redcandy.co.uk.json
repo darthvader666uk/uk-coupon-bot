@@ -12,17 +12,417 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/redcandy.co.uk",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T00:50:55.407Z"
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "FIVEALIVE",
+      "description": "5% off Orders over £55",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": 55,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/redcandy.co.uk",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "WELCOME10",
+      "description": "Save 5% on your order at Red Candy with code WELCOME10.",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/redcandy.co.uk",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "AGGIE10",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/redcandy.co.uk",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "ROW20",
+      "description": "20% off orders over £57.99",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": 57.99,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/redcandy.co.uk",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "WETHRIFT5",
+      "description": "5% off",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/redcandy.co.uk",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "RCNEW5",
+      "description": "Extra 5% OFF",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/redcandy.co.uk",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "RCSAVER5",
+      "description": "5% off your purchase",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/redcandy.co.uk",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "BLACKFRIDAYFUN",
+      "description": "10% off + Free Shipping",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/redcandy.co.uk",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "FUNNYFRIDAY",
+      "description": "10% off EVERYTHING",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/redcandy.co.uk",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "STEPH10",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/redcandy.co.uk",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "HAYLEY10",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/redcandy.co.uk",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "HELEN10",
+      "description": "10% off Sitewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/redcandy.co.uk",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "RACHY10",
+      "description": "10% off Sitewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/redcandy.co.uk",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "HEIDI10",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/redcandy.co.uk",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "SPLURGE10",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/redcandy.co.uk",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "LOVELYLOU10",
+      "description": "10% off your order",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/redcandy.co.uk",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "YOMAMA",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/redcandy.co.uk",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "TURNBACKTIME",
+      "description": "10% OFF ALL CLOCKS",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/redcandy.co.uk",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "SAVEFIVE",
+      "description": "5% off with discount code",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/redcandy.co.uk",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
     }
   ]
 }

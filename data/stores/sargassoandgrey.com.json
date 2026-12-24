@@ -12,17 +12,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/sargassoandgrey.com",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T00:50:55.407Z"
+      "listedAt": "2026-12-24T17:08:32.285Z"
     },
     {
       "code": "ROGERCOVERT",
@@ -33,17 +34,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/sargassoandgrey.com",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T00:50:55.407Z"
+      "listedAt": "2026-12-24T17:08:32.285Z"
     },
     {
       "code": "PLATFORMS25",
@@ -54,17 +56,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/sargassoandgrey.com",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T00:50:55.407Z"
+      "listedAt": "2026-12-24T17:08:32.285Z"
     },
     {
       "code": "ESME30",
@@ -128,6 +131,174 @@
         "lastTested": null
       },
       "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "NEW10",
+      "description": "10% off storewide - Shoes",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sargassoandgrey.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "FIRST10",
+      "description": "10% off storewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sargassoandgrey.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "HOANGNGUYENNGOC",
+      "description": "Save £15 on your order at Sargasso & Grey with code HOANGNGUYENNGOC.",
+      "type": "fixed",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sargassoandgrey.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "WELCOME",
+      "description": "Save 10% on your order at Sargasso & Grey with code Welcome.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sargassoandgrey.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "PHONGK",
+      "description": "Save 10% on your order at Sargasso & Grey with code PHONGK.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sargassoandgrey.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "10OFF",
+      "description": "Save 10% on your order at Sargasso & Grey with code 10off.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sargassoandgrey.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "PRETTYBIGSHOES10",
+      "description": "Save 10% on your order at Sargasso & Grey with code PRETTYBIGSHOES10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sargassoandgrey.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "LORI30",
+      "description": "Take 30% off the LORI collection at Sargasso & Grey with code LORI30.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sargassoandgrey.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
     }
   ]
 }

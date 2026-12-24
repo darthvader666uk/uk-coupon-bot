@@ -159,17 +159,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/pureprescriptions.com",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T00:50:55.407Z"
+      "listedAt": "2026-12-24T17:08:32.285Z"
     },
     {
       "code": "NAC20",
@@ -243,17 +244,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/pureprescriptions.com",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T00:50:55.407Z"
+      "listedAt": "2026-12-24T17:08:32.285Z"
     },
     {
       "code": "REFRESH20",
@@ -285,17 +287,123 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/pureprescriptions.com",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T00:50:55.407Z"
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "WOMENSDAY20",
+      "description": "Take 20% off at Pure Prescriptions with code WOMENSDAY20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pureprescriptions.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "WELLNESS15",
+      "description": "Save 15% on select items at Pure Prescriptions with code WELLNESS15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pureprescriptions.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "PURE10",
+      "description": "Save 10% on select items at Pure Prescriptions with code Pure10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pureprescriptions.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "MINTED20",
+      "description": "Take 20% off Newgreens Minted at Pure Prescriptions with code MINTED20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pureprescriptions.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "SCHOOL20",
+      "description": "Take 20% off select items at Pure Prescriptions with code SCHOOL20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pureprescriptions.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
     }
   ]
 }

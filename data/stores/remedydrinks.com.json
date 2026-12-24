@@ -12,17 +12,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/remedydrinks.com",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T00:50:55.407Z"
+      "listedAt": "2026-12-24T17:08:32.285Z"
     },
     {
       "code": "SAMWOOD",
@@ -33,17 +34,249 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/remedydrinks.com",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T00:50:55.407Z"
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "KEEPER20",
+      "description": "Save 20% on your order at Remedy Drinks with code KEEPER20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/remedydrinks.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "GINGERBEER15",
+      "description": "Save 15% on your order at Remedy Drinks with code GINGERBEER15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/remedydrinks.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "AFTERYAY",
+      "description": "Save 20% on your order at Remedy Drinks with code afteryay.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/remedydrinks.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "REM96471",
+      "description": "Save 15% on your order at Remedy Drinks with code rem96471.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/remedydrinks.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "TRYBOOCH",
+      "description": "Save 30% on your order at Remedy Drinks with code TRYBOOCH.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/remedydrinks.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "CBA25",
+      "description": "Save 25% on your order at Remedy Drinks with code CBA25.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/remedydrinks.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "COMEBACK",
+      "description": "20% off storewide - Drinks",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/remedydrinks.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "REMEDY15",
+      "description": "15% off + Free Shipping",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/remedydrinks.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "FINDER15",
+      "description": "10% off storewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/remedydrinks.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "MISSEDYOU",
+      "description": "10% Off Storewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/remedydrinks.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
+    },
+    {
+      "code": "REM4693",
+      "description": "15% off select items - Mixed Case",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/remedydrinks.com",
+      "addedAt": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T17:08:32.285Z"
     }
   ]
 }
