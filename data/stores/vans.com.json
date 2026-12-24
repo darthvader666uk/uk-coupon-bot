@@ -33,17 +33,18 @@
       "expiry": null,
       "source": "couponio",
       "sources": [
-        "couponio"
+        "couponio",
+        "latestdeals"
       ],
       "url": "https://couponio.uk/store/vans.com",
       "addedAt": "2026-12-20T14:31:03.189Z",
-      "lastSeen": "2026-12-24T00:45:27.207Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-24T00:45:27.207Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "EXTRA20",
@@ -180,17 +181,18 @@
       "expiry": null,
       "source": "couponio",
       "sources": [
-        "couponio"
+        "couponio",
+        "latestdeals"
       ],
       "url": "https://couponio.uk/store/vans.com",
       "addedAt": "2026-12-20T14:31:03.189Z",
-      "lastSeen": "2026-12-24T00:45:27.207Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-24T00:45:27.207Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "FAMILY10",
@@ -222,17 +224,186 @@
       "expiry": null,
       "source": "couponio",
       "sources": [
-        "couponio"
+        "couponio",
+        "latestdeals"
       ],
       "url": "https://couponio.uk/store/vans.com",
       "addedAt": "2026-12-20T14:31:03.189Z",
-      "lastSeen": "2026-12-24T00:45:27.207Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-24T00:45:27.207Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "SINGLESDAY",
+      "description": "Save 11% across the Site",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/vans.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "VANS-FF-HO21",
+      "description": "Up to 25% off Orders at Vans",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/vans.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "CCUM-6TL4-CP",
+      "description": "£15 off £75+ Orders at Vans",
+      "type": "fixed",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/vans.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "WELCOME20",
+      "description": "20% off First Orders at Vans",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/vans.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "FLASH20",
+      "description": "Up to 20% off All Orders at Vans",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/vans.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "LAST10",
+      "description": "10% off Sitewide on All Purchases at Vans",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/vans.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "JUNTOS2857",
+      "description": "Save on All Items Today at Vans",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/vans.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "548J5",
+      "description": "10% off Orders over £100 with Vans Card at Vans",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": 100,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/vans.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
     }
   ]
 }

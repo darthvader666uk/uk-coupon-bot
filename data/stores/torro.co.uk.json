@@ -33,17 +33,18 @@
       "expiry": null,
       "source": "couponio",
       "sources": [
-        "couponio"
+        "couponio",
+        "latestdeals"
       ],
       "url": "https://couponio.uk/store/torro.co.uk",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-20T23:37:25.950Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-20T23:37:25.950Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "AUGUST15",
@@ -75,17 +76,18 @@
       "expiry": null,
       "source": "couponio",
       "sources": [
-        "couponio"
+        "couponio",
+        "latestdeals"
       ],
       "url": "https://couponio.uk/store/torro.co.uk",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-20T23:37:25.950Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-20T23:37:25.950Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "XMAS-MONOGRAM",
@@ -149,6 +151,69 @@
         "lastTested": null
       },
       "listedAt": "2026-12-22T13:25:03.836Z"
+    },
+    {
+      "code": "COUPERT10",
+      "description": "10% off on Orders",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/torro.co.uk",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "UP-PLAYWITHKELSEY-10OFF",
+      "description": "Up to 10% off at Torro",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/torro.co.uk",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "BFCM2026",
+      "description": "15% off Qualifying Items at Torro",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/torro.co.uk",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
     }
   ]
 }

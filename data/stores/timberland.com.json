@@ -376,17 +376,18 @@
       "expiry": null,
       "source": "couponio",
       "sources": [
-        "couponio"
+        "couponio",
+        "latestdeals"
       ],
       "url": "https://couponio.uk/store/timberland.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-20T23:37:25.950Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-20T23:37:25.950Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "AFFDE25FALL",
@@ -597,6 +598,71 @@
         "lastTested": null
       },
       "listedAt": "2026-12-24T13:18:22.340Z"
+    },
+    {
+      "code": "TBLSINGLESDAY26",
+      "description": "Timberland 22% off Selected Styles Discount Code",
+      "type": "percentage",
+      "value": 22,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/timberland.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-06T22:17:39.327Z",
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "CMNTBDY5QP7QQN4",
+      "description": "Timberland 10% Birthday Discount Code",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": "2026-12-31T23:59:59.999Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/timberland.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "CEP4MDU523",
+      "description": "Up to 15% off Sitewide at Timberland",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/timberland.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
     }
   ]
 }

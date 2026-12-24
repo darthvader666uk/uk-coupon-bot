@@ -23,6 +23,48 @@
         "lastTested": null
       },
       "listedAt": "2026-12-23T13:09:26.453Z"
+    },
+    {
+      "code": "TILES300",
+      "description": "10% off Tiles and Tiling Orders over £300 at VictoriaPlum",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": 300,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/victoriaplum.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "FURN10",
+      "description": "Extra 10% off Bathroom Furniture Orders at VictoriaPlum",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/victoriaplum.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
     }
   ]
 }

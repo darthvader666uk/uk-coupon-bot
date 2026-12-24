@@ -1,0 +1,28 @@
+{
+  "domain": "vitaminshoppe.com",
+  "name": "The Vitamin Shoppe",
+  "category": "general",
+  "codes": [
+    {
+      "code": "NOTSCARY",
+      "description": "£10 off £75, £20 off £120 Orders at Vitamin Shoppe",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/vitaminshoppe.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    }
+  ]
+}

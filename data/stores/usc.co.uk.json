@@ -12,17 +12,18 @@
       "expiry": "2026-11-30T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/usc.co.uk",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-12-24T13:18:22.340Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-24T13:18:22.340Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "FREEPERS",
@@ -33,11 +34,12 @@
       "expiry": "2026-12-03T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/usc.co.uk",
       "addedAt": "2026-11-25T16:23:21.938Z",
-      "lastSeen": "2026-12-02T00:35:44.303Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -45,7 +47,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-24T12:51:42.222Z",
-      "listedAt": null
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "TOUR10",
@@ -119,17 +121,18 @@
       "expiry": null,
       "source": "couponio",
       "sources": [
-        "couponio"
+        "couponio",
+        "latestdeals"
       ],
       "url": "https://couponio.uk/store/usc.co.uk",
       "addedAt": "2026-12-20T14:31:03.189Z",
-      "lastSeen": "2026-12-24T00:45:27.207Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-24T00:45:27.207Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "STUDENT10",
@@ -172,6 +175,92 @@
         "lastTested": null
       },
       "listedAt": "2026-12-24T00:45:27.207Z"
+    },
+    {
+      "code": "BIRTHDAYMAR",
+      "description": "15% off Orders at USC Fashion",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/usc.co.uk",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-02T19:17:40.422Z",
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "FF20",
+      "description": "20% off Sitewide",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/usc.co.uk",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "AUTUMN20",
+      "description": "20% off Orders at USC Fashion",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/usc.co.uk",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "EXTRA20",
+      "description": "Save on Your next Purchase at USC Fashion",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/usc.co.uk",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
     }
   ]
 }

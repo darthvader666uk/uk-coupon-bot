@@ -12,17 +12,60 @@
       "expiry": "2026-12-25T23:59:59.000Z",
       "source": "codes-co-uk",
       "sources": [
-        "codes-co-uk"
+        "codes-co-uk",
+        "latestdeals"
       ],
       "url": "https://www.codes.co.uk/thought",
       "addedAt": "2026-12-20T11:29:31.180Z",
-      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T13:25:03.836Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "FRIDAY30",
+      "description": "30% off at Thought Socks on Qualifying Orders",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/thoughtsocks.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "CHARLOTTE20",
+      "description": "20% off at Thought Socks on Qualifying Orders",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/thoughtsocks.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
     }
   ]
 }

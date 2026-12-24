@@ -12,17 +12,39 @@
       "expiry": "2026-12-31T23:59:59.000Z",
       "source": "codes-co-uk",
       "sources": [
-        "codes-co-uk"
+        "codes-co-uk",
+        "latestdeals"
       ],
       "url": "https://www.codes.co.uk/wendy-wu-tours",
       "addedAt": "2026-12-21T13:54:38.791Z",
-      "lastSeen": "2026-12-23T13:09:26.453Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T13:09:26.453Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "EXWENDYWU",
+      "description": "Wendy Wu Tours Free Destinations Show Tickets for Two with a Promo Code",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/wendywutours.co.uk",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "domain": "treatrepublic.com",
+  "name": "Treat Republic",
+  "category": "general",
+  "codes": [
+    {
+      "code": "HELLO10",
+      "description": "10% off at Treat Republic on Qualifying Orders",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/treatrepublic.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    }
+  ]
+}

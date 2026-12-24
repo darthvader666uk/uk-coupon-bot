@@ -110,6 +110,48 @@
         "lastTested": null
       },
       "listedAt": "2026-12-18T23:54:50.424Z"
+    },
+    {
+      "code": "SECRET30OFF",
+      "description": "Shop and save with Donaghy Bros Voucher Code for 30% Off!",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/donaghybros.co.uk",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "WINTERSAVE10",
+      "description": "£10 off Orders over £150 at Donaghy Bros",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": 150,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/donaghybros.co.uk",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
     }
   ]
 }

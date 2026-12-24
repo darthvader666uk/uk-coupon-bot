@@ -12,17 +12,18 @@
       "expiry": "2027-02-04T23:59:59.000Z",
       "source": "codes-co-uk",
       "sources": [
-        "codes-co-uk"
+        "codes-co-uk",
+        "latestdeals"
       ],
       "url": "https://www.codes.co.uk/tights-tights-tights",
       "addedAt": "2026-12-20T11:29:31.180Z",
-      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T13:25:03.836Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "LEGWEAR10",
@@ -33,17 +34,18 @@
       "expiry": "2027-01-03T23:59:59.000Z",
       "source": "codes-co-uk",
       "sources": [
-        "codes-co-uk"
+        "codes-co-uk",
+        "latestdeals"
       ],
       "url": "https://www.codes.co.uk/tights-tights-tights",
       "addedAt": "2026-12-20T11:29:31.180Z",
-      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T13:25:03.836Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "SAVE10",
@@ -90,6 +92,48 @@
       "verified": true,
       "lastWorkedAt": "2024-09-19T22:59:35Z",
       "listedAt": "2026-12-22T13:25:03.836Z"
+    },
+    {
+      "code": "EARLY20",
+      "description": "20% off Orders at Tights Tights Tights",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/tightstightstights.co.uk",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "AXL2",
+      "description": "Tights Tights Tights: 20% off Pretty Polly Cosy Lounge Socks",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/tightstightstights.co.uk",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
     }
   ]
 }

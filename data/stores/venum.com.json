@@ -507,18 +507,19 @@
       "source": "knoji",
       "sources": [
         "knoji",
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://venum.knoji.com/",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-12-08T07:00:07.055Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-11-24T16:33:07.720Z",
+      "listedAt": "2026-12-24T15:53:00.853Z",
       "lastWorkedAt": "2026-11-04T00:00:00Z"
     },
     {
@@ -704,11 +705,12 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/venum.com",
       "addedAt": "2026-11-20T14:44:37.428Z",
-      "lastSeen": "2026-12-08T17:30:03.340Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -716,7 +718,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-13T00:00:00Z",
-      "listedAt": null
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "UTDHAPPY",
@@ -1044,6 +1046,48 @@
       "verified": true,
       "lastWorkedAt": "2026-11-20T00:00:00Z",
       "listedAt": "2026-12-23T13:09:26.453Z"
+    },
+    {
+      "code": "BF10",
+      "description": "Save Extra 10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/venum.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "WELCOME15MJLATJ",
+      "description": "15% off Orders at Venum",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/venum.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
     }
   ]
 }

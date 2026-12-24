@@ -13,11 +13,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/thorpepark.com",
       "addedAt": "2026-11-22T14:01:39.395Z",
-      "lastSeen": "2026-12-24T13:18:22.340Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -25,7 +26,28 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-18T12:16:24.122Z",
-      "listedAt": "2026-12-24T13:18:22.340Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "AFFESTIVE26",
+      "description": "Up to £70 off Annual Pass Orders",
+      "type": "fixed",
+      "value": 70,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/thorpepark.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
     }
   ]
 }

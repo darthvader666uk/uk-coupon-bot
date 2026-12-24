@@ -14,18 +14,19 @@
       "sources": [
         "knoji",
         "savoo",
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://ubisoft.knoji.com/",
       "addedAt": "2026-09-16T10:39:18.435Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-22T14:01:39.395Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "HOLIDAY20",
@@ -60,19 +61,41 @@
       "source": "knoji",
       "sources": [
         "knoji",
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://ubisoft.knoji.com/",
       "addedAt": "2026-11-16T14:24:39.411Z",
-      "lastSeen": "2026-12-24T13:18:22.340Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-24T13:18:22.340Z",
+      "listedAt": "2026-12-24T15:53:00.853Z",
       "lastWorkedAt": "2026-12-21T09:14:11.561Z"
+    },
+    {
+      "code": "CYBORG",
+      "description": "Save Money Using the Ubisoft Promo Code Available Now!",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/ubisoft.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
     }
   ]
 }

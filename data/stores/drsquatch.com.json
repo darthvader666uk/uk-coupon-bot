@@ -229,17 +229,18 @@
       "source": "caramel",
       "sources": [
         "caramel",
-        "wethrift"
+        "wethrift",
+        "couponio"
       ],
       "url": "https://grabcaramel.com/coupons/drsquatch.com",
       "addedAt": "2026-10-28T12:04:45.735Z",
-      "lastSeen": "2026-12-24T13:18:22.340Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-24T13:18:22.340Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "0NMR82IL",
@@ -591,17 +592,18 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "caramel"
+        "caramel",
+        "couponio"
       ],
       "url": "https://www.wethrift.com/codes/drsquatch.com",
       "addedAt": "2026-12-11T03:15:43.552Z",
-      "lastSeen": "2026-12-24T13:18:22.340Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-24T13:18:22.340Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "SCHOOL10",
@@ -718,17 +720,18 @@
       "source": "caramel",
       "sources": [
         "caramel",
-        "latestdeals"
+        "latestdeals",
+        "couponio"
       ],
       "url": "https://grabcaramel.com/coupons/drsquatch.com",
       "addedAt": "2026-12-14T23:35:38.170Z",
-      "lastSeen": "2026-12-24T13:18:22.340Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-24T13:18:22.340Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "DSCSQUATCH10",
@@ -760,17 +763,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "couponio"
       ],
       "url": "https://grabcaramel.com/coupons/drsquatch.com",
       "addedAt": "2026-12-14T23:35:38.170Z",
-      "lastSeen": "2026-12-24T13:18:22.340Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-24T13:18:22.340Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "FREESHIP7",
@@ -1133,24 +1137,25 @@
     },
     {
       "code": "MORESQUATCH",
-      "description": "",
-      "type": "unknown",
-      "value": null,
+      "description": "Take an extra 20% off your order at Dr. Squatch with this special discount code",
+      "type": "percentage",
+      "value": 20,
       "minSpend": null,
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "couponio"
       ],
       "url": "https://grabcaramel.com/coupons/drsquatch.com",
       "addedAt": "2026-12-14T23:35:38.170Z",
-      "lastSeen": "2026-12-24T13:18:22.340Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-24T13:18:22.340Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "HEY5",
@@ -1403,6 +1408,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-24T13:18:22.340Z"
+    },
+    {
+      "code": "SMN10",
+      "description": "Up to 10% discount on any purchase",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/drsquatch.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
     }
   ]
 }

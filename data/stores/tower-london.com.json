@@ -14,18 +14,19 @@
       "sources": [
         "knoji",
         "hukd",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://towerlondon.knoji.com/",
       "addedAt": "2026-09-29T12:01:38.582Z",
-      "lastSeen": "2026-12-07T17:48:53.471Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-06T18:31:40.368Z",
+      "listedAt": "2026-12-24T15:53:00.853Z",
       "lastWorkedAt": "2026-11-24T12:40:39.600Z"
     },
     {
@@ -114,18 +115,19 @@
         "hukd",
         "wethrift",
         "savoo",
-        "codes-co-uk"
+        "codes-co-uk",
+        "latestdeals"
       ],
       "url": "https://towerlondon.knoji.com/",
       "addedAt": "2026-09-29T12:01:38.582Z",
-      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-22T13:25:03.836Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "15NEW",
@@ -138,18 +140,19 @@
       "sources": [
         "knoji",
         "wethrift",
-        "codes-co-uk"
+        "codes-co-uk",
+        "latestdeals"
       ],
       "url": "https://towerlondon.knoji.com/",
       "addedAt": "2026-10-15T10:52:45.812Z",
-      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-22T13:25:03.836Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "APPTL12",
@@ -160,17 +163,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/tower-london.com",
       "addedAt": "2026-11-05T18:00:41.650Z",
-      "lastSeen": "2026-12-06T18:31:40.368Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-06T18:31:40.368Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "SAVE25",
@@ -183,17 +187,18 @@
       "sources": [
         "hukd",
         "knoji",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/tower-london.com",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-07T17:48:53.471Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-06T18:31:40.368Z",
+      "listedAt": "2026-12-24T15:53:00.853Z",
       "verified": true
     },
     {
@@ -232,17 +237,18 @@
         "hukd",
         "savoo",
         "knoji",
-        "codes-co-uk"
+        "codes-co-uk",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/tower-london.com",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-24T13:18:22.340Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-24T13:18:22.340Z",
+      "listedAt": "2026-12-24T15:53:00.853Z",
       "verified": true
     },
     {
@@ -324,17 +330,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/tower-london.com",
       "addedAt": "2026-12-06T18:31:40.368Z",
-      "lastSeen": "2026-12-06T18:31:40.368Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-06T18:31:40.368Z"
+      "listedAt": "2026-12-24T15:53:00.853Z"
     },
     {
       "code": "NEW10",
@@ -358,6 +365,48 @@
       "verified": true,
       "lastWorkedAt": "2026-12-08T08:26:18.216Z",
       "listedAt": null
+    },
+    {
+      "code": "PD10",
+      "description": "10% Off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/tower-london.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "APPTL15",
+      "description": "15% off Orders",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/tower-london.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
     }
   ]
 }

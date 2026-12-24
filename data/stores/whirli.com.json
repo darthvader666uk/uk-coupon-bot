@@ -23,6 +23,29 @@
         "lastTested": null
       },
       "listedAt": "2026-12-23T13:09:26.453Z"
+    },
+    {
+      "code": "WP-LATESTDEALS",
+      "description": "Up to 50% off First Month at Whirli",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": "2027-12-31T22:59:00.000Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/whirli.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-20T06:12:09.610Z",
+      "listedAt": "2026-12-24T15:53:00.853Z"
     }
   ]
 }

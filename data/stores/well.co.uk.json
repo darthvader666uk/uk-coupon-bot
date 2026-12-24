@@ -1,0 +1,30 @@
+{
+  "domain": "well.co.uk",
+  "name": "Well Pharmacy",
+  "category": "general",
+  "codes": [
+    {
+      "code": "SAVE5THANKS",
+      "description": "£5 off When You Spend a Minimum of £20 Online",
+      "type": "fixed",
+      "value": 5,
+      "minSpend": 20,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/well.co.uk",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-23T13:22:42.429Z",
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    }
+  ]
+}

@@ -37,17 +37,18 @@
       "source": "savoo",
       "sources": [
         "savoo",
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.savoo.co.uk/brands/virginholidays-discount-codes",
       "addedAt": "2026-09-16T10:39:18.435Z",
-      "lastSeen": "2026-12-24T13:18:22.340Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-24T13:18:22.340Z",
+      "listedAt": "2026-12-24T15:53:00.853Z",
       "verified": true,
       "lastWorkedAt": "2026-12-10T14:10:31.515Z"
     },
@@ -97,6 +98,48 @@
       "verified": true,
       "lastWorkedAt": "2026-12-02T12:37:31.822Z",
       "listedAt": null
+    },
+    {
+      "code": "FREETOUR",
+      "description": "Free City Tour with Phuket Bookings",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/virginholidays.co.uk",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    },
+    {
+      "code": "EARLYBIRD",
+      "description": "Up to £200 off Selected Holiday Bookings",
+      "type": "fixed",
+      "value": 200,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/virginholidays.co.uk",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
     }
   ]
 }

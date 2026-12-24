@@ -1,0 +1,30 @@
+{
+  "domain": "ukpackaging.com",
+  "name": "UK Packaging",
+  "category": "general",
+  "codes": [
+    {
+      "code": "ECOM15",
+      "description": "Up to 15% off Orders at UK Packaging",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/ukpackaging.com",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-20T19:26:22.219Z",
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    }
+  ]
+}

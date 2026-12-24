@@ -1,0 +1,28 @@
+{
+  "domain": "topfurniture.co.uk",
+  "name": "TOP Furniture",
+  "category": "general",
+  "codes": [
+    {
+      "code": "JANDELIVERY",
+      "description": "50% off In-Stock Items at TOP Furniture",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/topfurniture.co.uk",
+      "addedAt": "2026-12-24T15:53:00.853Z",
+      "lastSeen": "2026-12-24T15:53:00.853Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-24T15:53:00.853Z"
+    }
+  ]
+}
