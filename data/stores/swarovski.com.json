@@ -43,7 +43,7 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/swarovski.com",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-19T11:26:01.758Z",
+      "lastSeen": "2026-12-24T13:18:22.340Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -51,7 +51,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-01T00:00:00Z",
-      "listedAt": "2026-12-19T11:26:01.758Z"
+      "listedAt": "2026-12-24T13:18:22.340Z"
     },
     {
       "code": "SWAROVSKI30",
@@ -230,22 +230,23 @@
       "type": "percentage",
       "value": 10,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-01-28T23:59:59.000Z",
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "hukd"
       ],
       "url": "https://www.coupert.com/store/swarovski.com",
       "addedAt": "2026-11-23T16:49:22.916Z",
-      "lastSeen": "2026-12-06T15:08:30.897Z",
+      "lastSeen": "2026-12-24T13:18:22.340Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-12-05T00:00:00Z",
-      "listedAt": "2026-12-06T15:08:30.897Z"
+      "lastWorkedAt": "2026-12-24T11:20:37.401Z",
+      "listedAt": "2026-12-24T13:18:22.340Z"
     },
     {
       "code": "20OFF",
@@ -810,6 +811,29 @@
         "lastTested": null
       },
       "listedAt": "2026-12-06T18:31:40.368Z"
+    },
+    {
+      "code": "SHINE26",
+      "description": "Save 20% when you buy 2 items with this Swarovski discount code",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": "2026-12-26T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/swarovski.com",
+      "addedAt": "2026-12-24T13:18:22.340Z",
+      "lastSeen": "2026-12-24T13:18:22.340Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-21T03:54:51.437Z",
+      "listedAt": "2026-12-24T13:18:22.340Z"
     }
   ]
 }
