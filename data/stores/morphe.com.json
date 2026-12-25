@@ -34,17 +34,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "couponio"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/morphe.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-25T15:52:01.839Z"
     },
     {
       "code": "R-3G6W28",
@@ -76,17 +77,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "couponio"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/morphe.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-25T15:52:01.839Z"
     },
     {
       "code": "FT20OFFCB6T6LWD",
@@ -538,17 +540,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "couponio"
       ],
       "url": "https://grabcaramel.com/coupons/morphe.com",
       "addedAt": "2026-12-22T13:25:03.836Z",
-      "lastSeen": "2026-12-25T13:01:28.156Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T13:01:28.156Z"
+      "listedAt": "2026-12-25T15:52:01.839Z"
     },
     {
       "code": "SUPERSALE",
@@ -727,17 +730,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "couponio"
       ],
       "url": "https://grabcaramel.com/coupons/morphe.com",
       "addedAt": "2026-12-22T13:25:03.836Z",
-      "lastSeen": "2026-12-25T13:01:28.156Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T13:01:28.156Z"
+      "listedAt": "2026-12-25T15:52:01.839Z"
     },
     {
       "code": "MORPHE20",
@@ -780,6 +784,69 @@
         "lastTested": null
       },
       "listedAt": "2026-12-25T13:01:28.156Z"
+    },
+    {
+      "code": "R-8WX4P7",
+      "description": "Enjoy up to 15% off at morphe.com",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/morphe.com",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "42V874",
+      "description": "Receive 20% Discount on Your Purchases",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/morphe.com",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "R-2396QW",
+      "description": "Unlock 15% Savings on Your Order",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/morphe.com",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
     }
   ]
 }

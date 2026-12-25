@@ -1,0 +1,70 @@
+{
+  "domain": "skintique.co.uk",
+  "name": "Skintique",
+  "category": "general",
+  "codes": [
+    {
+      "code": "FIRSTORDER15",
+      "description": "15% off Orders over £250",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": 250,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/skintique.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "FIRSTORDER10",
+      "description": "10% off Orders over £100",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": 100,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/skintique.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "BLACKFRIDAY10",
+      "description": "10% off at Skintique on Qualifying Orders",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/skintique.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    }
+  ]
+}

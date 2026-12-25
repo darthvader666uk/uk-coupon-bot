@@ -36,11 +36,12 @@
       "expiry": "2026-11-23T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/sockshop.co.uk",
       "addedAt": "2026-11-22T14:01:39.395Z",
-      "lastSeen": "2026-12-19T11:26:01.758Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -48,7 +49,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-09T06:54:53.654Z",
-      "listedAt": null
+      "listedAt": "2026-12-25T15:52:01.839Z"
     },
     {
       "code": "SOCIAL10",
@@ -291,19 +292,20 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/sockshop.co.uk",
       "addedAt": "2026-11-22T17:43:06.620Z",
-      "lastSeen": "2026-12-24T13:18:22.340Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-24T13:18:22.340Z",
+      "listedAt": "2026-12-25T15:52:01.839Z",
       "verified": true,
-      "lastWorkedAt": "2026-11-30T05:28:44.557Z"
+      "lastWorkedAt": "2026-12-10T19:32:52.403Z"
     },
     {
       "code": "BANKHOL15",
@@ -379,11 +381,12 @@
       "expiry": "2027-02-01T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/sockshop.co.uk",
       "addedAt": "2026-12-19T11:26:01.758Z",
-      "lastSeen": "2026-12-24T13:18:22.340Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -391,7 +394,51 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-17T08:55:17.687Z",
-      "listedAt": "2026-12-24T13:18:22.340Z"
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "BLUELIGHT15",
+      "description": "15% off Orders at Sock Shop",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/sockshop.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-01T20:26:21.236Z",
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "BAMCREW2",
+      "description": "Sockshop Bamboo Sports Socks - 2 Packs for £14.99 Promo",
+      "type": "fixed",
+      "value": 14.99,
+      "minSpend": null,
+      "expiry": "2026-12-31T23:59:59.999Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/sockshop.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
     }
   ]
 }

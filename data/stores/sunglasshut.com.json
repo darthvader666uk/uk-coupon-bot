@@ -193,6 +193,69 @@
         "lastTested": null
       },
       "listedAt": "2026-12-06T18:31:40.368Z"
+    },
+    {
+      "code": "SUBANN10102026",
+      "description": "£10 off First Orders at Sunglass Hut",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/sunglasshut.com",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "WDK-SEP26",
+      "description": "£10 off Orders",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/sunglasshut.com",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "50O200FW126",
+      "description": "£50 off Orders over £200 at Sunglass Hut",
+      "type": "fixed",
+      "value": 50,
+      "minSpend": 200,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/sunglasshut.com",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
     }
   ]
 }

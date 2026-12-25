@@ -33,17 +33,18 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://uk.coupert.com/promo-code/sisters-and-seekers",
       "addedAt": "2026-12-13T23:26:10.920Z",
-      "lastSeen": "2026-12-13T23:26:10.920Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-13T23:26:10.920Z"
+      "listedAt": "2026-12-25T15:52:01.839Z"
     },
     {
       "code": "SEEKERSS10",
@@ -107,6 +108,71 @@
         "lastTested": null
       },
       "listedAt": "2026-12-13T23:26:10.920Z"
+    },
+    {
+      "code": "NINESOFINE",
+      "description": "10% off Orders",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/sistersandseekers.com",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-17T19:05:48.675Z",
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "SS10",
+      "description": "Extra 10% off Orders at Sisters and Seekers",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/sistersandseekers.com",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "CINDY10",
+      "description": "10% off Storewide at Sisters and Seekers",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/sistersandseekers.com",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
     }
   ]
 }

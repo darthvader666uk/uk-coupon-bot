@@ -132,17 +132,18 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/songmicshome.co.uk",
       "addedAt": "2026-11-03T17:41:39.039Z",
-      "lastSeen": "2026-12-24T13:18:22.340Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-24T13:18:22.340Z",
+      "listedAt": "2026-12-25T15:52:01.839Z",
       "verified": true,
       "lastWorkedAt": "2026-12-05T08:44:27.981Z"
     },
@@ -341,11 +342,12 @@
       "expiry": "2026-12-06T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/songmics.co.uk",
       "addedAt": "2026-12-05T15:03:02.714Z",
-      "lastSeen": "2026-12-05T15:03:02.714Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -353,7 +355,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-30T09:25:00.349Z",
-      "listedAt": null
+      "listedAt": "2026-12-25T15:52:01.839Z"
     },
     {
       "code": "VIP12",
@@ -387,11 +389,12 @@
       "expiry": "2026-12-20T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/songmics.co.uk",
       "addedAt": "2026-12-19T11:26:01.758Z",
-      "lastSeen": "2026-12-19T11:26:01.758Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -399,7 +402,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-19T10:15:11.940Z",
-      "listedAt": null
+      "listedAt": "2026-12-25T15:52:01.839Z"
     },
     {
       "code": "HUKDLGS202D",
@@ -410,11 +413,12 @@
       "expiry": "2026-12-20T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/songmics.co.uk",
       "addedAt": "2026-12-19T11:26:01.758Z",
-      "lastSeen": "2026-12-19T11:26:01.758Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -422,7 +426,511 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-19T10:33:12.734Z",
-      "listedAt": null
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "EMZKW7J4657C",
+      "description": "18% off Sitewide for Members at SONGMICS",
+      "type": "percentage",
+      "value": 18,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "EMZPTHZMKSB5",
+      "description": "16% off at Songmics on Qualifying Orders",
+      "type": "percentage",
+      "value": 16,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "EMZK9J562FS3",
+      "description": "18% off at Songmics on Qualifying Orders",
+      "type": "percentage",
+      "value": 18,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "EMFYQ8B8NMP7",
+      "description": "18% off Qualifying Items at Songmics",
+      "type": "percentage",
+      "value": 18,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "EMFY27CV64SM",
+      "description": "18% off Qualifying Items at Songmics",
+      "type": "percentage",
+      "value": 18,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "EMZKTLSGRLT7",
+      "description": "18% off Orders for Members at SONGMICS",
+      "type": "percentage",
+      "value": 18,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "EMFK3PFZZPR9",
+      "description": "16% off at Songmics on Qualifying Orders",
+      "type": "percentage",
+      "value": 16,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "EMFKMZ2XDWVK",
+      "description": "16% off at Songmics on Qualifying Orders",
+      "type": "percentage",
+      "value": 16,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "EMFK5Z245F8F",
+      "description": "16% off at Songmics on Qualifying Orders",
+      "type": "percentage",
+      "value": 16,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "HUKDRMZ221D",
+      "description": "Hybrid Mattress with Pocket Springs Gel Memory Foam at Songmics",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "VIPBF52",
+      "description": "£45 off Purchases over £224 at Songmics",
+      "type": "fixed",
+      "value": 45,
+      "minSpend": 224,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "SAVE18",
+      "description": "£18 off Orders at Songmics",
+      "type": "fixed",
+      "value": 18,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "VIPBF30",
+      "description": "£30 off Orders over £155 at Songmics",
+      "type": "fixed",
+      "value": 30,
+      "minSpend": 155,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "VIPBF32",
+      "description": "20 off Orders over 99 at Songmics",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "EMSF4DFRQ49W",
+      "description": "Up to 20% off Any Purchase at Songmics",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "EMSGMGCSVPZD",
+      "description": "18% off at Songmics on Qualifying Orders",
+      "type": "percentage",
+      "value": 18,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "EMSFX8J82L76",
+      "description": "20% off at Songmics on Qualifying Orders",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "EMLJ6B654959",
+      "description": "Up to 25% off Dumbbell Sets at Songmics",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "SALE20OFF",
+      "description": "Get 20% off Flash Sale Items with Your Songmics Discount Code",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "VIPBF50",
+      "description": "£50 off Orders over £200 at Songmics",
+      "type": "fixed",
+      "value": 50,
+      "minSpend": 200,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "HUKDLMB001D",
+      "description": "SONGMICS Flat Mop and Bucket Set with Separation System",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "HUKDGLR801D",
+      "description": "SONGMICS Plastic Storage Shelving Unit Set of 2",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "HUKDLET819D",
+      "description": "VASAGLE Side Table with Drawer Handle",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "HUKDLGS301N",
+      "description": "SONGMICS Bedside Table with Charging Station",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/songmicshome.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
     }
   ]
 }

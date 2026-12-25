@@ -1,0 +1,49 @@
+{
+  "domain": "southeasternrailway.co.uk",
+  "name": "Southeastern Railway",
+  "category": "general",
+  "codes": [
+    {
+      "code": "SOUTHEAST20",
+      "description": "Southeastern Railway: 20% off TIMEWALK Tickets with a Discount Code",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": "2027-01-31T23:59:59.999Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/southeasternrailway.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "LCLKIDS1",
+      "description": "Southeastern Railway £1 Kids Match Tickets Promo Code",
+      "type": "fixed",
+      "value": 1,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/southeasternrailway.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    }
+  ]
+}

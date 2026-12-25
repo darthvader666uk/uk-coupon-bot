@@ -80,17 +80,18 @@
       "sources": [
         "hukd",
         "wethrift",
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/suitdirect.co.uk",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-25T13:01:28.156Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T13:01:28.156Z"
+      "listedAt": "2026-12-25T15:52:01.839Z"
     },
     {
       "code": "EXTRA20",
@@ -412,6 +413,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-17T01:21:07.936Z"
+    },
+    {
+      "code": "EARLYBF",
+      "description": "Up to 50% off across the Site during Black Friday at Suit Direct",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/suitdirect.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
     }
   ]
 }

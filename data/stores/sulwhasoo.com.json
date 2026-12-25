@@ -1,0 +1,28 @@
+{
+  "domain": "sulwhasoo.com",
+  "name": "Sulwhasoo",
+  "category": "general",
+  "codes": [
+    {
+      "code": "SWS25",
+      "description": "£25 off Orders over £200 at Sulwhasoo",
+      "type": "fixed",
+      "value": 25,
+      "minSpend": 200,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/sulwhasoo.com",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    }
+  ]
+}

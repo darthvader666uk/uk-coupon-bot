@@ -356,19 +356,20 @@
         "coupert",
         "hukd",
         "wethrift",
-        "couponio"
+        "couponio",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/sportsdirect.com",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-11-13T12:28:07.402Z",
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "lastWorkedAt": "2026-11-14T02:25:50.114Z",
+      "listedAt": "2026-12-25T15:52:01.839Z"
     },
     {
       "code": "FREEDEL",
@@ -451,17 +452,18 @@
       "sources": [
         "hukd",
         "wethrift",
-        "couponio"
+        "couponio",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/sportsdirect.com",
       "addedAt": "2026-11-28T14:54:58.517Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-25T15:52:01.839Z"
     },
     {
       "code": "LEG020",
@@ -535,17 +537,18 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "latestdeals"
       ],
       "url": "https://uk.coupert.com/promo-code/sports-direct-verified-code",
       "addedAt": "2026-12-13T23:26:10.920Z",
-      "lastSeen": "2026-12-13T23:26:10.920Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-13T23:26:10.920Z"
+      "listedAt": "2026-12-25T15:52:01.839Z"
     },
     {
       "code": "COUPERTCO",
@@ -725,17 +728,18 @@
       "expiry": null,
       "source": "couponio",
       "sources": [
-        "couponio"
+        "couponio",
+        "latestdeals"
       ],
       "url": "https://couponio.uk/store/sportsdirect.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-25T15:52:01.839Z"
     },
     {
       "code": "CSCR20NDDBSMVSWOCAA",
@@ -1013,6 +1017,27 @@
       "verified": true,
       "lastWorkedAt": "2026-12-23T00:00:00Z",
       "listedAt": "2026-12-23T13:09:26.453Z"
+    },
+    {
+      "code": "KIDS20",
+      "description": "20% off Kids Bike Orders",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/sportsdirect.com",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
     }
   ]
 }

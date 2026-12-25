@@ -40,18 +40,19 @@
       "sources": [
         "knoji",
         "caramel",
-        "wethrift"
+        "wethrift",
+        "couponio"
       ],
       "url": "https://moonpig.knoji.com/",
       "addedAt": "2026-09-19T10:04:40.460Z",
-      "lastSeen": "2026-12-16T20:06:53.260Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-16T20:06:53.260Z"
+      "listedAt": "2026-12-25T15:52:01.839Z"
     },
     {
       "code": "MOONPIG30",
@@ -522,18 +523,19 @@
       "sources": [
         "caramel",
         "knoji",
-        "wethrift"
+        "wethrift",
+        "couponio"
       ],
       "url": "https://grabcaramel.com/coupons/moonpig.com",
       "addedAt": "2026-10-24T10:14:28.255Z",
-      "lastSeen": "2026-12-25T13:01:28.156Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-25T13:01:28.156Z"
+      "listedAt": "2026-12-25T15:52:01.839Z"
     },
     {
       "code": "APPWELCOME",
@@ -688,18 +690,19 @@
       "sources": [
         "caramel",
         "knoji",
-        "wethrift"
+        "wethrift",
+        "couponio"
       ],
       "url": "https://grabcaramel.com/coupons/moonpig.com",
       "addedAt": "2026-11-07T12:22:06.183Z",
-      "lastSeen": "2026-12-25T13:01:28.156Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-25T13:01:28.156Z"
+      "listedAt": "2026-12-25T15:52:01.839Z"
     },
     {
       "code": "DANNI50",
@@ -797,18 +800,19 @@
       "sources": [
         "caramel",
         "knoji",
-        "wethrift"
+        "wethrift",
+        "couponio"
       ],
       "url": "https://grabcaramel.com/coupons/moonpig.com",
       "addedAt": "2026-11-10T14:12:41.909Z",
-      "lastSeen": "2026-12-16T20:06:53.260Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-12-16T20:06:53.260Z"
+      "listedAt": "2026-12-25T15:52:01.839Z"
     },
     {
       "code": "SPRING30",
@@ -999,17 +1003,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "couponio"
       ],
       "url": "https://www.wethrift.com/codes/moonpig.com",
       "addedAt": "2026-11-25T07:26:47.666Z",
-      "lastSeen": "2026-12-08T21:57:46.037Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-25T15:52:01.839Z"
     },
     {
       "code": "SANTAFREE",
@@ -2013,6 +2018,111 @@
         "lastTested": null
       },
       "listedAt": "2026-12-25T13:01:28.156Z"
+    },
+    {
+      "code": "50XMAS",
+      "description": "50% Off 1st Card For New Customers",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/moonpig.com",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "MPMUM50",
+      "description": "50% off Is Available on Your Order",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/moonpig.com",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "FREEDELCARD",
+      "description": "Moonpig Discount Voucher: Free Royal Mail First Class Delivery on Standard-Size Cards",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/moonpig.com",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "AUTUMN30",
+      "description": "30% off First Orders at Moonpig",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/moonpig.com",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "KINDNESS50",
+      "description": "Moonpig Voucher: Shop Wisely - 50% off",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/moonpig.com",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
     }
   ]
 }

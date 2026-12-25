@@ -1,0 +1,51 @@
+{
+  "domain": "snafflingpig.co.uk",
+  "name": "The Snaffling Pig",
+  "category": "general",
+  "codes": [
+    {
+      "code": "PREORDER10",
+      "description": "10% off Orders at the Snaffling Pig",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/snafflingpig.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    },
+    {
+      "code": "FREEDEL15-AFF",
+      "description": "Get Free Shipping on Orders over £15 with the Snaffling Pig Code",
+      "type": "fixed",
+      "value": 15,
+      "minSpend": 15,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/snafflingpig.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-27T08:57:54.389Z",
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    }
+  ]
+}

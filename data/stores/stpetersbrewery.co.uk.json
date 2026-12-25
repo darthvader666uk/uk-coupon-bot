@@ -1,0 +1,28 @@
+{
+  "domain": "stpetersbrewery.co.uk",
+  "name": "St Peter's Brewery",
+  "category": "general",
+  "codes": [
+    {
+      "code": "DELIVERY75",
+      "description": "Free Delivery on Orders over £75 at St Peter's Brewery",
+      "type": "fixed",
+      "value": 75,
+      "minSpend": 75,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/stpetersbrewery.co.uk",
+      "addedAt": "2026-12-25T15:52:01.839Z",
+      "lastSeen": "2026-12-25T15:52:01.839Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T15:52:01.839Z"
+    }
+  ]
+}
