@@ -12,17 +12,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/pawaid.co.uk",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-25T17:10:02.932Z"
     },
     {
       "code": "ARCHIE10",
@@ -33,17 +34,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/pawaid.co.uk",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-25T17:10:02.932Z"
     },
     {
       "code": "OTTO10",
@@ -54,17 +56,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/pawaid.co.uk",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-25T17:10:02.932Z"
     },
     {
       "code": "MARLEY10",
@@ -75,17 +78,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/pawaid.co.uk",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-25T17:10:02.932Z"
     },
     {
       "code": "ROSIELAB",
@@ -96,17 +100,144 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/pawaid.co.uk",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "TIKTOK",
+      "description": "Save 10% on your order at PawAid with code TIKTOK.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pawaid.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "BEA10",
+      "description": "Save 10% on your order at PawAid with code BEA10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pawaid.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "THANKYOU10",
+      "description": "Save 10% on your order at PawAid with code THANKYOU10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pawaid.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "WELCOME25",
+      "description": "Get 25% off your order at PawAid with code WELCOME25.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pawaid.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "PETPOINTS10",
+      "description": "Save 10% on your order at PawAid with code PETPOINTS10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pawaid.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "QUEENIE",
+      "description": "Save 10% on your order at PawAid with code QUEENIE.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pawaid.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
     }
   ]
 }

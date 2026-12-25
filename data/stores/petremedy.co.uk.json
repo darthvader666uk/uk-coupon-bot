@@ -12,17 +12,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/petremedy.co.uk",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-25T17:10:02.932Z"
     },
     {
       "code": "CANINESUP25",
@@ -33,17 +34,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/petremedy.co.uk",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-25T17:10:02.932Z"
     },
     {
       "code": "CATHUB25",
@@ -54,17 +56,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/petremedy.co.uk",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-25T17:10:02.932Z"
     },
     {
       "code": "BOREDOM20",
@@ -170,6 +173,111 @@
         "lastTested": null
       },
       "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "INSTALOUIS",
+      "description": "Save 10% on your order at Pet Remedy with code Instalouis.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petremedy.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "FIRSTBUY",
+      "description": "Save 10% on your order at Pet Remedy with code FIRSTBUY.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petremedy.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "WAGWAG25",
+      "description": "Get 25% off Pet Remedy products with code WAGWAG25.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petremedy.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "BTK50",
+      "description": "Get 25% off products at Pet Remedy with code BTK50.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petremedy.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "FIREWORKS25",
+      "description": "Get 25% off at Pet Remedy with code FIREWORKS25 for the first 100 customers.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petremedy.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
     }
   ]
 }

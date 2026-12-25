@@ -139,17 +139,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/peets.com",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-25T17:10:02.932Z"
     },
     {
       "code": "SUBSAVE20",
@@ -160,17 +161,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/peets.com",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-25T17:10:02.932Z"
     },
     {
       "code": "BFCM2026",
@@ -223,17 +225,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/peets.com",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-25T17:10:02.932Z"
     },
     {
       "code": "MIAMICOFFEE15",
@@ -286,17 +289,438 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/peets.com",
       "addedAt": "2026-12-22T13:25:03.836Z",
-      "lastSeen": "2026-12-25T13:01:28.156Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T13:01:28.156Z"
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "HOLIDAY",
+      "description": "Get 25% off one-time purchases of Holiday Blend coffee at Peet's Coffee with code HOLIDAY.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/peets.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "LSTKCA-10OFF",
+      "description": "Save 10% on your order at Peet's Coffee with code LSTKCA-10OFF.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/peets.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "OLOGY5",
+      "description": "Save 5% on your order at Peet's Coffee with code OLOGY5.",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/peets.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "WLC-10FS",
+      "description": "Save 10% on your order at Peet's Coffee with code WLC-10FS.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/peets.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "WEBFRIEND5",
+      "description": "Get 5% off sitewide at Peet's Coffee with code WEBFRIEND5.",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/peets.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "GIFTSUB25",
+      "description": "Save 25% on gift subscriptions at Peet's Coffee with code GIFTSUB25.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/peets.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "RESUB15",
+      "description": "Save 15% on select items at Peet's Coffee with code RESUB15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/peets.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "SPRINGSAVE20",
+      "description": "20% off",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/peets.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "SUB15",
+      "description": "15% off first subscription order",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/peets.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "FATHERSDAY25",
+      "description": "25% off capsules",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/peets.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "PAYPAL",
+      "description": "Get 20% off at Peet's Coffee with code PAYPAL.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/peets.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "PEETNIK30",
+      "description": "Save 30% on your order at Peet's Coffee with code PEETNIK30.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/peets.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "MIAMICOFFEE25",
+      "description": "Get 25% off select items at Peet's Coffee with code MIAMICOFFEE25.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/peets.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "JBM20",
+      "description": "Get 20% off Jamaica Blue Mountain plus free expedited shipping at Peet's Coffee with code JBM20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/peets.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "WLCTAXL26",
+      "description": "Save 10% on your order at Peet's Coffee with code WLCTAXL26.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/peets.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "NEWSUB30",
+      "description": "Save 30% on the first three shipments of a new Peet's subscription with code NEWSUB30.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/peets.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "CURATEDMUG",
+      "description": "10% off with Curated Subscription + Free Mug",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/peets.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "DIG26-08PPC4",
+      "description": "Save 10% on your order at Peet's Coffee with code DIG26-08PPC4.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/peets.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "CALALUM2025",
+      "description": "20% off storewide",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/peets.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "FASTSHIP",
+      "description": "Free expedited shipping",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/peets.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
     }
   ]
 }

@@ -34,17 +34,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/patmcgrath.com",
       "addedAt": "2026-12-22T13:25:03.836Z",
-      "lastSeen": "2026-12-25T13:01:28.156Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T13:01:28.156Z"
+      "listedAt": "2026-12-25T17:10:02.932Z"
     },
     {
       "code": "PMG_DISCOUNT_30%_OFF",
@@ -297,6 +298,27 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "WELCOME15",
+      "description": "15% off Mothership Xi Sunlit Seduction",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/patmcgrath.com",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
     }
   ]
 }

@@ -12,17 +12,459 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/petrebellion.co.uk",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "LOYALTY",
+      "description": "Free gift storewide",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "NEWYEAR",
+      "description": "20% off",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "PETREB15",
+      "description": "15% off",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "RANGER20",
+      "description": "20% off",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "TREAT20",
+      "description": "20% off storewide",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "CRUFTS20",
+      "description": "20% off Faux Fur Comfy Car Seat Covers",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "LOVE30",
+      "description": "30% off Big Softie Large Silver",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "FLASHBAG",
+      "description": "30% off Dog Walking Bag Bundle",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "BAG5",
+      "description": "5% off Dog Walking Bag Bundle",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "MINUS30",
+      "description": "30% off Clearance Items",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "ROAN15",
+      "description": "15% off",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "FB30",
+      "description": "30% off Dog Walking Bag",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "BAG15",
+      "description": "15% off Cross Body Dog Walking Bag",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "BLUE15",
+      "description": "15% off purchases",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "EGG15",
+      "description": "15% off Boycies Travel Essentials",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "UP_TO15_DISCOUNT",
+      "description": "15% off full REBELLiON weekend",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "DOGFEST25",
+      "description": "25% off The Comfy Cover",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "DOGFEST",
+      "description": "20% off The Comfy Cover",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "AMBER15",
+      "description": "15% off",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "AWAKEN",
+      "description": "15% Off RebelLion Fierce Immunity Boost",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "FEB50",
+      "description": "50% off CLEARANCE",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/petrebellion.co.uk",
+      "addedAt": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-25T17:10:02.932Z"
     }
   ]
 }
