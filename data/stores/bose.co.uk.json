@@ -9,21 +9,24 @@
       "type": "percentage",
       "value": 10,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-30T23:59:59.000Z",
       "source": "coupert",
       "sources": [
         "coupert",
-        "latestdeals"
+        "latestdeals",
+        "hukd"
       ],
       "url": "https://uk.coupert.com/promo-code/bose",
       "addedAt": "2026-11-01T14:49:05.837Z",
-      "lastSeen": "2026-12-20T23:37:25.950Z",
+      "lastSeen": "2026-12-25T13:01:28.156Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-20T23:37:25.950Z"
+      "listedAt": "2026-12-25T13:01:28.156Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-23T08:21:42.379Z"
     },
     {
       "code": "HT10",
@@ -42,13 +45,13 @@
       ],
       "url": "https://uk.coupert.com/promo-code/bose",
       "addedAt": "2026-11-01T14:49:05.837Z",
-      "lastSeen": "2026-12-20T23:37:25.950Z",
+      "lastSeen": "2026-12-25T13:01:28.156Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-20T23:37:25.950Z",
+      "listedAt": "2026-12-25T13:01:28.156Z",
       "verified": true,
       "lastWorkedAt": "2026-11-17T04:31:26.724Z"
     },
@@ -89,13 +92,13 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/bose.co.uk",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-25T13:01:28.156Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T13:25:03.836Z"
+      "listedAt": "2026-12-25T13:01:28.156Z"
     },
     {
       "code": "SOUNDBAROFFER",
@@ -273,7 +276,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-16T08:33:31.189Z",
-      "listedAt": "2026-12-22T13:25:03.836Z"
+      "listedAt": "2026-12-20T23:37:25.950Z"
     }
   ]
 }
