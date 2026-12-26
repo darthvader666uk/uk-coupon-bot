@@ -85,13 +85,13 @@
       ],
       "url": "https://grabcaramel.com/coupons/paulsmith.co.uk",
       "addedAt": "2026-09-16T20:47:49.537Z",
-      "lastSeen": "2026-12-26T13:21:35.007Z",
+      "lastSeen": "2026-12-26T15:15:05.681Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T13:21:35.007Z"
+      "listedAt": "2026-12-26T15:15:05.681Z"
     },
     {
       "code": "SECRET20",
@@ -103,18 +103,19 @@
       "source": "knoji",
       "sources": [
         "knoji",
-        "caramel"
+        "caramel",
+        "couponio"
       ],
       "url": "https://paulsmith.knoji.com/",
       "addedAt": "2026-10-29T12:14:25.904Z",
-      "lastSeen": "2026-12-21T13:54:38.791Z",
+      "lastSeen": "2026-12-26T15:15:05.681Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-11-22T14:01:39.395Z"
+      "listedAt": "2026-12-26T15:15:05.681Z"
     },
     {
       "code": "BRPS12",
@@ -295,6 +296,69 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "ZEBRA20",
+      "description": "Save 20% off Your Purchase",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/paulsmith.com",
+      "addedAt": "2026-12-26T15:15:05.681Z",
+      "lastSeen": "2026-12-26T15:15:05.681Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T15:15:05.681Z"
+    },
+    {
+      "code": "ARCHIVE20",
+      "description": "20% Off With Paul Smith UK Coupon Code",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/paulsmith.com",
+      "addedAt": "2026-12-26T15:15:05.681Z",
+      "lastSeen": "2026-12-26T15:15:05.681Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T15:15:05.681Z"
+    },
+    {
+      "code": "BF10",
+      "description": "Paul Smith UK Coupon: 10% Off Your Order",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/paulsmith.com",
+      "addedAt": "2026-12-26T15:15:05.681Z",
+      "lastSeen": "2026-12-26T15:15:05.681Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T15:15:05.681Z"
     }
   ]
 }
