@@ -42,18 +42,19 @@
       "sources": [
         "knoji",
         "hukd",
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://twinings.knoji.com/",
       "addedAt": "2026-10-30T12:02:27.438Z",
-      "lastSeen": "2026-12-26T13:21:35.007Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-26T13:21:35.007Z"
+      "listedAt": "2026-12-26T16:14:55.173Z"
     },
     {
       "code": "TW5OFF",
@@ -246,6 +247,90 @@
         "lastTested": null
       },
       "listedAt": "2026-12-25T00:37:53.308Z"
+    },
+    {
+      "code": "TWIN5OFF",
+      "description": "5% off full price items",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/twinings.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "MVCTW10",
+      "description": "Save 10% on your order at Twinings Teashop with code MVCTW10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/twinings.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "MASTER72",
+      "description": "Get 72% off your order at Twinings Teashop with code MASTER72.",
+      "type": "percentage",
+      "value": 72,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/twinings.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "EMPLOYEE25",
+      "description": "Save 25% on your order at Twinings Teashop with code EMPLOYEE25.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/twinings.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
     }
   ]
 }

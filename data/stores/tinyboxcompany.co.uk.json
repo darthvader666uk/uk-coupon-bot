@@ -12,11 +12,12 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/tinyboxcompany.co.uk",
       "addedAt": "2026-12-24T15:53:00.853Z",
-      "lastSeen": "2026-12-25T00:37:53.308Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -24,7 +25,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-15T19:29:02.601Z",
-      "listedAt": "2026-12-25T00:37:53.308Z"
+      "listedAt": "2026-12-26T16:14:55.173Z"
     },
     {
       "code": "TOPUP10",
@@ -98,11 +99,12 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/tinyboxcompany.co.uk",
       "addedAt": "2026-12-24T15:53:00.853Z",
-      "lastSeen": "2026-12-25T00:37:53.308Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -110,7 +112,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-13T16:36:03.531Z",
-      "listedAt": "2026-12-25T00:37:53.308Z"
+      "listedAt": "2026-12-26T16:14:55.173Z"
     },
     {
       "code": "HEATHERROBERTSONHAIR10",
@@ -121,17 +123,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/tinyboxcompany.co.uk",
       "addedAt": "2026-12-24T15:53:00.853Z",
-      "lastSeen": "2026-12-25T00:37:53.308Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T00:37:53.308Z"
+      "listedAt": "2026-12-26T16:14:55.173Z"
     },
     {
       "code": "JANUARYSALE15",
@@ -447,6 +450,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-25T00:37:53.308Z"
+    },
+    {
+      "code": "WILLOWANDTWIGG10",
+      "description": "Get 10% off all items at Tiny Box Company with code WILLOWANDTWIGG10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/tinyboxcompany.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
     }
   ]
 }

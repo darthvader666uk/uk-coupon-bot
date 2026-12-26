@@ -13,17 +13,18 @@
       "source": "couponio",
       "sources": [
         "couponio",
-        "codes-co-uk"
+        "codes-co-uk",
+        "wethrift"
       ],
       "url": "https://couponio.uk/store/theltlshop.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T13:25:03.836Z",
+      "listedAt": "2026-12-26T16:14:55.173Z",
       "verified": true,
       "lastWorkedAt": "2025-07-23T15:22:00Z"
     },
@@ -36,17 +37,18 @@
       "expiry": null,
       "source": "couponio",
       "sources": [
-        "couponio"
+        "couponio",
+        "wethrift"
       ],
       "url": "https://couponio.uk/store/theltlshop.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-17T01:21:07.936Z"
+      "listedAt": "2026-12-26T16:14:55.173Z"
     },
     {
       "code": "FUL35",
@@ -225,11 +227,12 @@
       "expiry": null,
       "source": "codes-co-uk",
       "sources": [
-        "codes-co-uk"
+        "codes-co-uk",
+        "wethrift"
       ],
       "url": "https://www.codes.co.uk/theltlshop",
       "addedAt": "2026-12-20T11:29:31.180Z",
-      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -237,7 +240,49 @@
       },
       "verified": true,
       "lastWorkedAt": "2025-07-23T15:22:00Z",
-      "listedAt": "2026-12-22T13:25:03.836Z"
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "LTL10",
+      "description": "Get 10% off select items at The LTL Shop with code LTL10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/theltlshop.com",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "60W4TJ",
+      "description": "Get 20% off at The LTL Shop with code 60W4TJ.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/theltlshop.com",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
     }
   ]
 }

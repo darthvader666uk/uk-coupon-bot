@@ -77,17 +77,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/typeonestyle.com",
       "addedAt": "2026-12-24T15:53:00.853Z",
-      "lastSeen": "2026-12-25T00:37:53.308Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T00:37:53.308Z"
+      "listedAt": "2026-12-26T16:14:55.173Z"
     },
     {
       "code": "MOISES99783",
@@ -161,17 +162,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/typeonestyle.com",
       "addedAt": "2026-12-24T15:53:00.853Z",
-      "lastSeen": "2026-12-25T00:37:53.308Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T00:37:53.308Z"
+      "listedAt": "2026-12-26T16:14:55.173Z"
     },
     {
       "code": "STEPHEN40904",
@@ -214,6 +216,132 @@
         "lastTested": null
       },
       "listedAt": "2026-12-25T00:37:53.308Z"
+    },
+    {
+      "code": "APP10",
+      "description": "Get 10% off your order at Type One Style when you shop on their app with code APP10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/typeonestyle.com",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "MOLLY20",
+      "description": "Take 20% off at Type One Style with code MOLLY20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/typeonestyle.com",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "FREESAMPLE",
+      "description": "Save 10% on your order at Type One Style with code FREESAMPLE.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/typeonestyle.com",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "WELCOME10",
+      "description": "Save 10% on your order at Type One Style with code WELCOME10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/typeonestyle.com",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "TEAMTYPEONESTYLE",
+      "description": "Save 10% on your order at Type One Style with code TEAMTYPEONESTYLE.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/typeonestyle.com",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "NURSINGPLANETPODCAST",
+      "description": "Save 20% on your order at Type One Style with code NURSINGPLANETPODCAST.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/typeonestyle.com",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
     }
   ]
 }

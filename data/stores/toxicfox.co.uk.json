@@ -12,17 +12,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/toxicfox.co.uk",
       "addedAt": "2026-12-24T15:53:00.853Z",
-      "lastSeen": "2026-12-25T00:37:53.308Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T00:37:53.308Z"
+      "listedAt": "2026-12-26T16:14:55.173Z"
     },
     {
       "code": "LOVE50",
@@ -33,17 +34,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/toxicfox.co.uk",
       "addedAt": "2026-12-24T15:53:00.853Z",
-      "lastSeen": "2026-12-25T00:37:53.308Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T00:37:53.308Z"
+      "listedAt": "2026-12-26T16:14:55.173Z"
     },
     {
       "code": "LOVEYOU",
@@ -54,17 +56,354 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/toxicfox.co.uk",
       "addedAt": "2026-12-24T15:53:00.853Z",
-      "lastSeen": "2026-12-25T00:37:53.308Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T00:37:53.308Z"
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "THANKS",
+      "description": "Save 12% on your order at Toxic Fox with code THANKS.",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/toxicfox.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "WELCOME",
+      "description": "Save 10% on your order at Toxic Fox with code WELCOME.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/toxicfox.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "COELCTIVO",
+      "description": "Save 10% on your order at Toxic Fox with code coelctivo.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/toxicfox.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "WANTYOU",
+      "description": "Save £6 on beach towels at Toxic Fox with code WANTYOU.",
+      "type": "fixed",
+      "value": 6,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/toxicfox.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "BETTERLIFEBIO",
+      "description": "Save 15% on your order at Toxic Fox with code BETTERLIFEBIO.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/toxicfox.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "CAPITANCABEZA",
+      "description": "Save 12% on your order at Toxic Fox with code CAPITANCABEZA.",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/toxicfox.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "TOXICFOX",
+      "description": "Save 15% on your order at Toxic Fox with code TOXICFOX.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/toxicfox.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "CAROLINA",
+      "description": "Save 15% on your order at Toxic Fox with code CAROLINA.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/toxicfox.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "COWCOM",
+      "description": "Save 15% on your order at Toxic Fox with code cowcom.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/toxicfox.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "VLADIMIR",
+      "description": "Save 15% on your order at Toxic Fox with code vladimir.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/toxicfox.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "GENESISDURCAL",
+      "description": "Take 20% off at Toxic Fox with code GENESISDURCAL.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/toxicfox.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "SCHOOL",
+      "description": "Take 20% off at Toxic Fox with code SCHOOL.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/toxicfox.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "RADIANT",
+      "description": "Save 20% on your order at Toxic Fox with code RADIANT.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/toxicfox.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "LUISABALLERA",
+      "description": "Take 20% off at Toxic Fox with code LUISABALLERA.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/toxicfox.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "SARAHSCHOOL",
+      "description": "£5 off personalised school bag",
+      "type": "fixed",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/toxicfox.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "HAPPYSM",
+      "description": "Get 20% off at Toxic Fox with code HAPPYSM.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/toxicfox.co.uk",
+      "addedAt": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T16:14:55.173Z"
     }
   ]
 }
