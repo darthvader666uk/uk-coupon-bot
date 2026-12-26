@@ -15,18 +15,19 @@
         "savoo",
         "knoji",
         "wethrift",
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://www.savoo.co.uk/brands/reverse-life-discount-codes",
       "addedAt": "2026-09-15T10:50:48.606Z",
-      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-24T17:08:32.285Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "MG50",
@@ -62,18 +63,19 @@
       "sources": [
         "knoji",
         "wethrift",
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://reverselife.knoji.com/",
       "addedAt": "2026-09-29T12:01:38.582Z",
-      "lastSeen": "2026-12-26T13:21:35.007Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-26T13:21:35.007Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "HUKD15",
@@ -225,18 +227,19 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "knoji"
+        "knoji",
+        "vouchercodes"
       ],
       "url": "https://www.wethrift.com/codes/reverselife.co.uk",
       "addedAt": "2026-11-03T17:41:39.039Z",
-      "lastSeen": "2026-12-24T17:08:32.285Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-24T17:08:32.285Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "JETU10",
@@ -961,6 +964,111 @@
         "lastTested": null
       },
       "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "STAY15",
+      "description": "15% off Orders at Reverse Life",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/reverselife.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "GOOGLE10",
+      "description": "10% off Selected Orders at Reverse Life",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/reverselife.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "PARTNERS10",
+      "description": "10% off Orders Over £50 at Reverse Life",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": 50,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/reverselife.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "WELCOME30",
+      "description": "10% off 2 or More Orders at Reverse Life",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/reverselife.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "REVERSELIFE",
+      "description": "10% off 2 or More Orders at Reverse Life",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/reverselife.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
     }
   ]
 }

@@ -54,19 +54,104 @@
       "expiry": "2026-12-31T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/symprove.com",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-26T13:21:35.007Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T13:21:35.007Z",
+      "listedAt": "2026-12-26T23:52:49.582Z",
       "verified": true,
       "lastWorkedAt": "2026-12-06T14:11:35.590Z"
+    },
+    {
+      "code": "AFFILIATE25OFF",
+      "description": "25% off First Daily Essential Probiotic Subscriptions at Symprove",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/symprove.com",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "NEW20",
+      "description": "20% off Orders at Symprove",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/symprove.com",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "GOODGUTCLINIC50",
+      "description": "50% off Selected Orders at Symprove",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/symprove.com",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "RETAILME20",
+      "description": "20% off First Subscription Orders at Symprove",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": "2027-06-04T14:03:00.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/symprove.com",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
     }
   ]
 }

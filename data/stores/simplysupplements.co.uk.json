@@ -15,18 +15,19 @@
         "knoji",
         "caramel",
         "savoo",
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://simplysupplements.knoji.com/",
       "addedAt": "2026-10-01T12:27:25.583Z",
-      "lastSeen": "2026-12-26T13:21:35.007Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-26T13:21:35.007Z",
+      "listedAt": "2026-12-26T23:52:49.582Z",
       "lastWorkedAt": "2026-12-03T16:56:43.116Z"
     },
     {
@@ -107,17 +108,18 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/simplysupplements.net",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-26T13:21:35.007Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T13:21:35.007Z",
+      "listedAt": "2026-12-26T23:52:49.582Z",
       "verified": true,
       "lastWorkedAt": "2026-12-14T10:45:48.909Z"
     },
@@ -130,11 +132,12 @@
       "expiry": "2027-02-02T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/simplysupplements.net",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-26T13:21:35.007Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -142,7 +145,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-13T06:43:08.622Z",
-      "listedAt": "2026-12-26T13:21:35.007Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "SSNOV5",
@@ -265,17 +268,18 @@
       "source": "caramel",
       "sources": [
         "caramel",
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://grabcaramel.com/coupons/simplysupplements.co.uk",
       "addedAt": "2026-12-14T23:35:38.170Z",
-      "lastSeen": "2026-12-26T13:21:35.007Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T13:21:35.007Z",
+      "listedAt": "2026-12-26T23:52:49.582Z",
       "verified": true,
       "lastWorkedAt": "2026-12-15T03:29:41.513Z"
     },
@@ -683,6 +687,69 @@
         "lastTested": null
       },
       "listedAt": "2026-12-26T00:26:18.236Z"
+    },
+    {
+      "code": "PDQ13",
+      "description": "10% off Orders Over £20 at Simply Supplements",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": 20,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/simplysupplements.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "26SAVINGS",
+      "description": "10% off Orders at Simply Supplements",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/simplysupplements.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "26XMAS",
+      "description": "26% off Orders at Simply Supplements",
+      "type": "percentage",
+      "value": 26,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/simplysupplements.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
     }
   ]
 }

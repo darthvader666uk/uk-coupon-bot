@@ -12,17 +12,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/simplycook.com",
       "addedAt": "2026-12-25T15:52:01.839Z",
-      "lastSeen": "2026-12-26T00:26:18.236Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T00:26:18.236Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "COOK5",
@@ -54,17 +55,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/simplycook.com",
       "addedAt": "2026-12-25T15:52:01.839Z",
-      "lastSeen": "2026-12-26T00:26:18.236Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T00:26:18.236Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "X0V7CE",
@@ -86,6 +88,174 @@
         "lastTested": null
       },
       "listedAt": "2026-12-26T00:26:18.236Z"
+    },
+    {
+      "code": "LIGHT3",
+      "description": "Up to 64% off First Box Orders at SimplyCook",
+      "type": "percentage",
+      "value": 64,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/simplycook.com",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "EAT20",
+      "description": "55% off First Box Orders at SimplyCook",
+      "type": "percentage",
+      "value": 55,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/simplycook.com",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "ENJOY10",
+      "description": "50% off Orders at SimplyCook",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/simplycook.com",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "EAT10",
+      "description": "Up to 64% off Orders at SimplyCook",
+      "type": "percentage",
+      "value": 64,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/simplycook.com",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "AFFAWIN319",
+      "description": "64% off Orders at SimplyCook",
+      "type": "percentage",
+      "value": 64,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/simplycook.com",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "SIMPLY10",
+      "description": "82% off First Orders at SimplyCook",
+      "type": "percentage",
+      "value": 82,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/simplycook.com",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "COOK10",
+      "description": "82% off Orders at SimplyCook",
+      "type": "percentage",
+      "value": 82,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/simplycook.com",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "FB22",
+      "description": "64% off Orders at SimplyCook",
+      "type": "percentage",
+      "value": 64,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/simplycook.com",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
     }
   ]
 }

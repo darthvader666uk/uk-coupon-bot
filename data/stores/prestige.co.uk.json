@@ -54,17 +54,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/prestige.co.uk",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T00:50:55.407Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "EXTRA15",
@@ -170,6 +171,174 @@
         "lastTested": null
       },
       "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "EXTRA10VC",
+      "description": "10% off Orders at Prestige",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/prestige.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "PRES10OFF",
+      "description": "10% off Orders Over £60 at Prestige",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": 60,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/prestige.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "5OFFPRES",
+      "description": "£5 off Orders Over £50 at Prestige",
+      "type": "fixed",
+      "value": 5,
+      "minSpend": 50,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/prestige.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "10OFFPRES",
+      "description": "£10 off Orders Over £60 at Prestige",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": 60,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/prestige.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "PRES5OFF",
+      "description": "5% off Selected Orders at Prestige",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/prestige.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "WELCOME10",
+      "description": "10% off First Orders at Prestige",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/prestige.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "5OFF",
+      "description": "5% off Orders at Prestige",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/prestige.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "EXCLUSIVE15",
+      "description": "15% off Orders Over £80 at Prestige",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": 80,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/prestige.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "domain": "theatreticketsdirect.co.uk",
+  "name": "Theatre Tickets Direct",
+  "category": "general",
+  "codes": [
+    {
+      "code": "AWINVOUCH",
+      "description": "3% off Bookings at Theatre Tickets Direct",
+      "type": "percentage",
+      "value": 3,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/theatreticketsdirect.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    }
+  ]
+}

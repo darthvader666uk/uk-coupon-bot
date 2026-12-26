@@ -155,11 +155,12 @@
       "sources": [
         "hukd",
         "coupert",
-        "caramel"
+        "caramel",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/stylevana.com",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-24T13:18:22.340Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -167,7 +168,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-04T00:00:00Z",
-      "listedAt": "2026-12-06T15:08:30.897Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "AFFCOZY24",
@@ -225,17 +226,18 @@
       "sources": [
         "hukd",
         "coupert",
-        "caramel"
+        "caramel",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/stylevana.com",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-26T13:21:35.007Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T13:21:35.007Z",
+      "listedAt": "2026-12-26T23:52:49.582Z",
       "verified": true,
       "lastWorkedAt": "2026-11-21T00:00:00Z"
     },
@@ -1890,6 +1892,48 @@
       "verified": true,
       "lastWorkedAt": "2026-12-22T03:42:17.254Z",
       "listedAt": "2026-12-26T13:21:35.007Z"
+    },
+    {
+      "code": "AFFVCUK",
+      "description": "Up to 20% off Orders at Stylevana",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/stylevana.com",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "RFCART7",
+      "description": "Up to 15% off Orders at Stylevana",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/stylevana.com",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
     }
   ]
 }

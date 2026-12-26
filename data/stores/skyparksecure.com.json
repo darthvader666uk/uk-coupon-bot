@@ -178,11 +178,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/skyparksecure.com",
       "addedAt": "2026-12-24T13:18:22.340Z",
-      "lastSeen": "2026-12-26T13:21:35.007Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -190,7 +191,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-23T06:52:44.952Z",
-      "listedAt": "2026-12-26T13:21:35.007Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "SAVEWITHSPS",
@@ -275,6 +276,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-26T00:26:18.236Z"
+    },
+    {
+      "code": "AFFVCSPS",
+      "description": "Up to 20% off Bookings at SkyParkSecure Airport Parking",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/skyparksecure.com",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
     }
   ]
 }

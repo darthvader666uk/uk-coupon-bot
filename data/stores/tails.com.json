@@ -56,17 +56,18 @@
       "expiry": "2027-01-30T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/tails.com",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-26T13:21:35.007Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T13:21:35.007Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "SODEXO80",
@@ -639,11 +640,12 @@
       "expiry": "2026-12-29T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/tails.com",
       "addedAt": "2026-12-24T13:18:22.340Z",
-      "lastSeen": "2026-12-26T13:21:35.007Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -651,7 +653,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-22T10:13:27.149Z",
-      "listedAt": "2026-12-26T13:21:35.007Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "REWARD75",
@@ -675,6 +677,48 @@
       "verified": true,
       "lastWorkedAt": "2026-12-25T10:54:46.546Z",
       "listedAt": "2026-12-26T13:21:35.007Z"
+    },
+    {
+      "code": "TAILS75",
+      "description": "75% off First Orders at tails.com",
+      "type": "percentage",
+      "value": 75,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/tails.com",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "UM2NRG",
+      "description": "1 Month Free Kibble plus £2 Delivery on First Orders at tails.com",
+      "type": "fixed",
+      "value": 2,
+      "minSpend": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/tails.com",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
     }
   ]
 }

@@ -13,17 +13,18 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "couponio"
+        "couponio",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/shop.oralb.co.uk",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-26T13:21:35.007Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T13:21:35.007Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "BRAUNDEAL",
@@ -47,6 +48,27 @@
       "verified": true,
       "lastWorkedAt": "2026-12-16T12:29:28.679Z",
       "listedAt": "2026-12-26T13:21:35.007Z"
+    },
+    {
+      "code": "VCUKORALB26",
+      "description": "£10 off Orders Over £100 at Oral-B",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": 100,
+      "expiry": "2026-12-31T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/shop.oralb.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
     }
   ]
 }

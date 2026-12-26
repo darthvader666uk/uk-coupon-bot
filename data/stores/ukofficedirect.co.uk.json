@@ -81,11 +81,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/ukofficedirect.co.uk",
       "addedAt": "2026-12-19T11:26:01.758Z",
-      "lastSeen": "2026-12-25T00:37:53.308Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -93,7 +94,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-18T08:15:10.784Z",
-      "listedAt": "2026-12-25T00:37:53.308Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "FGHAMPER2",
@@ -125,17 +126,18 @@
       "expiry": "2026-12-31T23:59:59.000Z",
       "source": "codes-co-uk",
       "sources": [
-        "codes-co-uk"
+        "codes-co-uk",
+        "vouchercodes"
       ],
       "url": "https://www.codes.co.uk/uk-office-direct",
       "addedAt": "2026-12-20T11:29:31.180Z",
-      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T13:25:03.836Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "FGHAMPER3",
@@ -168,17 +170,18 @@
       "expiry": "2026-12-31T23:59:59.000Z",
       "source": "codes-co-uk",
       "sources": [
-        "codes-co-uk"
+        "codes-co-uk",
+        "vouchercodes"
       ],
       "url": "https://www.codes.co.uk/uk-office-direct",
       "addedAt": "2026-12-20T11:29:31.180Z",
-      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T13:25:03.836Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "FREEWINEDUO",
@@ -231,17 +234,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/ukofficedirect.co.uk",
       "addedAt": "2026-12-24T15:53:00.853Z",
-      "lastSeen": "2026-12-25T00:37:53.308Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T00:37:53.308Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "15OFFSHOPPING99DEC",
@@ -609,17 +613,102 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/ukofficedirect.co.uk",
       "addedAt": "2026-12-25T00:37:53.308Z",
-      "lastSeen": "2026-12-25T00:37:53.308Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T00:37:53.308Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "FGIFTCRAWFORDS",
+      "description": "Free Gift with Orders Over £179 at UK Office Direct",
+      "type": "fixed",
+      "value": 179,
+      "minSpend": 179,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/ukofficedirect.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "FGIFTBORDERBISCUITS",
+      "description": "Free Gift with Orders Over £200 at UK Office Direct",
+      "type": "fixed",
+      "value": 200,
+      "minSpend": 200,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/ukofficedirect.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "FGIFTWALKERSCHEESE",
+      "description": "Free Gift with Orders Over £250 at UK Office Direct",
+      "type": "fixed",
+      "value": 250,
+      "minSpend": 250,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/ukofficedirect.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "FGIFTSHORTBREAD",
+      "description": "Free Gift with Orders Over £125 at UK Office Direct",
+      "type": "fixed",
+      "value": 125,
+      "minSpend": 125,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/ukofficedirect.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
     }
   ]
 }

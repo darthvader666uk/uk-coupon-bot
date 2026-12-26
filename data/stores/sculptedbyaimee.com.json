@@ -736,17 +736,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/sculptedbyaimee.com",
       "addedAt": "2026-12-25T15:52:01.839Z",
-      "lastSeen": "2026-12-26T00:26:18.236Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T00:26:18.236Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "GLOW10D4DPL5G3",
@@ -770,6 +771,27 @@
       "verified": true,
       "lastWorkedAt": "2026-12-26T00:00:00Z",
       "listedAt": "2026-12-26T13:21:35.007Z"
+    },
+    {
+      "code": "SKIN25",
+      "description": "25% off 2 or More Skincare Orders at Sculpted By Aimee",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/sculptedbyaimee.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
     }
   ]
 }

@@ -85,13 +85,13 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/scancom.co.uk",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-26T15:15:05.681Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T15:15:05.681Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "5%VIP",
@@ -215,7 +215,7 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/scancom.co.uk",
       "addedAt": "2026-11-25T16:23:21.938Z",
-      "lastSeen": "2026-12-26T15:15:05.681Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -223,7 +223,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-23T08:23:03.736Z",
-      "listedAt": "2026-12-26T15:15:05.681Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "HUKDEXEC",
@@ -286,13 +286,13 @@
       ],
       "url": "https://couponio.uk/store/scancom.co.uk",
       "addedAt": "2026-12-16T15:55:57.827Z",
-      "lastSeen": "2026-12-26T15:15:05.681Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T15:15:05.681Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "SCANCOM5",
@@ -300,21 +300,22 @@
       "type": "percentage",
       "value": 5,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-01-06T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.wethrift.com/codes/scancom.co.uk",
       "addedAt": "2026-12-22T17:31:37.342Z",
-      "lastSeen": "2026-12-26T00:26:18.236Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T00:26:18.236Z"
+      "listedAt": "2026-12-26T23:52:49.582Z"
     },
     {
       "code": "HUKDMAXED",
@@ -402,6 +403,48 @@
       "verified": true,
       "lastWorkedAt": "2026-12-22T05:06:38.818Z",
       "listedAt": "2026-12-26T13:21:35.007Z"
+    },
+    {
+      "code": "5%OFFO2",
+      "description": "5% off O2 Preloaded SIM Orders at Scancom UK",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/scancom.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
+    },
+    {
+      "code": "10%OFFEE",
+      "description": "10% off EE Preloaded SIM Orders at Scancom UK",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2027-01-05T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/scancom.co.uk",
+      "addedAt": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T23:52:49.582Z"
     }
   ]
 }
