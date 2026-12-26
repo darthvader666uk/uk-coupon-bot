@@ -64,7 +64,7 @@ These codes come from coupon sites, and almost none of them have been tested by 
 
 Pressing 👎 opens a ready-filled GitHub issue for you to submit (you need a GitHub account). The next run removes the code and closes the issue.
 
-IF you report a lot, you can skip that step: make a fine-grained GitHub token with only Issues (read and write) on this repo, then in the Tampermonkey menu press Set GitHub token for reports. 👎 then files the report straight away.
+IF you report a lot, you can skip that step: make a fine-grained GitHub token with only Issues (read and write) on this repo, then in the Tampermonkey menu press Set GitHub token for reports. 👎 then files the report straight away. This bit only works for the repo owner, GitHub does not let fine-grained tokens write to someone else's repo. Everyone else, stick with the ready-filled issue.
 
 ## Privacy:
 

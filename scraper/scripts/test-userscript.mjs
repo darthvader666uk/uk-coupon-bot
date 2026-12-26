@@ -350,7 +350,7 @@ console.log("\nVoting and hiding");
   await page.waitForTimeout(100);
   check("thumbs-down decrements badge", (await page.locator("#ukcp-badge").textContent()) === "2");
   check("no token: thumbs-down opens the prefilled issue",
-    (await page.evaluate(() => window.__ukcpOpened || "")).includes("/issues/new?labels=failed-code"));
+    (await page.evaluate(() => window.__ukcpOpened || "")).includes("/issues/new?title="));
 
   // A code you marked as broken must sink, not sit at the top greyed out.
   const order = await page.locator(".ukcp-code").allTextContents();

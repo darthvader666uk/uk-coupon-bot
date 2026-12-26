@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         UK Coupon Checker
 // @namespace    https://github.com/darthvader666uk/uk-coupon-bot
-// @version      2.8.0
+// @version      2.8.1
 // @description  Shows available UK coupon codes for the current store. Copies a code and fills the promo box for you — you press Apply (on eBay it presses Apply and reads the answer).
 // @updateURL    https://raw.githubusercontent.com/darthvader666uk/uk-coupon-bot/main/tampermonkey/UK%20Coupon%20Checker.user.js
 // @downloadURL  https://raw.githubusercontent.com/darthvader666uk/uk-coupon-bot/main/tampermonkey/UK%20Coupon%20Checker.user.js
@@ -819,7 +819,7 @@
     ].join("\n");
     const url =
       `https://github.com/${REPO}/issues/new` +
-      `?labels=failed-code&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+      `?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
     const openPage = () => {
       if (typeof GM_openInTab === "function") GM_openInTab(url, { active: true });
       else window.open(url, "_blank");
@@ -877,7 +877,7 @@
     ].join("\n");
     const url =
       `https://github.com/${REPO}/issues/new` +
-      `?labels=store-request&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+      `?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
     if (typeof GM_openInTab === "function") GM_openInTab(url, { active: true });
     else window.open(url, "_blank");
   }

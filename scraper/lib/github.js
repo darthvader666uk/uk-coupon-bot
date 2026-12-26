@@ -221,14 +221,17 @@ export async function pushFiles(files, commitMessage) {
 }
 
 /**
- * Fetch all open issues labeled "failed-code" and extract code+store pairs
+ * Fetch all open failed-code reports and extract code+store pairs.
+ *
+ * Matched on the title, not the label: GitHub drops labels on issues opened by
+ * anyone without push access, so a label filter only ever sees the owner's.
  */
 export async function fetchFailedCodeIssues() {
   const token = getToken();
   if (!token) return [];
 
   const repo = getRepo();
-  const url = `${API_BASE}/repos/${repo}/issues?labels=failed-code&state=open&per_page=100`;
+  const url = `${API_BASE}/repos/${repo}/issues?state=open&per_page=100`;
   const headers = {
     Accept: "application/vnd.github.v3+json",
     Authorization: `Bearer ${token}`,
@@ -245,8 +248,10 @@ export async function fetchFailedCodeIssues() {
   const failed = [];
 
   for (const issue of issues) {
+    if (issue.pull_request) continue; // this endpoint lists PRs too
     // Parse code and store from title: "❌ Code failed: CODE @ STORE"
-    const match = issue.title.match(/Code failed: (.+?) @ (.+)/);
+    // Hostname only: anyone can file these, and store "*" would block a code everywhere.
+    const match = issue.title.match(/Code failed: (.+?) @ ([a-z0-9.-]+)\s*$/i);
     if (match) {
       failed.push({ code: match[1].trim(), storeDomain: match[2].trim(), issueNumber: issue.number });
     }
@@ -257,7 +262,8 @@ export async function fetchFailedCodeIssues() {
 }
 
 /**
- * Fetch all open issues labeled "store-request" and extract the hostnames.
+ * Fetch all open store requests and extract the hostnames. Matched on the
+ * title for the same reason as the failed codes above.
  *
  * Unlike the failed-code fetch this works without a token: the caramel matrix
  * job has none, and reading a public repo's issues is allowed anonymously.
@@ -267,7 +273,7 @@ export async function fetchFailedCodeIssues() {
 export async function fetchStoreRequestIssues() {
   const token = getToken();
   const repo = getRepo();
-  const url = `${API_BASE}/repos/${repo}/issues?labels=store-request&state=open&per_page=100`;
+  const url = `${API_BASE}/repos/${repo}/issues?state=open&per_page=100`;
   const headers = {
     Accept: "application/vnd.github.v3+json",
     "User-Agent": "uk-coupon-bot",
@@ -282,6 +288,7 @@ export async function fetchStoreRequestIssues() {
 
   const requests = [];
   for (const issue of await res.json()) {
+    if (issue.pull_request) continue;
     // Title: "🏪 Store request: zavvi.com"
     const match = issue.title.match(/Store request: ([a-z0-9.-]+)/i);
     if (match) requests.push({ domain: match[1].toLowerCase(), issueNumber: issue.number });
