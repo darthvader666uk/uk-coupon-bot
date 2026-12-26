@@ -285,7 +285,7 @@ Codes in the database per source, December 2026 (a code listed by 2 sources coun
 | codes.co.uk | Plain HTTP | new 2026-12-16 | ~11,200 stores, codes and expiry dates in the Next flight data |
 | LatestDeals | Plain HTTP (NAS runner) | new 2026-12-16 | ~8,200 retailers, codes in the embedded query state. Codes older than 120 days dropped |
 | Couponio | Plain HTTP (NAS runner) | new 2026-12-16 | ~6,000 stores, no dates, so only codes "last used" in the past 30 days |
-| VoucherCodes | Plain HTTP | new 2026-12-26 | ~1,400 stores, codes in the Nuxt page data. Per-user codes are never in the page, NHS and student ones are skipped |
+| VoucherCodes | Plain HTTP (NAS runner) | new 2026-12-26 | ~1,400 stores, codes in the Nuxt page data. Per-user codes are never in the page, NHS and student ones are skipped |
 | Savoo | Playwright | 4,000+ | Good UK breadth |
 | manual | By hand | a few | Codes that worked at checkout, or a club's member codes |
 

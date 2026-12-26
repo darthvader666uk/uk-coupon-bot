@@ -119,6 +119,8 @@ async function main() {
     database = { meta: { lastUpdated: new Date().toISOString(), totalCodes: 0, version: "1.0", sources: [] }, stores: {} };
   }
   database.meta = database.meta || { version: "1.0", sources: [] };
+  // Stores with codes before this run, so already on GitHub: see the store requests below.
+  const startingStores = new Set(Object.keys(database.stores).filter((d) => database.stores[d].codes?.length));
   const startingCodeCount = Object.values(database.stores).reduce((n, s) => n + (s.codes?.length || 0), 0);
 
   // Codes reported as broken. Without these the failed-code loop is pointless:
@@ -319,13 +321,14 @@ async function main() {
     console.log(`  ⚠ Failed to process failed-code issues: ${err.message}`);
   }
 
-  // Close store requests once the store has codes. Ones still empty stay open
-  // and are retried nightly by the caramel source.
+  // Close store requests once the store has codes from an earlier run. This run's codes are not
+  // pushed yet: on 2026-12-16 six requests closed here, the push then failed, and the codes were
+  // lost for good. Ones still open are retried nightly by the caramel source.
   try {
     const requests = await fetchStoreRequestIssues();
     let fulfilled = 0;
     for (const { domain, issueNumber } of requests) {
-      if (pruned.stores[canonicalDomain(domain)]?.codes?.length) {
+      if (startingStores.has(canonicalDomain(domain)) && pruned.stores[canonicalDomain(domain)]?.codes?.length) {
         await closeIssue(issueNumber);
         fulfilled++;
       }
