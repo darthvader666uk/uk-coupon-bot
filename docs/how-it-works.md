@@ -84,9 +84,9 @@ uk-coupon-bot/
 │   │   ├── codes-co-uk.js         # Plain HTTP — codes.co.uk store pages, codes in Next flight data
 │   │   ├── latestdeals.js         # Plain HTTP — LatestDeals retailer pages, codes in the query state
 │   │   ├── couponio.js            # Plain HTTP — Couponio store pages, recently used codes only
+│   │   ├── vouchercodes.js        # Plain HTTP — VoucherCodes store pages, codes in the Nuxt page data
 │   │   ├── savoo.js               # Playwright scraper — best UK breadth
 │   │   ├── knoji.js               # Playwright (headful) — densest per store
-│   │   ├── ggdeals.js             # Playwright (headful) — gaming stores
 │   │   ├── wethrift.js            # Wethrift, self-hosted runner
 │   │   └── coupert.js             # Playwright (headful) — self-hosted runner
 │   ├── lib/
@@ -285,15 +285,14 @@ Codes in the database per source, December 2026 (a code listed by 2 sources coun
 | codes.co.uk | Plain HTTP | new 2026-12-16 | ~11,200 stores, codes and expiry dates in the Next flight data |
 | LatestDeals | Plain HTTP (NAS runner) | new 2026-12-16 | ~8,200 retailers, codes in the embedded query state. Codes older than 120 days dropped |
 | Couponio | Plain HTTP (NAS runner) | new 2026-12-16 | ~6,000 stores, no dates, so only codes "last used" in the past 30 days |
+| VoucherCodes | Plain HTTP | new 2026-12-26 | ~1,400 stores, codes in the Nuxt page data. Per-user codes are never in the page, NHS and student ones are skipped |
 | Savoo | Playwright | 4,000+ | Good UK breadth |
-| GG.deals | Playwright (headful) | 290+ | Game-key resellers, global pricing |
 | manual | By hand | a few | Codes that worked at checkout, or a club's member codes |
 
 **Retired sources:** the old HotUKDeals scraper (invented store domains out of offer
 text, 4 usable entries in 18, replaced by `hukd.js`), MyVoucherCodes, NetVoucherCodes, Voucherbox, MoneySavingExpert (click-to-reveal: no
-codes in the HTML), VoucherCodes (half its codes ARE in `__NUXT_DATA__`, not built yet,
-see `coupon-sources-research-2026-12-16.md`),
-Honey (bot protection), Vouchercloud (Cloudflare), RetailMeNot, Wowcher
+codes in the HTML),
+Honey (bot protection), Vouchercloud (Cloudflare), GG.deals (Cloudflare, blocked everywhere since 2026-12-21), RetailMeNot, Wowcher
 
 Codes are only kept for a store whose domain actually resolves, and non-sterling
 codes are dropped except on the game-key resellers listed in `GLOBAL_STORES`,
@@ -306,7 +305,7 @@ which genuinely quote dollars to UK buyers.
 - The scraper respects rate limits (1.5-2s between requests)
 - Scraped codes no source has listed for 30 days are pruned. Codes added by
   hand (source `manual`) last 90 days, or until their `expiry` if one is set
-- **Bot protection:** Coupert and GG.deals sit behind Cloudflare, which serves
+- **Bot protection:** Coupert and Wethrift sit behind Cloudflare, which serves
   headless Chrome — old *or* new — an endless "Just a moment..." page. Both are
   scraped with a **headful** browser instead, which loads normally. CI has no
   display, so the workflow runs the scrape under `xvfb-run`.
@@ -322,4 +321,4 @@ which genuinely quote dollars to UK buyers.
   Firecrawl. That key expired, and because the GG.deals pre-fetch only logged
   the error and carried on, the scraper served a cache frozen since
   2026-07-13 while still refreshing each code's `lastSeen` — so long-dead codes
-  looked current. Both now scrape live and the dependency is gone.
+  looked current. The dependency is gone.

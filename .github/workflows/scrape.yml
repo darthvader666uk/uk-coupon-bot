@@ -28,15 +28,16 @@ jobs:
         # self-hosted runner via scrape-coupert.yml instead.
         # knoji was retired 2026-11-28: its store pages now 301 to simplycodes.com,
         # whose Cloudflare blocks GitHub, the TierHive server and curl_cffi alike.
+        # ggdeals was retired 2026-12-26: Cloudflare challenges GitHub and the NAS alike.
         # latestdeals and couponio run on the NAS (scrape-coupert.yml): GitHub's
         # IPs get an empty page or a 504 from them.
         source:
-          - ggdeals
           - savoo
           - caramel
           - hukd
           - coupert-www
           - codes-co-uk
+          - vouchercodes
 
     steps:
       - name: Checkout repo
@@ -56,7 +57,7 @@ jobs:
       # Chromium is ~150 MB and was downloaded three times a night. Cached on
       # the lockfile, so a Playwright bump still refreshes it.
       - name: Cache Playwright browsers
-        if: ${{ !contains(fromJSON('["caramel","coupert-www","hukd","codes-co-uk"]'), matrix.source) }}   # plain HTTP, no browser
+        if: ${{ !contains(fromJSON('["caramel","coupert-www","hukd","codes-co-uk","vouchercodes"]'), matrix.source) }}   # plain HTTP, no browser
         id: pw-cache
         uses: actions/cache@v6
         with:
@@ -64,19 +65,19 @@ jobs:
           key: playwright-${{ runner.os }}-${{ hashFiles('scraper/package-lock.json') }}
 
       - name: Install Playwright browsers
-        if: ${{ !contains(fromJSON('["caramel","coupert-www","hukd","codes-co-uk"]'), matrix.source) && steps.pw-cache.outputs.cache-hit != 'true' }}
+        if: ${{ !contains(fromJSON('["caramel","coupert-www","hukd","codes-co-uk","vouchercodes"]'), matrix.source) && steps.pw-cache.outputs.cache-hit != 'true' }}
         working-directory: scraper
         run: npx playwright install chromium --with-deps
 
       - name: Install Playwright system deps
-        if: ${{ !contains(fromJSON('["caramel","coupert-www","hukd","codes-co-uk"]'), matrix.source) && steps.pw-cache.outputs.cache-hit == 'true' }}
+        if: ${{ !contains(fromJSON('["caramel","coupert-www","hukd","codes-co-uk","vouchercodes"]'), matrix.source) && steps.pw-cache.outputs.cache-hit == 'true' }}
         working-directory: scraper
         run: npx playwright install-deps chromium
 
       - name: Scrape ${{ matrix.source }}
         working-directory: scraper
         # xvfb-run gives the runner a virtual display. Cloudflare-protected
-        # sources (Coupert, GG.deals) need a *headful* browser -- headless
+        # sources (Coupert, Wethrift) need a *headful* browser -- headless
         # Chrome, old or new, is served "Just a moment..." forever. Harmless
         # for the sources that run headless or need no browser at all.
         run: xvfb-run -a node index.js --source=${{ matrix.source }} --emit=artifacts/${{ matrix.source }}.json

@@ -23,7 +23,6 @@ if (existsSync(envPath)) {
   }
 }
 
-import { scrape as scrapeGGdeals } from "./sources/ggdeals.js";
 import { scrape as scrapeSavoo } from "./sources/savoo.js";
 import { scrape as scrapeCoupert } from "./sources/coupert.js";
 import { scrape as scrapeKnoji } from "./sources/knoji.js";
@@ -34,6 +33,7 @@ import { scrape as scrapeHukd } from "./sources/hukd.js";
 import { scrape as scrapeCodesCoUk } from "./sources/codes-co-uk.js";
 import { scrape as scrapeLatestDeals } from "./sources/latestdeals.js";
 import { scrape as scrapeCouponio } from "./sources/couponio.js";
+import { scrape as scrapeVoucherCodes } from "./sources/vouchercodes.js";
 import { mergeCodes, pruneStaleCodes, pruneExpiredCodes, normalizeCode, removeCode, sanitizeStores, markListed } from "./lib/normalizer.js";
 import { canonicalDomain } from "./lib/stores.js";
 import { isEmptyScrape, hasCollapsed } from "./lib/guards.js";
@@ -164,7 +164,6 @@ async function main() {
 
   // Run scrapers
   const scrapers = [];
-  if (!sourceFlag || sourceFlag === "ggdeals") scrapers.push({ name: "ggdeals", fn: scrapeGGdeals });
   if (!sourceFlag || sourceFlag === "savoo") scrapers.push({ name: "savoo", fn: scrapeSavoo });
   if (!sourceFlag || sourceFlag === "coupert") scrapers.push({ name: "coupert", fn: scrapeCoupert });
   if (!sourceFlag || sourceFlag === "knoji") scrapers.push({ name: "knoji", fn: scrapeKnoji });
@@ -175,6 +174,7 @@ async function main() {
   if (!sourceFlag || sourceFlag === "codes-co-uk") scrapers.push({ name: "codes-co-uk", fn: scrapeCodesCoUk });
   if (!sourceFlag || sourceFlag === "latestdeals") scrapers.push({ name: "latestdeals", fn: scrapeLatestDeals });
   if (!sourceFlag || sourceFlag === "couponio") scrapers.push({ name: "couponio", fn: scrapeCouponio });
+  if (!sourceFlag || sourceFlag === "vouchercodes") scrapers.push({ name: "vouchercodes", fn: scrapeVoucherCodes });
 
   // Re-run the cleaning rules over the stored database without scraping.
   // The registry decides which domain a code belongs to, so when it is

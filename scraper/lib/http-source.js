@@ -1,6 +1,6 @@
 /**
  * The fetch loop shared by the plain-HTTP store-page sources (codes.co.uk,
- * LatestDeals, Couponio): one GET per store page, a gap between requests, a
+ * LatestDeals, Couponio, VoucherCodes): one GET per store page, a gap between requests, a
  * run deadline, and an early stop when the very first pages all fail (a
  * block, not a bad page). Same rules as hukd.js, which predates this file.
  */
@@ -62,7 +62,8 @@ export async function crawl(label, items, visit, { gapMs = 1500, deadlineMs = 38
       const reason = err.message.split("\n")[0];
       errors.push(`${item}: ${reason}`);
       console.log(`[${label}] ${item}: ${reason}`);
-      if (!anySuccess && consecutiveFailures >= ABORT_AFTER_CONSECUTIVE_FAILURES) {
+      // A run of 429s mid-crawl means we have been rate limited: stop asking.
+      if ((!anySuccess || reason === "HTTP 429") && consecutiveFailures >= ABORT_AFTER_CONSECUTIVE_FAILURES) {
         const msg = `blocked after ${consecutiveFailures} consecutive failures`;
         console.log(`[${label}] ${msg}`);
         errors.push(msg);

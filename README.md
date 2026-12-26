@@ -2,7 +2,7 @@
 
 Discount codes for about 5,500 UK shops, shown right there on the shop's own page when you get to checkout.
 
-SO this is how it works: a bot collects UK discount codes several times a day from 10 coupon sites (Coupert, Knoji, Wethrift, Caramel, HotUKDeals, Savoo, GG.deals, codes.co.uk, LatestDeals and Couponio) and keeps them all in this repo as public files. A small browser script then checks which shop you're on and shows you that shop's codes. No sign up, no account, no affiliate links, and it's free.
+SO this is how it works: a bot collects UK discount codes several times a day from 10 coupon sites (Coupert, Knoji, Wethrift, Caramel, HotUKDeals, Savoo, codes.co.uk, LatestDeals, Couponio and VoucherCodes) and keeps them all in this repo as public files. A small browser script then checks which shop you're on and shows you that shop's codes. No sign up, no account, no affiliate links, and it's free.
 
 ## Installing it:
 

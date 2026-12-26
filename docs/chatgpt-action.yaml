@@ -24,7 +24,7 @@ openapi: 3.1.0
 info:
   title: UK Coupon Bot
   version: 1.0.0
-  description: UK shop discount codes, scraped hourly from Savoo, Knoji, GG.deals, Coupert, Caramel, Wethrift and HotUKDeals. Read-only, no key.
+  description: UK shop discount codes, scraped hourly from Savoo, Knoji, Coupert, Caramel, Wethrift and HotUKDeals. Read-only, no key.
 servers:
   - url: https://cdn.jsdelivr.net/gh/darthvader666uk/uk-coupon-bot@main/data
 paths:

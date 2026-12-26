@@ -58,7 +58,7 @@ function findCachedChromium() {
 /**
  * Launch a *headful* browser.
  *
- * Cloudflare-protected sites (Coupert, GG.deals) detect headless Chrome and
+ * Cloudflare-protected sites (Coupert, Wethrift) detect headless Chrome and
  * serve "Just a moment..." forever. Measured against uk.coupert.com:
  *
  *   headless (default)  -> challenged
