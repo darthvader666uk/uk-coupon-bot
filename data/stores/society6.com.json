@@ -138,17 +138,60 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "caramel"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/society6.com",
       "addedAt": "2026-12-25T15:52:01.839Z",
-      "lastSeen": "2026-12-26T00:26:18.236Z",
+      "lastSeen": "2026-12-26T12:24:25.363Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T00:26:18.236Z"
+      "listedAt": "2026-12-26T12:24:25.363Z"
+    },
+    {
+      "code": "LIVEDIN10",
+      "description": "10% Off (Storewide) at Society6",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/society6.com",
+      "addedAt": "2026-12-26T12:24:25.363Z",
+      "lastSeen": "2026-12-26T12:24:25.363Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T12:24:25.363Z"
+    },
+    {
+      "code": "HOLIDAY10",
+      "description": "Apply this Society6 promo code at checkout for an extra 10% off the 30% sitewide sale, bringing total savings to 40%.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/society6.com",
+      "addedAt": "2026-12-26T12:24:25.363Z",
+      "lastSeen": "2026-12-26T12:24:25.363Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T12:24:25.363Z"
     }
   ]
 }

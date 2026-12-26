@@ -22,7 +22,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T13:54:38.791Z"
+      "listedAt": null
     },
     {
       "code": "SAVEMORE",
@@ -46,6 +46,27 @@
       },
       "listedAt": "2026-11-24T16:33:07.720Z",
       "verified": true
+    },
+    {
+      "code": "XMAS3F5",
+      "description": "3 for £5 Christmas Cards at Card Factory",
+      "type": "fixed",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/card-factory-discount-codes",
+      "addedAt": "2026-12-26T12:24:25.363Z",
+      "lastSeen": "2026-12-26T12:24:25.363Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-26T12:24:25.363Z"
     }
   ]
 }
