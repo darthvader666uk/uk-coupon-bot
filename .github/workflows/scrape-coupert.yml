@@ -24,7 +24,7 @@ on:
   schedule:
     - cron: '30 7 * * *'   # 07:30 UTC, after the main 06:00 cloud run
     # A second lap so each store is checked every ~3 days rather than ~5.
-    # sources/coupert.js moves its slice every 12 hours to match.
+    # sources/coupert.js moves its slice on every run to match.
     - cron: '30 19 * * *'
   workflow_dispatch:
 

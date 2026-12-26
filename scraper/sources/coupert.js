@@ -19,12 +19,17 @@ const BASE_URL = "https://uk.coupert.com/promo-code";
 /** Lists ~2,600 store pages (2026-09-28); the scraper used to visit 20. */
 const DIRECTORY_URL = "https://uk.coupert.com/stores";
 /**
- * Directory stores per run, on the same rotating slice Savoo uses, so the
- * whole directory is covered every four days. A store took ~2.5s including
- * the pacing below when measured on 2026-09-28, so 600 is ~25 minutes on the
- * self-hosted runner, which costs nothing to keep busy.
+ * Pause between stores. Since 2026-12-15 Coupert's Cloudflare blocks the home
+ * IP for 30 minutes when it asks too fast, and the old 2s gap set that off in
+ * almost every run (3,400 codes a run became 20 to 400).
  */
-export const STORES_PER_RUN = 600;
+const GAP_MS = 5000;
+/**
+ * Directory stores per run, on the same rotating slice Savoo uses. At GAP_MS
+ * this fits inside RUN_DEADLINE_MS, and two runs a day cover the whole
+ * directory (~2,500 stores) in about three days.
+ */
+export const STORES_PER_RUN = 450;
 /** Stop starting new stores after this, so a slow night still gets committed. */
 const RUN_DEADLINE_MS = 55 * 60 * 1000;
 
@@ -391,8 +396,10 @@ export async function scrape(stores = null) {
         as.map((a) => /\/promo-code\/([a-z0-9-]+)\/?$/.exec(new URL(a.href).pathname)?.[1]).filter(Boolean));
       const rest = [...new Set(slugs)].filter((s) => !STORES.includes(s)).sort();
       console.log(`[Coupert] Directory lists ${rest.length} stores beyond the ${STORES.length} pinned`);
-      // Twice a day (scrape-coupert.yml), so the slice moves every 12 hours.
-      storeList = [...STORES, ...selectSlice(rest, STORES_PER_RUN, Math.floor(Date.now() / 43200000))];
+      // The slice moves every run. GitHub starts both daily runs hours late, so
+      // going by the clock gave them the same slice. Off GitHub, every 12 hours.
+      const turn = Number(process.env.GITHUB_RUN_NUMBER) || Math.floor(Date.now() / 43200000);
+      storeList = [...STORES, ...selectSlice(rest, STORES_PER_RUN, turn)];
     } catch (err) {
       console.log(`[Coupert] Directory unavailable (${err.message.split("\n")[0]}) — pinned stores only`);
     }
@@ -406,9 +413,7 @@ export async function scrape(stores = null) {
     }
     const before = entries.length;
     await scrapeStore(slug, false);
-    // Pace the requests. Twenty back-to-back loads tripped Cloudflare from
-    // halfway down the list even on a residential IP.
-    await new Promise((r) => setTimeout(r, 2000));
+    await new Promise((r) => setTimeout(r, GAP_MS));
     if (entries.length > before) {
       anySuccess = true;
       consecutiveFailures = 0;
@@ -429,7 +434,7 @@ export async function scrape(stores = null) {
     for (const slug of failed) {
       if (Date.now() - start > RUN_DEADLINE_MS) break;
       await scrapeStore(slug, true);
-      await new Promise((r) => setTimeout(r, 3000));
+      await new Promise((r) => setTimeout(r, GAP_MS));
     }
   }
 
