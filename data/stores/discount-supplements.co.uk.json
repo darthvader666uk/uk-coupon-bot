@@ -33,17 +33,102 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/discount-supplements.co.uk",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-27T16:53:35.502Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T23:52:49.582Z"
+      "listedAt": "2026-12-27T16:53:35.502Z"
+    },
+    {
+      "code": "XLSTARTERBUNDLE",
+      "description": "Save 10% on your order at Discount Supplements with code XLSTARTERBUNDLE.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/discount-supplements.co.uk",
+      "addedAt": "2026-12-27T16:53:35.502Z",
+      "lastSeen": "2026-12-27T16:53:35.502Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T16:53:35.502Z"
+    },
+    {
+      "code": "BEAST15",
+      "description": "Save 15% on your order at Discount Supplements with code BEAST15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/discount-supplements.co.uk",
+      "addedAt": "2026-12-27T16:53:35.502Z",
+      "lastSeen": "2026-12-27T16:53:35.502Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T16:53:35.502Z"
+    },
+    {
+      "code": "25WHEY",
+      "description": "Take 25% off select items at Discount Supplements with code 25WHEY.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/discount-supplements.co.uk",
+      "addedAt": "2026-12-27T16:53:35.502Z",
+      "lastSeen": "2026-12-27T16:53:35.502Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T16:53:35.502Z"
+    },
+    {
+      "code": "GETSTRONG",
+      "description": "Save 10% on your order at Discount Supplements with code GETSTRONG.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/discount-supplements.co.uk",
+      "addedAt": "2026-12-27T16:53:35.502Z",
+      "lastSeen": "2026-12-27T16:53:35.502Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T16:53:35.502Z"
     }
   ]
 }

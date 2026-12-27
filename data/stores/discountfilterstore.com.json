@@ -12,17 +12,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/discountfilterstore.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-27T16:53:35.502Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T23:52:49.582Z"
+      "listedAt": "2026-12-27T16:53:35.502Z"
     },
     {
       "code": "ALLFILTERS",
@@ -54,17 +55,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/discountfilterstore.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-27T16:53:35.502Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T23:52:49.582Z"
+      "listedAt": "2026-12-27T16:53:35.502Z"
     },
     {
       "code": "SHIPFREE",
@@ -75,17 +77,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/discountfilterstore.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-27T16:53:35.502Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T23:52:49.582Z"
+      "listedAt": "2026-12-27T16:53:35.502Z"
     },
     {
       "code": "CYBER22",
@@ -233,6 +236,258 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "REPLACE10",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/discountfilterstore.com",
+      "addedAt": "2026-12-27T16:53:35.502Z",
+      "lastSeen": "2026-12-27T16:53:35.502Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T16:53:35.502Z"
+    },
+    {
+      "code": "XMAS10",
+      "description": "Save 10% on your order at Discount Filter Store with code XMAS10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/discountfilterstore.com",
+      "addedAt": "2026-12-27T16:53:35.502Z",
+      "lastSeen": "2026-12-27T16:53:35.502Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T16:53:35.502Z"
+    },
+    {
+      "code": "SAVE5",
+      "description": "Save 5% on your order at Discount Filter Store with code save5.",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/discountfilterstore.com",
+      "addedAt": "2026-12-27T16:53:35.502Z",
+      "lastSeen": "2026-12-27T16:53:35.502Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T16:53:35.502Z"
+    },
+    {
+      "code": "WELCOME10",
+      "description": "Save 10% on Uswf Pfas at Discount Filter Store with code WELCOME10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/discountfilterstore.com",
+      "addedAt": "2026-12-27T16:53:35.502Z",
+      "lastSeen": "2026-12-27T16:53:35.502Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T16:53:35.502Z"
+    },
+    {
+      "code": "THANKYOU10",
+      "description": "Save 10% on select items at Discount Filter Store with code THANKYOU10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/discountfilterstore.com",
+      "addedAt": "2026-12-27T16:53:35.502Z",
+      "lastSeen": "2026-12-27T16:53:35.502Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T16:53:35.502Z"
+    },
+    {
+      "code": "SOFT10",
+      "description": "Save 10% on water softeners at Discount Filter Store with code SOFT10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/discountfilterstore.com",
+      "addedAt": "2026-12-27T16:53:35.502Z",
+      "lastSeen": "2026-12-27T16:53:35.502Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T16:53:35.502Z"
+    },
+    {
+      "code": "FRESH5",
+      "description": "Save 5% on Air Filters and Tier1 Fridge Filters at Discount Filter Store with code FRESH5.",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/discountfilterstore.com",
+      "addedAt": "2026-12-27T16:53:35.502Z",
+      "lastSeen": "2026-12-27T16:53:35.502Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T16:53:35.502Z"
+    },
+    {
+      "code": "SLEIGHSHIP",
+      "description": "Get free shipping at Discount Filter Store with code SLEIGHSHIP.",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/discountfilterstore.com",
+      "addedAt": "2026-12-27T16:53:35.502Z",
+      "lastSeen": "2026-12-27T16:53:35.502Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T16:53:35.502Z"
+    },
+    {
+      "code": "HEATSEASON10",
+      "description": "Save 10% on Tier1 Air Filters at Discount Filter Store with code HEATSEASON10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/discountfilterstore.com",
+      "addedAt": "2026-12-27T16:53:35.502Z",
+      "lastSeen": "2026-12-27T16:53:35.502Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T16:53:35.502Z"
+    },
+    {
+      "code": "FRESHFLOW10",
+      "description": "Save 10% on Tier1 and Uswf Whole House Cartridges at Discount Filter Store with code FRESHFLOW10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/discountfilterstore.com",
+      "addedAt": "2026-12-27T16:53:35.502Z",
+      "lastSeen": "2026-12-27T16:53:35.502Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T16:53:35.502Z"
+    },
+    {
+      "code": "MERRY6",
+      "description": "Save 6% on All Tier1 Filters at Discount Filter Store with code MERRY6.",
+      "type": "percentage",
+      "value": 6,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/discountfilterstore.com",
+      "addedAt": "2026-12-27T16:53:35.502Z",
+      "lastSeen": "2026-12-27T16:53:35.502Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T16:53:35.502Z"
+    },
+    {
+      "code": "GUESTREADY10",
+      "description": "Save 10% on Tier1 Fridge Filters at Discount Filter Store with code GUESTREADY10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/discountfilterstore.com",
+      "addedAt": "2026-12-27T16:53:35.502Z",
+      "lastSeen": "2026-12-27T16:53:35.502Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T16:53:35.502Z"
     }
   ]
 }
