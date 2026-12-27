@@ -37,18 +37,19 @@
         "knoji",
         "caramel",
         "hukd",
-        "codes-co-uk"
+        "codes-co-uk",
+        "vouchercodes"
       ],
       "url": "https://bloomandwild.knoji.com/",
       "addedAt": "2026-10-21T10:58:47.715Z",
-      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-27T12:32:07.787Z"
+      "listedAt": "2026-12-27T15:37:53.714Z"
     },
     {
       "code": "TVJ2JW4J",
@@ -1732,17 +1733,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/bloomandwild.com",
       "addedAt": "2026-12-16T15:55:57.827Z",
-      "lastSeen": "2026-12-20T23:37:25.950Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-20T23:37:25.950Z"
+      "listedAt": "2026-12-27T15:37:53.714Z"
     },
     {
       "code": "Y6G3W",
@@ -1821,17 +1823,18 @@
         "latestdeals",
         "caramel",
         "hukd",
-        "codes-co-uk"
+        "codes-co-uk",
+        "vouchercodes"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/bloomandwild.com",
       "addedAt": "2026-12-16T15:55:57.827Z",
-      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-27T12:32:07.787Z",
+      "listedAt": "2026-12-27T15:37:53.714Z",
       "verified": true,
       "lastWorkedAt": "2026-12-16T15:39:24.678Z"
     },
@@ -2596,6 +2599,27 @@
       "verified": true,
       "lastWorkedAt": "2026-12-18T09:31:00.642Z",
       "listedAt": "2026-12-20T23:37:25.950Z"
+    },
+    {
+      "code": "TVJ4V66G",
+      "description": "£10 off First Orders Over £18 at Bloom &amp; Wild",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": 18,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/bloomandwild.com",
+      "addedAt": "2026-12-27T15:37:53.714Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T15:37:53.714Z"
     }
   ]
 }

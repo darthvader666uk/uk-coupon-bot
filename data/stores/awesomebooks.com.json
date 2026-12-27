@@ -35,11 +35,12 @@
       "expiry": "2026-11-16T23:59:00.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/awesomebooks.com",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-11-28T14:54:58.517Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -47,7 +48,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-25T12:42:36.260Z",
-      "listedAt": null
+      "listedAt": "2026-12-27T15:37:53.714Z"
     },
     {
       "code": "CLUE20",
@@ -59,11 +60,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "wethrift"
+        "wethrift",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/awesomebooks.com",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-12-22T13:25:03.836Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -71,7 +73,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-08T05:56:57.386Z",
-      "listedAt": "2026-12-21T19:44:49.850Z"
+      "listedAt": "2026-12-27T15:37:53.714Z"
     },
     {
       "code": "EXCLUSIVE25",
@@ -103,17 +105,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "vouchercodes"
       ],
       "url": "https://www.wethrift.com/codes/awesomebooks.com",
       "addedAt": "2026-11-16T20:10:17.525Z",
-      "lastSeen": "2026-12-21T19:44:49.850Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T19:44:49.850Z"
+      "listedAt": "2026-12-27T15:37:53.714Z"
     },
     {
       "code": "BOOKLOVER",
@@ -294,17 +297,18 @@
       "source": "latestdeals",
       "sources": [
         "latestdeals",
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/awesomebooks.com",
       "addedAt": "2026-12-16T15:55:57.827Z",
-      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-27T12:32:07.787Z",
+      "listedAt": "2026-12-27T15:37:53.714Z",
       "verified": true,
       "lastWorkedAt": "2026-12-20T11:49:44.922Z"
     },
@@ -328,6 +332,69 @@
         "lastTested": null
       },
       "listedAt": "2026-12-21T19:44:49.850Z"
+    },
+    {
+      "code": "THANKYOU",
+      "description": "15% off Used Book Orders at Awesome Books",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/awesomebooks.com",
+      "addedAt": "2026-12-27T15:37:53.714Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T15:37:53.714Z"
+    },
+    {
+      "code": "HELLOAGAIN",
+      "description": "20% off Used Book Orders at Awesome Books",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/awesomebooks.com",
+      "addedAt": "2026-12-27T15:37:53.714Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T15:37:53.714Z"
+    },
+    {
+      "code": "READMORE",
+      "description": "20% off 2 or More Used Book Orders at Awesome Books",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/awesomebooks.com",
+      "addedAt": "2026-12-27T15:37:53.714Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T15:37:53.714Z"
     }
   ]
 }

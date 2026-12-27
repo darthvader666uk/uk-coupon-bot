@@ -143,20 +143,21 @@
       "type": "percentage",
       "value": 6,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-01-05T23:59:59.000Z",
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/bensonsforbeds.co.uk",
       "addedAt": "2026-12-16T15:55:57.827Z",
-      "lastSeen": "2026-12-16T19:04:54.395Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T19:04:54.395Z"
+      "listedAt": "2026-12-27T15:37:53.714Z"
     },
     {
       "code": "VCUKBFB6NOV",

@@ -17,13 +17,15 @@
       ],
       "url": "https://www.latestdeals.co.uk/retailers/boxlunch.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-20T23:37:25.950Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-20T23:37:25.950Z"
+      "listedAt": "2026-12-27T15:37:53.714Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-25T15:29:30.115Z"
     },
     {
       "code": "APP10",
@@ -402,6 +404,52 @@
         "lastTested": null
       },
       "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "L3CJ45ZU",
+      "description": "£10 off Orders at BoxLunch",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/boxlunch.com",
+      "addedAt": "2026-12-27T15:37:53.714Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-25T15:25:17.861Z",
+      "listedAt": "2026-12-27T15:37:53.714Z"
+    },
+    {
+      "code": "H14AVHGI",
+      "description": "25% off Storewide at BoxLunch",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/boxlunch.com",
+      "addedAt": "2026-12-27T15:37:53.714Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-25T15:30:16.179Z",
+      "listedAt": "2026-12-27T15:37:53.714Z"
     }
   ]
 }

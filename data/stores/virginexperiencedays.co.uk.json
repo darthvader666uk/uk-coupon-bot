@@ -41,17 +41,18 @@
         "hukd",
         "wethrift",
         "codes-co-uk",
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://grabcaramel.com/coupons/virginexperiencedays.co.uk",
       "addedAt": "2026-11-10T14:12:41.909Z",
-      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-27T12:32:07.787Z",
+      "listedAt": "2026-12-27T15:37:53.714Z",
       "verified": true,
       "lastWorkedAt": "2026-12-19T15:04:08.521Z"
     },
@@ -219,11 +220,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/virginexperiencedays.co.uk",
       "addedAt": "2026-11-23T16:49:22.916Z",
-      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -231,7 +233,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-21T16:06:53.605Z",
-      "listedAt": "2026-12-27T12:32:07.787Z"
+      "listedAt": "2026-12-27T15:37:53.714Z"
     },
     {
       "code": "XMAS20",
@@ -481,19 +483,41 @@
       "sources": [
         "latestdeals",
         "caramel",
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/virginexperiencedays.co.uk",
       "addedAt": "2026-12-24T15:53:00.853Z",
-      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-27T12:32:07.787Z",
+      "listedAt": "2026-12-27T15:37:53.714Z",
       "verified": true,
       "lastWorkedAt": "2026-12-21T13:00:53.099Z"
+    },
+    {
+      "code": "FOLLOWLINKFORUNIQUECODE",
+      "description": "£20 off Orders Over £120 at Virgin Experience Days",
+      "type": "fixed",
+      "value": 20,
+      "minSpend": 120,
+      "expiry": "2027-01-05T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/virginexperiencedays.co.uk",
+      "addedAt": "2026-12-27T15:37:53.714Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T15:37:53.714Z"
     }
   ]
 }

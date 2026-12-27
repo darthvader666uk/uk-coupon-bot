@@ -32,20 +32,21 @@
       "type": "fixed",
       "value": 50,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-02-16T23:59:59.000Z",
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/huawei.com",
       "addedAt": "2026-12-19T14:20:20.578Z",
-      "lastSeen": "2026-12-24T00:45:27.207Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-24T00:45:27.207Z"
+      "listedAt": "2026-12-27T15:37:53.714Z"
     },
     {
       "code": "AOTHERCOLOUR50",
@@ -181,20 +182,21 @@
       "type": "percentage",
       "value": 10,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-12-31T05:59:59.000Z",
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/huawei.com",
       "addedAt": "2026-12-19T14:20:20.578Z",
-      "lastSeen": "2026-12-24T00:45:27.207Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-24T00:45:27.207Z"
+      "listedAt": "2026-12-27T15:37:53.714Z"
     },
     {
       "code": "AH10WATCH6",
@@ -342,6 +344,174 @@
         "lastTested": null
       },
       "listedAt": "2026-12-24T00:45:27.207Z"
+    },
+    {
+      "code": "A10OFFHWU2",
+      "description": "10% off HUAWEI Watch Ultimate 2 Orders at Huawei",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2027-01-06T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/consumer.huawei.com",
+      "addedAt": "2026-12-27T15:37:53.714Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T15:37:53.714Z"
+    },
+    {
+      "code": "A10OFFWATCH2",
+      "description": "10% off HUAWEI Watch D2 Orders at Huawei",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2027-01-07T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/consumer.huawei.com",
+      "addedAt": "2026-12-27T15:37:53.714Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T15:37:53.714Z"
+    },
+    {
+      "code": "A10OFFHWFB5",
+      "description": "10% off HUAWEI FreeBuds Pro 5 Orders at Huawei",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2027-01-06T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/consumer.huawei.com",
+      "addedAt": "2026-12-27T15:37:53.714Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T15:37:53.714Z"
+    },
+    {
+      "code": "A10OFFQ2OTH",
+      "description": "10% off Selected Orders at Huawei",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2027-01-05T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/consumer.huawei.com",
+      "addedAt": "2026-12-27T15:37:53.714Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T15:37:53.714Z"
+    },
+    {
+      "code": "AVOUCHERCODES",
+      "description": "Up to 50% off plus an Extra 10% off Orders at Huawei",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": "2027-01-07T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/consumer.huawei.com",
+      "addedAt": "2026-12-27T15:37:53.714Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T15:37:53.714Z"
+    },
+    {
+      "code": "A10OFFHWFC2",
+      "description": "£40 off, plus Extra 10% off FreeClip 2 Orders at Huawei",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/consumer.huawei.com",
+      "addedAt": "2026-12-27T15:37:53.714Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T15:37:53.714Z"
+    },
+    {
+      "code": "A10OFFWATCH5",
+      "description": "10% off HUAWEI WATCH 5 Orders at Huawei",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2027-01-01T05:59:00.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/consumer.huawei.com",
+      "addedAt": "2026-12-27T15:37:53.714Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T15:37:53.714Z"
+    },
+    {
+      "code": "A10OFFHWFC",
+      "description": "10% off HUAWEI Watch Orders at Huawei",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2027-01-01T05:59:00.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/consumer.huawei.com",
+      "addedAt": "2026-12-27T15:37:53.714Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T15:37:53.714Z"
     }
   ]
 }

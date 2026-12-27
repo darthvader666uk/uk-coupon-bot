@@ -13,11 +13,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "codes-co-uk"
+        "codes-co-uk",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/wearewild.com",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -25,7 +26,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-08T04:40:43.996Z",
-      "listedAt": "2026-12-27T12:32:07.787Z"
+      "listedAt": "2026-12-27T15:37:53.714Z"
     },
     {
       "code": "BODYCARE15",
@@ -85,11 +86,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "codes-co-uk"
+        "codes-co-uk",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/wearewild.com",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-12-23T13:09:26.453Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -97,7 +99,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-30T11:34:16.054Z",
-      "listedAt": "2026-12-23T13:09:26.453Z"
+      "listedAt": "2026-12-27T15:37:53.714Z"
     },
     {
       "code": "ELIXENE20",
@@ -1863,6 +1865,90 @@
         "lastTested": null
       },
       "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "VOUCHERWILD20",
+      "description": "20% off First Orders Over £12 at Wild",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": 12,
+      "expiry": "2026-12-31T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/wearewild.com",
+      "addedAt": "2026-12-27T15:37:53.714Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T15:37:53.714Z"
+    },
+    {
+      "code": "VOUCHERWILD25",
+      "description": "25% off First Orders Over £22 at Wild",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": 22,
+      "expiry": "2027-03-31T22:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/wearewild.com",
+      "addedAt": "2026-12-27T15:37:53.714Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T15:37:53.714Z"
+    },
+    {
+      "code": "VCWILD20",
+      "description": "20% off First Orders Over £12 at Wild",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": 12,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/wearewild.com",
+      "addedAt": "2026-12-27T15:37:53.714Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T15:37:53.714Z"
+    },
+    {
+      "code": "VCUKAFFSALE25",
+      "description": "25% off Orders at Wild",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": "2027-01-04T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/wearewild.com",
+      "addedAt": "2026-12-27T15:37:53.714Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T15:37:53.714Z"
     }
   ]
 }

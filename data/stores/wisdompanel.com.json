@@ -12,17 +12,18 @@
       "expiry": null,
       "source": "codes-co-uk",
       "sources": [
-        "codes-co-uk"
+        "codes-co-uk",
+        "vouchercodes"
       ],
       "url": "https://www.codes.co.uk/wisdom-panel",
       "addedAt": "2026-12-21T13:54:38.791Z",
-      "lastSeen": "2026-12-23T13:09:26.453Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T13:09:26.453Z"
+      "listedAt": "2026-12-27T15:37:53.714Z"
     },
     {
       "code": "WELCOME10",
@@ -33,17 +34,18 @@
       "expiry": null,
       "source": "codes-co-uk",
       "sources": [
-        "codes-co-uk"
+        "codes-co-uk",
+        "vouchercodes"
       ],
       "url": "https://www.codes.co.uk/wisdom-panel",
       "addedAt": "2026-12-21T13:54:38.791Z",
-      "lastSeen": "2026-12-23T13:09:26.453Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T13:09:26.453Z"
+      "listedAt": "2026-12-27T15:37:53.714Z"
     },
     {
       "code": "CHARLIE30",
@@ -155,6 +157,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "COMEBACK",
+      "description": "£10 off Orders at Wisdom Panel",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/wisdompanel.co.uk",
+      "addedAt": "2026-12-27T15:37:53.714Z",
+      "lastSeen": "2026-12-27T15:37:53.714Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T15:37:53.714Z"
     }
   ]
 }
