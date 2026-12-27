@@ -37,11 +37,12 @@
       "sources": [
         "hukd",
         "wethrift",
-        "latestdeals"
+        "latestdeals",
+        "codes-co-uk"
       ],
       "url": "https://www.hotukdeals.com/vouchers/nutriseed.co.uk",
       "addedAt": "2026-12-05T15:03:02.714Z",
-      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -49,7 +50,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-01T14:56:12.575Z",
-      "listedAt": "2026-12-25T17:10:02.932Z"
+      "listedAt": "2026-12-27T12:32:07.787Z"
     },
     {
       "code": "NUTRISEED15",
@@ -85,11 +86,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.hotukdeals.com/vouchers/nutriseed.co.uk",
       "addedAt": "2026-12-05T15:03:02.714Z",
-      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -97,7 +99,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-16T07:04:00.464Z",
-      "listedAt": "2026-12-25T17:10:02.932Z"
+      "listedAt": "2026-12-27T12:32:07.787Z"
     },
     {
       "code": "WRIGHTSON10",
@@ -169,20 +171,21 @@
       "type": "percentage",
       "value": 15,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.wethrift.com/codes/nutriseed.co.uk",
       "addedAt": "2026-12-08T21:57:46.037Z",
-      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T17:10:02.932Z"
+      "listedAt": "2026-12-27T12:32:07.787Z"
     },
     {
       "code": "NUT10",
@@ -674,20 +677,21 @@
       "type": "percentage",
       "value": 20,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-12-31T23:59:59.000Z",
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "codes-co-uk"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/nutriseed.co.uk",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-27T12:32:07.787Z"
     },
     {
       "code": "FREE15",
@@ -814,6 +818,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "HEALTHY25",
+      "description": "25% off selected items",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/nutriseed",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T12:32:07.787Z"
     }
   ]
 }

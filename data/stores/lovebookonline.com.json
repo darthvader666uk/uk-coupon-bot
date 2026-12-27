@@ -35,17 +35,20 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/lovebookonline.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-27T12:32:07.787Z",
+      "verified": true,
+      "lastWorkedAt": "2026-11-04T00:00:00Z"
     },
     {
       "code": "LOVEALWAYS10",
@@ -88,6 +91,157 @@
         "lastTested": null
       },
       "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "GIBI20",
+      "description": "12% Off Your Purchase",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/lovebookonline.com",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "STORY24",
+      "description": "Up To 20% Off Sitewide",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/lovebookonline.com",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "LCXMAS26",
+      "description": "Big Savings, Big Smiles: Take 15% Off Your Entire Cart",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/lovebookonline.com",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-15T00:00:00Z",
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "DIGITALXMAS26",
+      "description": "LoveBook Online offers promotional savings",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/lovebookonline.com",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-25T00:00:00Z",
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "6XFS",
+      "description": "Flash Sale: 35% Off Everything Plus Free Shipping",
+      "type": "percentage",
+      "value": 35,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/lovebookonline.com",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "6NRS",
+      "description": "Save 30% Sitewide With Free Shipping",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/lovebookonline.com",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "GIFTBOX",
+      "description": "Free Gift Box with Your Lovebook Order",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/lovebookonline.com",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T12:32:07.787Z"
     }
   ]
 }

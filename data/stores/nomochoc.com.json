@@ -94,20 +94,23 @@
       "type": "percentage",
       "value": 10,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.wethrift.com/codes/nomochoc.com",
       "addedAt": "2026-12-25T17:10:02.932Z",
-      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T17:10:02.932Z"
+      "listedAt": "2026-12-27T12:32:07.787Z",
+      "verified": true,
+      "lastWorkedAt": "2026-05-17T17:42:00Z"
     },
     {
       "code": "12BAR",
@@ -223,17 +226,20 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.wethrift.com/codes/nomochoc.com",
       "addedAt": "2026-12-25T17:10:02.932Z",
-      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T17:10:02.932Z"
+      "listedAt": "2026-12-27T12:32:07.787Z",
+      "verified": true,
+      "lastWorkedAt": "2024-09-11T15:42:00Z"
     },
     {
       "code": "WELCOME",
@@ -402,6 +408,52 @@
         "lastTested": null
       },
       "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "SAVE20",
+      "description": "Save 20% Plus Free delivery with Voucher",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/nomo",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-06-12T10:57:00Z",
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "NOMO5",
+      "description": "5% off your order",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/nomo",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-10-28T23:22:00Z",
+      "listedAt": "2026-12-27T12:32:07.787Z"
     }
   ]
 }

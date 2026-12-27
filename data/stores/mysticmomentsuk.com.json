@@ -54,17 +54,20 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "codes-co-uk"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/mysticmomentsuk.com",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-27T12:32:07.787Z",
+      "verified": true,
+      "lastWorkedAt": "2022-07-22T05:54:26.120000Z"
     },
     {
       "code": "RD15",
@@ -254,6 +257,52 @@
         "lastTested": null
       },
       "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "TCF10",
+      "description": "Save 10% on Everything",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/mystic-moments",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-23T15:13:04Z",
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "EOSAVE",
+      "description": "5% Off",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/mystic-moments",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2022-07-22T05:52:40.640000Z",
+      "listedAt": "2026-12-27T12:32:07.787Z"
     }
   ]
 }

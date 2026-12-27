@@ -12,17 +12,20 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/magazinecafestore.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-27T12:32:07.787Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-25T00:00:00Z"
     },
     {
       "code": "REDISCOVER10",
@@ -33,17 +36,20 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/magazinecafestore.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-27T12:32:07.787Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-26T00:00:00Z"
     },
     {
       "code": "FREESHIP49",
@@ -117,17 +123,20 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/magazinecafestore.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-27T12:32:07.787Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-25T00:00:00Z"
     },
     {
       "code": "BLACK5",
@@ -159,17 +168,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/magazinecafestore.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-27T12:32:07.787Z"
     },
     {
       "code": "HALLOWEEN5",
@@ -222,17 +232,152 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/magazinecafestore.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-27T12:32:07.787Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "code": "LOVEMC",
+      "description": "5% Off Storewide at Magazine Cafe",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/magazinecafestore.com",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-25T00:00:00Z",
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "BIRTHDAY5",
+      "description": "5% Off Storewide at Magazine Cafe",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/magazinecafestore.com",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-26T00:00:00Z",
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "FREESHIP59",
+      "description": "Free Shipping Storewide at Magazine Cafe",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/magazinecafestore.com",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "MEMORIAL5",
+      "description": "Claim 5% Off Select Items",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/magazinecafestore.com",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-26T00:00:00Z",
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "CHRISTMAS8",
+      "description": "Christmas Sale: 8% Off Single Issues",
+      "type": "percentage",
+      "value": 8,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/magazinecafestore.com",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "FREESHIP",
+      "description": "Magazine Cafe Ships Free With No Minimum",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/magazinecafestore.com",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T12:32:07.787Z"
     }
   ]
 }

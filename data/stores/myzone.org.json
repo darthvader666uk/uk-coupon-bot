@@ -12,17 +12,202 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/myzone.org",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2026-12-27T12:32:07.787Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-09T00:00:00Z"
+    },
+    {
+      "code": "MZSN001",
+      "description": "£100 off sitewide purchases",
+      "type": "fixed",
+      "value": 100,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/myzone",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "ELVTUK001-60",
+      "description": "£60 Off",
+      "type": "percentage",
+      "value": 60,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/myzone",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2023-09-29T07:42:30.843000Z",
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "WG202026",
+      "description": "20% Off Heart Rate Monitors voucher Code",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk",
+        "coupert"
+      ],
+      "url": "https://www.codes.co.uk/myzone",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-20T00:00:00Z",
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "FUNFITUS001",
+      "description": "Exclusive Myzone B2B Savings!",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": "2027-01-01T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/myzone",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "TMZ001-57963-70",
+      "description": "Special vouchers on Myzone Gear!",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": "2027-01-31T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk",
+        "coupert"
+      ],
+      "url": "https://www.codes.co.uk/myzone",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-18T00:00:00Z",
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "BANUK055",
+      "description": "All Shoppers Get 55% Off Eligible Myzone Orders",
+      "type": "percentage",
+      "value": 55,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/myzone.org",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-25T00:00:00Z",
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "PREMWGGB23",
+      "description": "20% Off Storewide at Myzone",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/myzone.org",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-25T00:00:00Z",
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "XFC1M1RKDRV7",
+      "description": "Myzone 15% Off for All Shoppers",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/myzone.org",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-27T00:00:00Z",
+      "listedAt": "2026-12-27T12:32:07.787Z"
     }
   ]
 }

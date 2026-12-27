@@ -33,19 +33,20 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/medichecks.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-12-17T19:59:03.660Z",
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "lastWorkedAt": "2026-12-27T00:00:00Z",
+      "listedAt": "2026-12-27T12:32:07.787Z"
     },
     {
       "code": "BF25",
@@ -119,17 +120,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/medichecks.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-27T12:32:07.787Z"
     },
     {
       "code": "JASMINECLOUGH-BF25",
@@ -140,17 +142,20 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/medichecks.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-27T12:32:07.787Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-23T00:00:00Z"
     },
     {
       "code": "THORSUPPS10",
@@ -161,17 +166,20 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/medichecks.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-27T12:32:07.787Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-27T00:00:00Z"
     },
     {
       "code": "TMC10",
@@ -182,17 +190,20 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/medichecks.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-27T12:32:07.787Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-27T00:00:00Z"
     },
     {
       "code": "PROCOACH",
@@ -266,17 +277,20 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/medichecks.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-27T12:32:07.787Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-18T00:00:00Z"
     },
     {
       "code": "SUMMER20",
@@ -319,6 +333,73 @@
         "lastTested": null
       },
       "listedAt": "2026-12-21T17:54:33.463Z"
+    },
+    {
+      "code": "BOXINGDAY",
+      "description": "Up to 20% Off Bestsellers",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/medichecks.com",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-27T00:00:00Z",
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "JAS10",
+      "description": "Medichecks 10% Off for New and Returning Shoppers",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/medichecks.com",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-26T00:00:00Z",
+      "listedAt": "2026-12-27T12:32:07.787Z"
+    },
+    {
+      "code": "KNOJI10",
+      "description": "10% Off Select Items at Medichecks",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/medichecks.com",
+      "addedAt": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-27T12:32:07.787Z"
     }
   ]
 }
