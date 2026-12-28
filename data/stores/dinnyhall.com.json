@@ -12,17 +12,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/dinnyhall.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T23:52:49.582Z"
+      "listedAt": "2026-12-28T20:39:56.232Z"
     },
     {
       "code": "DHBC436TP4",
@@ -54,17 +55,501 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/dinnyhall.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T23:52:49.582Z"
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "MISSYOU20",
+      "description": "20% off storewide",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "CHRISTMAS15",
+      "description": "Save 15% on full price products at Dinny Hall with code CHRISTMAS15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "DHW-1FAVE",
+      "description": "10% off storewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "SUNBEAM",
+      "description": "Take 25% off select items at Dinny Hall with code SUNBEAM.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "DHWC823XR8",
+      "description": "Save 10% on your order at Dinny Hall with code DHWC823XR8.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "THALASSAGOLD",
+      "description": "Save £100 on select items at Dinny Hall with code THALASSAGOLD.",
+      "type": "fixed",
+      "value": 100,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "INVEST20",
+      "description": "20% off Solid Gold",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "DHSALE15",
+      "description": "15% off select items",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "1DV58Z882V",
+      "description": "10% off Full Price Items",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "BDEMA8IWS4",
+      "description": "10% off Full Price Items",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "Q3QJATX34L",
+      "description": "10% off Full Price Items",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "RH6V21H9UR",
+      "description": "10% off Full Price Items",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "INSIDER20",
+      "description": "20% off Jewellery",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "6EE82OSG94",
+      "description": "10% off storewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "VERT326LNW",
+      "description": "10% off storewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "SOCIAL15",
+      "description": "15% off",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "BF20",
+      "description": "20% off Solid Gold",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "BF30",
+      "description": "30% off Silver Vermeil",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "SOCIAL10",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "RMRTUZOCK5",
+      "description": "10% off storewide (excludes sale items)",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "WELCOME15",
+      "description": "15% off storewide - Jewelry",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "EASTER50",
+      "description": "50% off purchases over £150",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": 150,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "DHFLASH15",
+      "description": "15% off",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/dinnyhall.com",
+      "addedAt": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T20:39:56.232Z"
     }
   ]
 }
