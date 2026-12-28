@@ -4,98 +4,6 @@
   "category": "general",
   "codes": [
     {
-      "code": "NOWFREE",
-      "description": "Free shipping",
-      "type": "free_shipping",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji",
-        "wethrift"
-      ],
-      "url": "https://lakelandleather.knoji.com/",
-      "addedAt": "2026-09-29T12:01:38.582Z",
-      "lastSeen": "2026-11-27T19:31:51.605Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": true,
-      "listedAt": "2026-11-27T19:31:51.605Z"
-    },
-    {
-      "code": "TREATMUM",
-      "description": "20% off",
-      "type": "percentage",
-      "value": 20,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji",
-        "wethrift"
-      ],
-      "url": "https://lakelandleather.knoji.com/",
-      "addedAt": "2026-09-29T12:01:38.582Z",
-      "lastSeen": "2026-11-27T19:31:51.605Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
-      "listedAt": "2026-11-27T19:31:51.605Z"
-    },
-    {
-      "code": "FREEPOST",
-      "description": "Free shipping",
-      "type": "free_shipping",
-      "value": null,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji",
-        "wethrift"
-      ],
-      "url": "https://lakelandleather.knoji.com/",
-      "addedAt": "2026-09-29T12:01:38.582Z",
-      "lastSeen": "2026-11-27T19:31:51.605Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": true,
-      "listedAt": "2026-11-27T19:31:51.605Z"
-    },
-    {
-      "code": "JANUARY10",
-      "description": "10% off",
-      "type": "percentage",
-      "value": 10,
-      "minSpend": null,
-      "expiry": null,
-      "source": "knoji",
-      "sources": [
-        "knoji",
-        "wethrift"
-      ],
-      "url": "https://lakelandleather.knoji.com/",
-      "addedAt": "2026-09-29T12:01:38.582Z",
-      "lastSeen": "2026-11-27T19:31:51.605Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": false,
-      "listedAt": "2026-11-27T19:31:51.605Z"
-    },
-    {
       "code": "GIFTSHOP",
       "description": "Free shipping",
       "type": "free_shipping",
@@ -120,27 +28,6 @@
       "listedAt": "2026-12-24T00:45:27.207Z"
     },
     {
-      "code": "LL-AFF10",
-      "description": "10% off full priced items",
-      "type": "percentage",
-      "value": 10,
-      "minSpend": null,
-      "expiry": null,
-      "source": "wethrift",
-      "sources": [
-        "wethrift"
-      ],
-      "url": "https://www.wethrift.com/codes/lakelandleather.co.uk",
-      "addedAt": "2026-10-31T20:01:33.278Z",
-      "lastSeen": "2026-11-27T19:31:51.605Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "listedAt": "2026-11-27T19:31:51.605Z"
-    },
-    {
       "code": "LEATHER10",
       "description": "£20.00 off at Lakeland Leather",
       "type": "fixed",
@@ -162,71 +49,6 @@
       },
       "verified": false,
       "listedAt": "2026-12-24T00:45:27.207Z"
-    },
-    {
-      "code": "AFF10",
-      "description": "10% off full price items",
-      "type": "percentage",
-      "value": 10,
-      "minSpend": null,
-      "expiry": null,
-      "source": "wethrift",
-      "sources": [
-        "wethrift"
-      ],
-      "url": "https://www.wethrift.com/codes/lakelandleather.co.uk",
-      "addedAt": "2026-11-11T17:49:54.508Z",
-      "lastSeen": "2026-11-27T19:31:51.605Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "listedAt": "2026-11-27T19:31:51.605Z"
-    },
-    {
-      "code": "VIP20",
-      "description": "20% off EVERYTHING",
-      "type": "percentage",
-      "value": 20,
-      "minSpend": null,
-      "expiry": null,
-      "source": "wethrift",
-      "sources": [
-        "wethrift"
-      ],
-      "url": "https://www.wethrift.com/codes/lakelandleather.co.uk",
-      "addedAt": "2026-11-11T17:49:54.508Z",
-      "lastSeen": "2026-11-27T19:31:51.605Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "listedAt": "2026-11-27T19:31:51.605Z"
-    },
-    {
-      "code": "FLASH20",
-      "description": "20% off Sitewide",
-      "type": "percentage",
-      "value": 20,
-      "minSpend": null,
-      "expiry": null,
-      "source": "wethrift",
-      "sources": [
-        "wethrift",
-        "knoji"
-      ],
-      "url": "https://www.wethrift.com/codes/lakelandleather.co.uk",
-      "addedAt": "2026-11-11T17:49:54.508Z",
-      "lastSeen": "2026-11-27T19:31:51.605Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "listedAt": "2026-11-27T19:31:51.605Z",
-      "verified": false
     },
     {
       "code": "HUKDLL16",
