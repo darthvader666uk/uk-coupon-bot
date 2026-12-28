@@ -288,17 +288,18 @@
       "source": "caramel",
       "sources": [
         "caramel",
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://grabcaramel.com/coupons/lenstore.co.uk",
       "addedAt": "2026-09-16T20:47:49.537Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T15:17:09.279Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
     },
     {
       "code": "UKPSOCNC20",
@@ -564,11 +565,12 @@
       "expiry": "2027-03-31T22:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/lenstore.co.uk",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -576,7 +578,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-09T15:56:18.906Z",
-      "listedAt": "2026-12-28T15:17:09.279Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
     },
     {
       "code": "LSAFVCUKUK26NOVNC25",
@@ -661,6 +663,27 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "LAFFUK26EGRC05",
+      "description": "5% off Orders at Lenstore Contact Lenses",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/lenstore.co.uk",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
     }
   ]
 }

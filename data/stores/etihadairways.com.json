@@ -1,0 +1,28 @@
+{
+  "domain": "etihadairways.com",
+  "name": "Etihad Airways",
+  "category": "general",
+  "codes": [
+    {
+      "code": "JAN250",
+      "description": "£250 off Bookings Over £2500 at Etihad Airways",
+      "type": "fixed",
+      "value": 250,
+      "minSpend": 2500,
+      "expiry": "2027-02-03T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/etihadairways.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
+    }
+  ]
+}

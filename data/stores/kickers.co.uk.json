@@ -13,11 +13,12 @@
       "source": "knoji",
       "sources": [
         "knoji",
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://kickers.knoji.com/",
       "addedAt": "2026-10-16T10:42:51.592Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -25,7 +26,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-26T11:54:55.034Z",
-      "listedAt": "2026-12-28T15:17:09.279Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
     },
     {
       "code": "BKF6PEN20",
@@ -59,17 +60,18 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://www.wethrift.com/codes/kickers.co.uk",
       "addedAt": "2026-11-11T17:49:54.508Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T15:17:09.279Z",
+      "listedAt": "2026-12-28T18:53:19.132Z",
       "verified": true,
       "lastWorkedAt": "2026-12-26T11:55:55.454Z"
     },
@@ -82,17 +84,18 @@
       "expiry": "2026-12-31T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/kickers.co.uk",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T15:17:09.279Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
     },
     {
       "code": "EARLYACCESS",
@@ -349,6 +352,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-24T00:45:27.207Z"
+    },
+    {
+      "code": "BIG20",
+      "description": "Up to 20% off Orders at Kickers",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/kickers.co.uk",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
     }
   ]
 }

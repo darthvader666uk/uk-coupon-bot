@@ -12,17 +12,18 @@
       "expiry": "2026-12-31T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/freddiesflowers.com",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T15:17:09.279Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
     },
     {
       "code": "FF10GIFT",
@@ -33,17 +34,18 @@
       "expiry": "2026-12-03T00:00:00.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/freddiesflowers.com",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-25T13:01:28.156Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null,
+      "listedAt": "2026-12-28T18:53:19.132Z",
       "verified": true,
       "lastWorkedAt": "2026-12-16T10:52:48.446Z"
     },
@@ -432,6 +434,48 @@
       "verified": true,
       "lastWorkedAt": "2026-12-08T06:36:58.166Z",
       "listedAt": null
+    },
+    {
+      "code": "VCR10OFFGIFT",
+      "description": "10% off Flower Gift Orders at Freddie&#039;s Flowers",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/freddiesflowers.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
+    },
+    {
+      "code": "VCR12OFFGIFT",
+      "description": "12% off Orders at Freddie&#039;s Flowers",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": "2027-01-03T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/freddiesflowers.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
     }
   ]
 }

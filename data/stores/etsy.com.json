@@ -754,11 +754,12 @@
       "sources": [
         "hukd",
         "coupert",
-        "caramel"
+        "caramel",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/etsy.com",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -766,7 +767,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-23T00:00:00Z",
-      "listedAt": "2026-12-28T15:17:09.279Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
     },
     {
       "code": "SAVE25",
@@ -1108,11 +1109,12 @@
       "sources": [
         "hukd",
         "coupert",
-        "couponio"
+        "couponio",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/etsy.com",
       "addedAt": "2026-11-20T14:44:37.428Z",
-      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -1120,7 +1122,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-07T15:59:47.966Z",
-      "listedAt": "2026-12-27T12:32:07.787Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
     },
     {
       "code": "JIMGART10",
@@ -3878,6 +3880,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-28T15:17:09.279Z"
+    },
+    {
+      "code": "BUY3GET10PERCENTOFF",
+      "description": "10% off 3 Selected Orders at Etsy",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/etsy.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
     }
   ]
 }

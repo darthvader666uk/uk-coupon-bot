@@ -80,11 +80,12 @@
       "expiry": "2027-01-30T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/landsend.co.uk",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -92,7 +93,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-10T14:26:37.508Z",
-      "listedAt": "2026-12-28T15:17:09.279Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
     },
     {
       "code": "5NAR",
@@ -280,11 +281,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "caramel"
+        "caramel",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/landsend.co.uk",
       "addedAt": "2026-12-09T19:42:28.964Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -292,7 +294,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-22T14:14:15.597Z",
-      "listedAt": "2026-12-28T15:17:09.279Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
     },
     {
       "code": "K7M2",
@@ -415,17 +417,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "vouchercodes"
       ],
       "url": "https://grabcaramel.com/coupons/landsend.co.uk",
       "addedAt": "2026-12-14T23:35:38.170Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T15:17:09.279Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
     },
     {
       "code": "D6NW",
@@ -837,19 +840,41 @@
       "source": "caramel",
       "sources": [
         "caramel",
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://grabcaramel.com/coupons/landsend.co.uk",
       "addedAt": "2026-12-23T13:09:26.453Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T15:17:09.279Z",
+      "listedAt": "2026-12-28T18:53:19.132Z",
       "verified": true,
       "lastWorkedAt": "2026-12-25T11:16:04.870Z"
+    },
+    {
+      "code": "NP30",
+      "description": "30% off plus Free Shipping on Orders Over £85 at Lands&#039; End",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": 85,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/landsend.co.uk",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
     }
   ]
 }

@@ -452,21 +452,22 @@
       "type": "fixed",
       "value": 20,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-01-08T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "caramel"
+        "caramel",
+        "vouchercodes"
       ],
       "url": "https://www.wethrift.com/codes/lastminute.com",
       "addedAt": "2026-11-27T19:31:51.605Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T15:17:09.279Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
     },
     {
       "code": "PINKESCAPE5",
@@ -540,11 +541,12 @@
       "expiry": "2027-01-31T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/lastminute.com",
       "addedAt": "2026-12-23T13:09:26.453Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -552,7 +554,70 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-23T02:29:53.968Z",
-      "listedAt": "2026-12-28T15:17:09.279Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
+    },
+    {
+      "code": "APP10",
+      "description": "£10 off App Flight Bookings Over £100 at lastminute.com",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": 100,
+      "expiry": "2030-12-31T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/lastminute.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
+    },
+    {
+      "code": "UK200NY",
+      "description": "£200 off Holiday Bookings Over £3000 at lastminute.com",
+      "type": "fixed",
+      "value": 200,
+      "minSpend": 3000,
+      "expiry": "2027-01-31T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/lastminute.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
+    },
+    {
+      "code": "UK350NY",
+      "description": "£350 off Holiday Bookings Over £4000 at lastminute.com",
+      "type": "fixed",
+      "value": 350,
+      "minSpend": 4000,
+      "expiry": "2027-01-31T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/lastminute.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
     }
   ]
 }

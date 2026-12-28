@@ -62,11 +62,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/londonsockcompany.com",
       "addedAt": "2026-11-16T14:24:39.411Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -74,7 +75,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-16T07:31:02.433Z",
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
     },
     {
       "code": "THANKYOU20",
@@ -111,17 +112,18 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.wethrift.com/codes/londonsockcompany.com",
       "addedAt": "2026-12-16T20:06:53.260Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
     },
     {
       "code": "STYLECLUB26",
@@ -153,17 +155,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/londonsockcompany.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
     },
     {
       "code": "LABORDAY",
@@ -216,17 +219,165 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/londonsockcompany.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
+    },
+    {
+      "code": "STYLISH25",
+      "description": "£25 off Orders Over £150 at London Sock Company",
+      "type": "fixed",
+      "value": 25,
+      "minSpend": 150,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/londonsockcompany.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
+    },
+    {
+      "code": "DAPPER30",
+      "description": "£20 off Selected Orders Over £150 at London Sock Company",
+      "type": "fixed",
+      "value": 20,
+      "minSpend": 150,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/londonsockcompany.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
+    },
+    {
+      "code": "DAPPER20",
+      "description": "Up to 10% off Orders Over £140 at London Sock Company",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": 140,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/londonsockcompany.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
+    },
+    {
+      "code": "6PAIR",
+      "description": "£10 off 6 Pair Box Orders at London Sock Company",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/londonsockcompany.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
+    },
+    {
+      "code": "15PAIR",
+      "description": "£30 off 15 Pair Box Orders at London Sock Company",
+      "type": "fixed",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/londonsockcompany.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
+    },
+    {
+      "code": "DAPPER40",
+      "description": "£26.67 off Orders Over £170 at London Sock Company",
+      "type": "fixed",
+      "value": 26.67,
+      "minSpend": 170,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/londonsockcompany.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
+    },
+    {
+      "code": "LSC10",
+      "description": "10% off Next Orders at London Sock Company",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/londonsockcompany.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
     }
   ]
 }

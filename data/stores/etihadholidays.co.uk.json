@@ -132,6 +132,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-18T23:54:50.424Z"
+    },
+    {
+      "code": "VCUK100",
+      "description": "£100 off Bookings Over £1000 at Etihad Holidays",
+      "type": "fixed",
+      "value": 100,
+      "minSpend": 1000,
+      "expiry": "2027-03-31T22:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/etihadholidays.co.uk",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
     }
   ]
 }

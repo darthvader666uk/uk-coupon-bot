@@ -13,11 +13,12 @@
       "source": "coupert",
       "sources": [
         "coupert",
-        "couponio"
+        "couponio",
+        "vouchercodes"
       ],
       "url": "https://www.coupert.com/store/freemans.com",
       "addedAt": "2026-10-25T10:33:12.100Z",
-      "lastSeen": "2026-12-25T00:37:53.308Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -25,7 +26,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-23T00:00:00Z",
-      "listedAt": "2026-12-25T00:37:53.308Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
     },
     {
       "code": "J3J",
@@ -349,6 +350,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-23T13:09:26.453Z"
+    },
+    {
+      "code": "JM3P",
+      "description": "20% off plus Free Delivery on Full Price Orders at Freemans",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/freemans.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
     }
   ]
 }

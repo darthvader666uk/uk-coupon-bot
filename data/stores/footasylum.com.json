@@ -39,11 +39,12 @@
         "hukd",
         "wethrift",
         "knoji",
-        "caramel"
+        "caramel",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/footasylum.com",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -51,7 +52,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-17T15:17:23.256Z",
-      "listedAt": "2026-12-28T15:17:09.279Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
     },
     {
       "code": "IRL15",
@@ -89,17 +90,18 @@
         "hukd",
         "wethrift",
         "knoji",
-        "caramel"
+        "caramel",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/footasylum.com",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T15:17:09.279Z",
+      "listedAt": "2026-12-28T18:53:19.132Z",
       "verified": true,
       "lastWorkedAt": "2026-12-18T16:39:37.093Z"
     },
@@ -114,11 +116,12 @@
       "sources": [
         "hukd",
         "caramel",
-        "couponio"
+        "couponio",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/footasylum.com",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -126,7 +129,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-19T10:48:36.734Z",
-      "listedAt": "2026-12-28T15:17:09.279Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
     },
     {
       "code": "NEWCUST10",
@@ -391,18 +394,19 @@
       "sources": [
         "knoji",
         "caramel",
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://footasylum.knoji.com/",
       "addedAt": "2026-11-16T14:24:39.411Z",
-      "lastSeen": "2026-12-26T13:21:35.007Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": null,
+      "listedAt": "2026-12-28T18:53:19.132Z",
       "lastWorkedAt": "2026-12-09T13:19:51.390Z"
     },
     {
@@ -463,18 +467,19 @@
       "source": "knoji",
       "sources": [
         "knoji",
-        "caramel"
+        "caramel",
+        "vouchercodes"
       ],
       "url": "https://footasylum.knoji.com/",
       "addedAt": "2026-11-16T14:24:39.411Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-28T15:17:09.279Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
     },
     {
       "code": "GETIT10",
@@ -1211,6 +1216,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-28T15:17:09.279Z"
+    },
+    {
+      "code": "VCUKXMAS",
+      "description": "15% off, plus Free Delivery on Orders at Footasylum",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": "2027-01-02T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/footasylum.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
     }
   ]
 }

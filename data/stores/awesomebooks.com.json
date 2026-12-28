@@ -298,17 +298,18 @@
       "sources": [
         "latestdeals",
         "hukd",
-        "vouchercodes"
+        "vouchercodes",
+        "couponio"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/awesomebooks.com",
       "addedAt": "2026-12-16T15:55:57.827Z",
-      "lastSeen": "2026-12-28T00:05:29.638Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T00:05:29.638Z",
+      "listedAt": "2026-12-28T18:53:19.132Z",
       "verified": true,
       "lastWorkedAt": "2026-12-20T11:49:44.922Z"
     },
@@ -395,6 +396,90 @@
         "lastTested": null
       },
       "listedAt": "2026-12-28T00:05:29.638Z"
+    },
+    {
+      "code": "SAVENOW",
+      "description": "10% off Used Book Orders at Awesome Books",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/awesomebooks.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
+    },
+    {
+      "code": "AWB-20-KT7",
+      "description": "Save 10% at awesomebooks.com",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/awesomebooks.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
+    },
+    {
+      "code": "ABW9HP9H",
+      "description": "Score 5% off on Your Favorite Items",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/awesomebooks.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
+    },
+    {
+      "code": "ABWTPEQB",
+      "description": "Sale Offers 5% off at Awesome Books",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/awesomebooks.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
     }
   ]
 }

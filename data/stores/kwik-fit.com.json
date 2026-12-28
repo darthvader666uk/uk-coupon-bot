@@ -41,11 +41,12 @@
         "knoji",
         "hukd",
         "caramel",
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.coupert.com/store/kwik-fit.com",
       "addedAt": "2026-09-25T10:47:14.050Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -53,7 +54,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-30T10:52:54.003Z",
-      "listedAt": "2026-12-28T15:17:09.279Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
     },
     {
       "code": "BRTYOCT",
@@ -601,17 +602,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "vouchercodes"
       ],
       "url": "https://grabcaramel.com/coupons/kwik-fit.com",
       "addedAt": "2026-12-16T01:57:06.483Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T15:17:09.279Z"
+      "listedAt": "2026-12-28T18:53:19.132Z"
     },
     {
       "code": "BLUEMOT26",
@@ -1098,6 +1100,48 @@
         "lastTested": null
       },
       "listedAt": "2026-12-28T15:17:09.279Z"
+    },
+    {
+      "code": "VC7356",
+      "description": "£5 off MOT Bookings at Kwik Fit",
+      "type": "fixed",
+      "value": 5,
+      "minSpend": null,
+      "expiry": "2027-01-10T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/kwik-fit.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
+    },
+    {
+      "code": "WINTERSAVE",
+      "description": "Up to 15% off Tyre Orders at Kwik Fit",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": "2027-01-04T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/kwik-fit.com",
+      "addedAt": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-28T18:53:19.132Z"
     }
   ]
 }
