@@ -34,6 +34,19 @@ export const STORES_PER_RUN = 450;
 const MIN_DIRECTORY_LINKS = 500;
 /** Stop starting new stores after this, so a slow night still gets committed. */
 const RUN_DEADLINE_MS = 55 * 60 * 1000;
+/**
+ * This many challenged stores in a row is the 30 minute block (GAP_MS). It is
+ * on the connection, so a fresh browser is refused too (16 of 16 tries on
+ * 2026-12-26), and asking on regardless cost 39 stores each time.
+ */
+const BLOCKED_AFTER = 3;
+/** How long to wait, from the first challenged store. Blocks last 30 minutes. */
+const BLOCK_MS = 31 * 60 * 1000;
+/**
+ * Visitor tracking on Coupert's own host: up to 4 of the 5 or so requests each
+ * store page makes there. The offers load without it.
+ */
+const TRACKING = /^https:\/\/uk\.coupert\.com\/(metricssem|api\/browser)\//;
 
 /**
  * Stores scraped on every run, as Coupert URL slugs, ahead of the directory
@@ -273,13 +286,16 @@ export async function scrape(stores = null) {
   await context.addInitScript(() => {
     Object.defineProperty(navigator, "webdriver", { get: () => undefined });
   });
+  await context.route(TRACKING, (route) => route.abort());
 
   /**
    * Cloudflare challenges the first request or two, then issues the context a
    * clearance cookie and lets the rest through. Failures are collected and
-   * retried once at the end, by which point clearance is usually in hand.
+   * retried after a block has been waited out, or once at the end.
    */
   const failed = [];
+  let blockedInARow = 0;
+  let blockedSince = 0;
 
   /*
    * One page, reused for every store. Opening a fresh tab per store crashed
@@ -296,6 +312,7 @@ export async function scrape(stores = null) {
 
   async function scrapeStore(slug, isRetry) {
     const url = `${BASE_URL}/${slug}`;
+    const began = Date.now();
     try {
       page = await getPage();
       await page.goto(url, { waitUntil: "domcontentloaded", timeout: 45000 });
@@ -310,7 +327,7 @@ export async function scrape(stores = null) {
       if (/just a moment/i.test(await page.title().catch(() => ""))) {
         await page.waitForFunction(
           () => !/just a moment/i.test(document.title),
-          { timeout: 25000 }
+          undefined, { timeout: 25000 }
         ).catch(() => {});
       }
 
@@ -322,6 +339,7 @@ export async function scrape(stores = null) {
         // 12s), which the title tells us apart.
         const title = await page.title().catch(() => "");
         if (!/just a moment/i.test(title)) {
+          blockedInARow = 0;
           console.log(`[Coupert] ${slug}: no offers on page — skipping`);
           return;
         }
@@ -334,6 +352,7 @@ export async function scrape(stores = null) {
       const storeDomain = storeDomainFor(slug, merchant?.url);
       const storeName = merchant?.name || cleanStoreName(slug);
       checked.push(storeDomain);
+      blockedInARow = 0;
 
       for (const offer of offers) {
         entries.push({
@@ -351,6 +370,7 @@ export async function scrape(stores = null) {
     } catch (err) {
       const title = page ? await page.title().catch(() => "") : "";
       const reason = /just a moment/i.test(title) ? "Cloudflare challenge" : err.message.split("\n")[0];
+      if (reason === "Cloudflare challenge" && !blockedInARow++) blockedSince = began;
       if (!isRetry) {
         failed.push(slug);
         console.log(`[Coupert] ${slug}: ${reason} — will retry`);
@@ -402,6 +422,7 @@ export async function scrape(stores = null) {
         as.map((a) => /\/promo-code\/([a-z0-9-]+)\/?$/.exec(new URL(a.href).pathname)?.[1]).filter(Boolean));
       const rest = [...new Set(slugs)].filter((s) => !STORES.includes(s)).sort();
       console.log(`[Coupert] Directory lists ${rest.length} stores beyond the ${STORES.length} pinned`);
+      anySuccess = true; // Cloudflare let the directory through
       // The slice moves every run. GitHub starts both daily runs hours late, so
       // going by the clock gave them the same slice. Off GitHub, every 12 hours.
       const turn = Number(process.env.GITHUB_RUN_NUMBER) || Math.floor(Date.now() / 43200000);
@@ -415,9 +436,12 @@ export async function scrape(stores = null) {
   }
   console.log(`[Coupert] Scraping ${storeList.length} stores (headful Playwright)…`);
 
-  for (const slug of storeList) {
-    if (Date.now() - start > RUN_DEADLINE_MS) {
-      console.log(`[Coupert] Deadline reached — stopping with ${storeList.length - storeList.indexOf(slug)} stores unvisited`);
+  storeList = [...storeList]; // missed stores are put back in below
+  for (let i = 0; i < storeList.length; i++) {
+    const slug = storeList[i];
+    // Leaves about 10s for each store still to be retried.
+    if (Date.now() - start > RUN_DEADLINE_MS - failed.length * 10000) {
+      console.log(`[Coupert] Deadline reached — stopping with ${storeList.length - i} stores unvisited`);
       break;
     }
     const before = entries.length;
@@ -435,6 +459,18 @@ export async function scrape(stores = null) {
       errors.push(msg);
       failed.length = 0; // retrying would be equally pointless
       break;
+    }
+    if (anySuccess && blockedInARow >= BLOCKED_AFTER) {
+      const until = blockedSince + BLOCK_MS;
+      if (until > start + RUN_DEADLINE_MS) {
+        console.log(`::warning::[Coupert] blocked with no time to wait it out — stopping with ${storeList.length - i - 1 + failed.length} stores unvisited`);
+        failed.length = 0;
+        break;
+      }
+      console.log(`[Coupert] Blocked — waiting ${Math.ceil((until - Date.now()) / 60000)} min, then retrying ${failed.length} store(s)`);
+      await new Promise((r) => setTimeout(r, until - Date.now()));
+      blockedInARow = 0;
+      storeList.splice(i + 1, 0, ...failed.splice(0));
     }
   }
 
