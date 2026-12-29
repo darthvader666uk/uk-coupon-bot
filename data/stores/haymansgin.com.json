@@ -12,17 +12,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/haymansgin.com",
       "addedAt": "2026-12-19T14:20:20.578Z",
-      "lastSeen": "2026-12-19T23:23:40.091Z",
+      "lastSeen": "2026-12-29T17:53:24.812Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-19T23:23:40.091Z"
+      "listedAt": "2026-12-29T17:53:24.812Z"
     },
     {
       "code": "TAKEITSLOE",
@@ -33,11 +34,12 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/haymansgin.com",
       "addedAt": "2026-12-19T14:20:20.578Z",
-      "lastSeen": "2026-12-19T23:23:40.091Z",
+      "lastSeen": "2026-12-29T17:53:24.812Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -45,7 +47,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-18T14:01:54.050Z",
-      "listedAt": "2026-12-19T23:23:40.091Z"
+      "listedAt": "2026-12-29T17:53:24.812Z"
     },
     {
       "code": "CLAPHAMMUMS25",
@@ -77,17 +79,123 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/haymansgin.com",
       "addedAt": "2026-12-19T14:20:20.578Z",
-      "lastSeen": "2026-12-19T23:23:40.091Z",
+      "lastSeen": "2026-12-29T17:53:24.812Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-19T23:23:40.091Z"
+      "listedAt": "2026-12-29T17:53:24.812Z"
+    },
+    {
+      "code": "NEWSIE",
+      "description": "Get an amount off on World Gin Day Distillery Tour at Hayman's Gin with code NEWSIE.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/haymansgin.com",
+      "addedAt": "2026-12-29T17:53:24.812Z",
+      "lastSeen": "2026-12-29T17:53:24.812Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T17:53:24.812Z"
+    },
+    {
+      "code": "GINGIN",
+      "description": "Save on Select Gin at Hayman's Gin with code GINGIN.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/haymansgin.com",
+      "addedAt": "2026-12-29T17:53:24.812Z",
+      "lastSeen": "2026-12-29T17:53:24.812Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T17:53:24.812Z"
+    },
+    {
+      "code": "EARLYBIRD",
+      "description": "Save 5 GBP on Tour or Cocktail Masterclass Booking at Hayman's Gin with code EARLYBIRD.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/haymansgin.com",
+      "addedAt": "2026-12-29T17:53:24.812Z",
+      "lastSeen": "2026-12-29T17:53:24.812Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T17:53:24.812Z"
+    },
+    {
+      "code": "CHRISTMAS",
+      "description": "Get 25% off at Hayman's Gin with code CHRISTMAS.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/haymansgin.com",
+      "addedAt": "2026-12-29T17:53:24.812Z",
+      "lastSeen": "2026-12-29T17:53:24.812Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T17:53:24.812Z"
+    },
+    {
+      "code": "SUMMER",
+      "description": "Get 2 free Spritz glasses with every order of Peach & Rose at Hayman's Gin with code SUMMER.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/haymansgin.com",
+      "addedAt": "2026-12-29T17:53:24.812Z",
+      "lastSeen": "2026-12-29T17:53:24.812Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T17:53:24.812Z"
     }
   ]
 }

@@ -33,17 +33,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/houghtoncountry.co.uk",
       "addedAt": "2026-12-19T14:20:20.578Z",
-      "lastSeen": "2026-12-24T00:45:27.207Z",
+      "lastSeen": "2026-12-29T17:53:24.812Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-24T00:45:27.207Z"
+      "listedAt": "2026-12-29T17:53:24.812Z"
     },
     {
       "code": "NEWS5",
@@ -54,17 +55,102 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/houghtoncountry.co.uk",
       "addedAt": "2026-12-19T14:20:20.578Z",
-      "lastSeen": "2026-12-24T00:45:27.207Z",
+      "lastSeen": "2026-12-29T17:53:24.812Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-24T00:45:27.207Z"
+      "listedAt": "2026-12-29T17:53:24.812Z"
+    },
+    {
+      "code": "GSFLW7RE",
+      "description": "5% off your purchase",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/houghtoncountry.co.uk",
+      "addedAt": "2026-12-29T17:53:24.812Z",
+      "lastSeen": "2026-12-29T17:53:24.812Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T17:53:24.812Z"
+    },
+    {
+      "code": "BREECH25",
+      "description": "25% off Seamless Breeches",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/houghtoncountry.co.uk",
+      "addedAt": "2026-12-29T17:53:24.812Z",
+      "lastSeen": "2026-12-29T17:53:24.812Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T17:53:24.812Z"
+    },
+    {
+      "code": "A21U4657",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/houghtoncountry.co.uk",
+      "addedAt": "2026-12-29T17:53:24.812Z",
+      "lastSeen": "2026-12-29T17:53:24.812Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T17:53:24.812Z"
+    },
+    {
+      "code": "WELCOMEBACK15",
+      "description": "15% off",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/houghtoncountry.co.uk",
+      "addedAt": "2026-12-29T17:53:24.812Z",
+      "lastSeen": "2026-12-29T17:53:24.812Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T17:53:24.812Z"
     }
   ]
 }
