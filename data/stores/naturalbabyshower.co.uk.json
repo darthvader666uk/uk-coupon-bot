@@ -58,17 +58,18 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "codes-co-uk"
+        "codes-co-uk",
+        "vouchercodes"
       ],
       "url": "https://www.wethrift.com/codes/naturalbabyshower.co.uk",
       "addedAt": "2026-11-25T07:26:47.666Z",
-      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-29T03:03:01.502Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-27T12:32:07.787Z",
+      "listedAt": "2026-12-29T03:03:01.502Z",
       "verified": true,
       "lastWorkedAt": "2025-09-14T20:50:00Z"
     },
@@ -229,11 +230,12 @@
       "expiry": null,
       "source": "codes-co-uk",
       "sources": [
-        "codes-co-uk"
+        "codes-co-uk",
+        "vouchercodes"
       ],
       "url": "https://www.codes.co.uk/natural-baby-shower",
       "addedAt": "2026-12-27T12:32:07.787Z",
-      "lastSeen": "2026-12-27T12:32:07.787Z",
+      "lastSeen": "2026-12-29T03:03:01.502Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -241,7 +243,49 @@
       },
       "verified": true,
       "lastWorkedAt": "2025-10-20T10:51:00Z",
-      "listedAt": "2026-12-27T12:32:07.787Z"
+      "listedAt": "2026-12-29T03:03:01.502Z"
+    },
+    {
+      "code": "VCUK-DEC6",
+      "description": "6% off Orders at Natural Baby Shower",
+      "type": "percentage",
+      "value": 6,
+      "minSpend": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/naturalbabyshower.co.uk",
+      "addedAt": "2026-12-29T03:03:01.502Z",
+      "lastSeen": "2026-12-29T03:03:01.502Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T03:03:01.502Z"
+    },
+    {
+      "code": "NY10",
+      "description": "10% off Full Price Orders at Natural Baby Shower",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2027-01-04T15:00:00.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/naturalbabyshower.co.uk",
+      "addedAt": "2026-12-29T03:03:01.502Z",
+      "lastSeen": "2026-12-29T03:03:01.502Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T03:03:01.502Z"
     }
   ]
 }

@@ -270,17 +270,18 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "latestdeals"
+        "latestdeals",
+        "couponio"
       ],
       "url": "https://www.wethrift.com/codes/davidshuttle.com",
       "addedAt": "2026-12-11T03:15:43.552Z",
-      "lastSeen": "2026-12-26T15:15:05.681Z",
+      "lastSeen": "2026-12-29T03:03:01.502Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-11T03:15:43.552Z"
+      "listedAt": "2026-12-29T03:03:01.502Z"
     },
     {
       "code": "LOV-2677IFOUC0IK",
@@ -420,17 +421,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "couponio"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/davidshuttle.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-29T03:03:01.502Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T23:52:49.582Z"
+      "listedAt": "2026-12-29T03:03:01.502Z"
     },
     {
       "code": "SWK100",
@@ -445,13 +447,13 @@
       ],
       "url": "https://www.latestdeals.co.uk/retailers/davidshuttle.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-29T03:03:01.502Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T23:52:49.582Z"
+      "listedAt": "2026-12-29T03:03:01.502Z"
     },
     {
       "code": "SWK15",
@@ -466,13 +468,13 @@
       ],
       "url": "https://www.latestdeals.co.uk/retailers/davidshuttle.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-29T03:03:01.502Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T23:52:49.582Z"
+      "listedAt": "2026-12-29T03:03:01.502Z"
     },
     {
       "code": "SWK40",
@@ -487,13 +489,13 @@
       ],
       "url": "https://www.latestdeals.co.uk/retailers/davidshuttle.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-26T23:52:49.582Z",
+      "lastSeen": "2026-12-29T03:03:01.502Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T23:52:49.582Z"
+      "listedAt": "2026-12-29T03:03:01.502Z"
     },
     {
       "code": "SAVE75",
@@ -515,6 +517,27 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "TEN15VH4XRCS6",
+      "description": "£10 off Select Items at David Shuttle",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/davidshuttle.com",
+      "addedAt": "2026-12-29T03:03:01.502Z",
+      "lastSeen": "2026-12-29T03:03:01.502Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T03:03:01.502Z"
     }
   ]
 }
