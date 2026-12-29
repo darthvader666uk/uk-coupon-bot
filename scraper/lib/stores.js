@@ -43,6 +43,13 @@ const CORRECTIONS = JSON.parse(
  */
 export const ACTIVE_SOURCES = new Set(["caramel", "codes-co-uk", "coupert", "couponio", "ggdeals", "hukd", "knoji", "latestdeals", "manual", "savoo", "vouchercodes", "wethrift"]);
 
+/**
+ * Sources no longer scraped, kept in ACTIVE_SOURCES until their last codes age
+ * out. They never look at a shop again, so their last sighting can't show that
+ * a code is still listed (see markListed).
+ */
+export const RETIRED_SOURCES = new Set(["ggdeals", "knoji"]);
+
 /** Alias domain -> canonical domain. */
 export const ALIASES = {
   "asos.com": "asos.co.uk",

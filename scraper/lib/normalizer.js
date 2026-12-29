@@ -1,4 +1,4 @@
-import { canonicalDomain, displayName, isJunkDomain, GLOBAL_STORES, ACTIVE_SOURCES } from "./stores.js";
+import { canonicalDomain, displayName, isJunkDomain, GLOBAL_STORES, ACTIVE_SOURCES, RETIRED_SOURCES } from "./stores.js";
 import { belongsToStore } from "./attribution.js";
 
 /**
@@ -37,6 +37,11 @@ export function cleanDescription(desc) {
   // Filter out garbage descriptions
   const garbagePatterns = /^(sponsored|we use cookies|share this page|view all|travel|newsletter|subscribe|follow us|sign up|login|register|cookie|privacy|terms)/i;
   if (garbagePatterns.test(cleaned)) return "";
+  // Caramel copies whole cards off other coupon sites. A run of that page
+  // furniture is no description at all, a trailing "6 months ago Might work"
+  // just needs cutting off.
+  if (/bot-checked|uses today:|last used:/i.test(cleaned)) return "";
+  cleaned = cleaned.replace(/\s*\d+\s*(?:h|d|w|mo|y|hours?|days?|weeks?|months?|years?)\s+ago\s+might work$/i, "");
   // Filter descriptions shorter than 5 characters (likely noise)
   if (cleaned.length < 5) return "";
   // Truncate to 200 chars without cutting mid-word. Anything already short
@@ -46,6 +51,43 @@ export function cleanDescription(desc) {
   if (cleaned.length <= 200) return cleaned;
   const cutoff = cleaned.lastIndexOf(" ", 200);
   return cleaned.substring(0, cutoff > 0 ? cutoff : 200).trim();
+}
+
+const FILLER = /\b(off|save|saved|savings?|get|grab|enjoy|extra|up|to|an|a|your|on|the|with|codes?|coupons?|discounts?|promo|promotional|voucher|use|using|enter|apply|applied|applying|redeem|reveal|for|from|at|any|all|next|entire|eligible|qualifying|orders?|purchases?|offer|copy|this|these|our|more|recently|take|receive|when|and|you|can|will|ll|be|is|it|of|by|in|additional|special|exclusive|checkout|cart|basket|deal|now|uk|co|com)\b/g;
+
+/** True for text that says nothing beyond the figure and the shop: "10% off", "Save More With This Code". */
+export function isVagueDescription(desc, storeName = "") {
+  const plain = (t) => (t || "").toLowerCase().replace(/['’]/g, "");
+  const name = plain(storeName);
+  const text = name ? plain(desc).replaceAll(name, " ") : plain(desc);
+  return !text.replace(FILLER, "").replace(/[^a-z]/g, "");
+}
+
+/**
+ * The description to keep when another source offers one for the same code.
+ * Ours is only swapped when it is vague and theirs is not, and only when they
+ * agree on the saving: two sites often disagree, and the figure we show has to
+ * match the text next to it. Text that dropForeignCurrency or
+ * dropMisattributed would delete the code for is never taken.
+ */
+function betterDescription(code, incomingDesc, domain, storeName) {
+  const incoming = cleanDescription(incomingDesc);
+  if (!incoming || !belongsToStore(incoming, domain, storeName)) return code.description;
+  if (!code.description) return incoming;
+  if (FOREIGN_CURRENCY.test(incoming)) return code.description;
+  if (!isVagueDescription(code.description, storeName) || isVagueDescription(incoming, storeName)) return code.description;
+  if (code.value == null) return incoming;
+  // enrichCode re-reads a percentage from the text, so it has to lead with ours.
+  const lead = code.type === "percentage" ? extractValue(incoming, "percentage") : null;
+  if (lead !== null) return lead === code.value ? incoming : code.description;
+  const figure = code.type === "fixed" ? /£\s*(\d+(?:\.\d+)?)/g : /(\d+(?:\.\d+)?)\s*%/g;
+  return [...incoming.matchAll(figure)].some((m) => Number(m[1]) === code.value) ? incoming : code.description;
+}
+
+/** The later of two end dates. A site still listing a code has often extended it. */
+function laterExpiry(a, b) {
+  if (!a || !b) return a || b || null;
+  return b.slice(0, 10) > a.slice(0, 10) ? b : a;
 }
 
 /**
@@ -138,13 +180,13 @@ export function extractExpiry(description, now = new Date()) {
 
 /**
  * How long past its stated expiry a code is still kept. Retailers routinely
- * leave codes working after the advertised end date, so a passed expiry is
- * shown as a warning rather than treated as fact. This grace period only
- * exists to stop long-dead codes accumulating forever.
+ * leave codes working after the advertised end date, and a source can list one
+ * again with a new date. The userscript hides them meanwhile, unless they have
+ * been seen working since.
  */
 export const EXPIRY_GRACE_DAYS = 90;
 
-/** True if the stated expiry has passed — displayed, not acted on. */
+/** True if the stated expiry has passed — the scraper itself does not act on it. */
 export function isExpired(code, now = new Date()) {
   if (!code.expiry) return false;
   return code.expiry < now.toISOString().slice(0, 10);
@@ -228,7 +270,7 @@ export function enrichCode(code) {
   }
 
   if (code.minSpend === null || code.minSpend === undefined) {
-    const minSpend = extractMinSpend(code.description);
+    const minSpend = extractMinSpend(code.description) ?? extractMinSpend(code.terms);
     if (minSpend !== null) {
       code.minSpend = minSpend;
       changed = true;
@@ -326,25 +368,23 @@ export function mergeCodes(existingStores, newEntries, options = {}) {
       if (entry.lastWorkedAt && (!existing.lastWorkedAt || entry.lastWorkedAt > existing.lastWorkedAt)) {
         existing.lastWorkedAt = entry.lastWorkedAt;
       }
-      // A later source often knows the end date the first one didn't.
-      if (!existing.expiry && entry.expiry) existing.expiry = entry.expiry;
+      existing.expiry = laterExpiry(existing.expiry, entry.expiry);
       if (entry.source && !existing.sources?.includes(entry.source)) {
         existing.sources = [...(existing.sources || []), entry.source];
       }
-      // A later source often carries a better description than the one we
-      // first stored — take it if ours is empty and theirs survives cleaning.
-      if (!existing.description) {
-        const incoming = cleanDescription(entry.description);
-        if (incoming) existing.description = incoming;
-      }
+      existing.description = betterDescription(existing, entry.description, domain, store.name);
+      const terms = cleanDescription(entry.terms);
+      if (terms) existing.terms = terms;
       enrichCode(existing);
       updated++;
     } else {
       const cleanedDesc = cleanDescription(entry.description);
+      const terms = cleanDescription(entry.terms);
       const inferredType = entry.type !== "unknown" ? entry.type : guessTypeFromDescription(cleanedDesc);
       const created = {
         code: storedCode(entry.code),
         description: cleanedDesc || "",
+        ...(terms ? { terms } : {}),
         type: inferredType,
         value: entry.value || extractValue(cleanedDesc, inferredType),
         minSpend: entry.minSpend || extractMinSpend(cleanedDesc),
@@ -539,8 +579,8 @@ export function sanitizeStores(stores) {
         // scraped nav garbage while the other holds the real offer text, so
         // adopt the incoming description when ours cleans away to nothing,
         // then re-derive type/value from whichever text we ended up with.
-        const incoming = cleanDescription(code.description);
-        if (!existing.description && incoming) existing.description = incoming;
+        existing.description = betterDescription(existing, code.description, domain, target.name);
+        if (!existing.terms && code.terms) existing.terms = code.terms;
         existing.sources = [...new Set([...(existing.sources || []), ...(code.sources || [])])];
         if (new Date(code.lastSeen || 0) > new Date(existing.lastSeen || 0)) {
           existing.lastSeen = code.lastSeen;
@@ -548,7 +588,7 @@ export function sanitizeStores(stores) {
         for (const [via, at] of Object.entries(code.seenBy || {})) {
           if (!existing.seenBy?.[via] || at > existing.seenBy[via]) existing.seenBy = { ...existing.seenBy, [via]: at };
         }
-        if (existing.expiry == null && code.expiry != null) existing.expiry = code.expiry;
+        existing.expiry = laterExpiry(existing.expiry, code.expiry);
         if (!existing.url && code.url) existing.url = code.url;
         enrichCode(existing);
         stats.droppedCodes++;
@@ -638,7 +678,9 @@ export function markListed(stores) {
     for (const c of store.codes || []) {
       if (!c.seenBy) c.seenBy = Object.fromEntries((c.sources || [c.source]).map((s) => [s, c.lastSeen]));
       let listedAt = null;
+      const live = Object.keys(c.seenBy).some((via) => !RETIRED_SOURCES.has(via));
       for (const [via, at] of Object.entries(c.seenBy)) {
+        if (live && RETIRED_SOURCES.has(via)) continue; // never looks again
         if (checked[via] && checked[via] > at) continue; // looked again, gone
         if (!listedAt || at > listedAt) listedAt = at;
       }

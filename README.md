@@ -58,7 +58,7 @@ It also follows you onto Shop Pay checkouts (the shop.app pages), so the codes a
 
 ## Fair warning:
 
-These codes come from coupon sites, and almost none of them have been tested by anyone. Plenty will be expired or only for certain items, which is exactly why the 👎 and ⊘ buttons are there. Old codes drop off by themselves once no coupon site lists them anymore.
+These codes come from coupon sites, and almost none of them have been tested by anyone. Plenty will be expired or only for certain items, which is exactly why the 👎 and ⊘ buttons are there. Codes are hidden once no coupon site lists them anymore, or once they pass their end date (unless someone has seen it work since).
 
 ## Reporting codes that don't work:
 

@@ -30,6 +30,8 @@ const STORES = {
       { code: "SAVE20", description: "20% off small appliances", type: "percentage", value: 20, minSpend: 50, expiry: "2027-01-31", lastSeen: daysAgo(3), sources: ["savoo", "myvouchercodes"] },
       { code: "TENOFF", description: "", type: "fixed", value: 10, minSpend: null, lastSeen: daysAgo(60), sources: ["savoo"] },
       { code: "GONEBY", description: "Past its end date", type: "fixed", value: 5, expiry: "2020-01-01", lastSeen: daysAgo(2), sources: ["savoo"] },
+      { code: "STILLOK", description: "Past its end date, worked since", terms: "Baby items only", type: "fixed", value: 5, expiry: "2020-01-01", lastWorkedAt: daysAgo(1), lastSeen: daysAgo(2), listedAt: daysAgo(2), sources: ["hukd"] },
+      { code: "DROPPED", description: "No source lists it now", type: "fixed", value: 5, lastSeen: daysAgo(5), listedAt: null, sources: ["savoo"] },
     ],
   },
   "asos.co.uk": {
@@ -283,9 +285,12 @@ console.log("\nSharded fetching");
   const expiry = await page.locator(".ukcp-tag", { hasText: "expires" }).count();
   check("future expiry date is shown", expiry === 1, `found ${expiry} expiry tags`);
   const expired = await page.locator(".ukcp-tag.ukcp-expired").count();
-  check("expired code is flagged, not hidden", expired === 1, `found ${expired} expired tags`);
+  check("expired code seen working since is flagged, not hidden", expired === 1, `found ${expired} expired tags`);
   const codes = await page.locator(".ukcp-code").allTextContents();
-  check("expired code is ranked last", codes[codes.length - 1] === "GONEBY", `order: ${codes.join(",")}`);
+  check("expired code is ranked last", codes[codes.length - 1] === "STILLOK", `order: ${codes.join(",")}`);
+  check("expired code nobody has seen working is hidden", !codes.includes("GONEBY"), codes.join(","));
+  check("code every source has dropped is hidden", !codes.includes("DROPPED"), codes.join(","));
+  check("terms are shown", (await page.locator(".ukcp-desc", { hasText: "Baby items only" }).count()) === 1);
   await context.close();
 }
 

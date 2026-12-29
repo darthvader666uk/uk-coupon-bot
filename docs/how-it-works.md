@@ -176,15 +176,14 @@ Now `mergeCodes` refuses to re-add anything tombstoned.
 
 ## 📅 Expiry
 
-Codes carry an `expiry` when a source states one, but **an expired code is not
-deleted** — retailers routinely leave codes working past the advertised end
-date. Instead the userscript ranks expired codes last and tags them in red, so
-you can still try one. Only codes more than 90 days past expiry are pruned, to
-stop them accumulating forever.
+Codes carry an `expiry` when a source states one. When sources disagree the
+later date wins, as sites often extend a code. An expired code stays in the
+data for 90 days, but the userscript hides it unless `lastWorkedAt` is after the
+end date, in which case it is ranked last and tagged in red.
 
-In practice almost no source publishes an end date in the description text, so
-this rarely fires today. The staleness signal (no source has listed the code in
-21+ days, shown as an amber tag) is the more useful indicator.
+The userscript also hides any code whose `listedAt` is null, meaning every
+source has looked again without finding it. Both kinds come back by themselves
+if a source lists them again, and a code you gave a 👍 is never hidden.
 
 ## 🔧 Data Schema
 
@@ -194,6 +193,7 @@ Each code entry:
 {
   "code": "SAVE20NOW",
   "description": "20% off orders over £50",
+  "terms": "Selected items only. One use per customer.",
   "type": "percentage",
   "value": 20,
   "minSpend": 50,

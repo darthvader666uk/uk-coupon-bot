@@ -14,6 +14,7 @@
  */
 import { isValidCode, guessType } from "../lib/playwright-base.js";
 import { canonicalDomain, displayName, resolveHostname } from "../lib/stores.js";
+import { isVagueDescription } from "../lib/normalizer.js";
 import { fetchText, sitemapMatches, crawl } from "../lib/http-source.js";
 import { selectSlice } from "./savoo.js";
 import { objectAt } from "./hukd.js";
@@ -71,7 +72,10 @@ export function toEntry(c, store, slug, now = Date.now()) {
   // Date only: the code is good to the end of that day.
   const expiry = c.expiration_date ? `${c.expiration_date}T23:59:59.000Z` : null;
   if (expiry && Date.parse(expiry) < now) return null;
-  const description = String(c.title || "").trim();
+  // Titles are often a bare "10% Off" with the detail in the longer text.
+  const title = String(c.title || "").trim();
+  const longer = String(c.description || "").trim();
+  const description = isVagueDescription(title, store.name) && !isVagueDescription(longer, store.name) ? longer : title;
   const percent = Number(c.savings_percent) || 0;
   const amount = Number(c.savings_amount) || 0;
   const entry = {

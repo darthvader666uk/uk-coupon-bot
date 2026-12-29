@@ -11,7 +11,7 @@ import { tmpdir } from "os";
 import { join } from "path";
 import {
   mergeCodes, sanitizeStores, pruneExpiredCodes, extractExpiry, isExpired, enrichCode, extractValue, dropCrossStoreNoise,
-  extractMinSpend, cleanDescription, removeCode, dropForeignCurrency, dropRetiredSources, markListed,
+  extractMinSpend, cleanDescription, removeCode, dropForeignCurrency, dropRetiredSources, markListed, isVagueDescription,
 } from "../lib/normalizer.js";
 import {
   loadDeadCodes, saveDeadCodes, addDeadCode, isDeadCode,
@@ -383,6 +383,12 @@ console.log("\nShort retailer names in attribution");
     !belongsToStore("$20 Off Storewide at HSN", "delonghi", "delonghi.co.uk", "De'Longhi"));
   check("short own name still accepted",
     belongsToStore("10% off at CPC", "cpc", "cpc.co.uk", "CPC"));
+  check("\"at checkout\" is not a shop",
+    belongsToStore("Use this Very code for 20% off at checkout.", "very.co.uk", "Very")
+    && belongsToStore("Enter the code at the checkout", "very.co.uk", "Very")
+    && belongsToStore("20% off with this code at checkout on your first order", "very.co.uk", "Very"));
+  check("another shop named before \"at checkout\" is still rejected",
+    !belongsToStore("20% off at Macy's at checkout", "very.co.uk", "Very"));
   check("short name is not matched as a substring",
     !belongsToStore("20% off at UR", "purely", "purely.co.uk", "Purely"));
   check("B&Q matches through its display name",
@@ -498,6 +504,31 @@ console.log("\nLater sources fill gaps");
   mergeCodes(stores, [entry({ code: "FILLME" })]);
   mergeCodes(stores, [entry({ code: "FILLME", source: "hukd", expiry: "2026-12-31T23:59:59.000Z" })]);
   check("a later source's expiry fills an empty one", stores["currys.co.uk"].codes[0].expiry === "2026-12-31T23:59:59.000Z");
+
+  const only = () => stores["currys.co.uk"].codes[0];
+  const see = (over) => mergeCodes(stores, [entry({ code: "FILLME", source: "hukd", ...over })]);
+  see({ expiry: "2027-02-28T23:59:59.000Z" });
+  check("an extended end date replaces the old one", only().expiry.startsWith("2027-02-28"));
+  see({ expiry: "2027-01-10" });
+  check("an earlier end date does not", only().expiry.startsWith("2027-02-28"));
+
+  see({ description: "15% off vacuum cleaners" });
+  check("a description with another saving is not taken", only().description === "20% off", only().description);
+  see({ description: "20% off orders worth $80 of vacuum cleaners" });
+  check("a dollar description is not taken", only().description === "20% off", only().description);
+  see({ description: "Use this Currys code for 20% off your next order" });
+  check("boilerplate does not replace a vague description", only().description === "20% off", only().description);
+  see({ description: "20% off vacuum cleaners at Macy's" });
+  check("text the attribution check would delete the code for is not taken", only().description === "20% off", only().description);
+  see({ description: "20% off vacuum cleaners", terms: "Minimum spend £40. One use each." });
+  check("a useful description replaces a vague one", only().description === "20% off vacuum cleaners", only().description);
+  check("terms are kept and give the minimum spend", only().terms.startsWith("Minimum") && only().minSpend === 40, JSON.stringify(only()));
+  see({ description: "20% off everything in the kitchen range" });
+  check("a useful description is left alone", only().description === "20% off vacuum cleaners");
+
+  check("vague text is recognised", isVagueDescription("Save More With This Code") && !isVagueDescription("10% off sitewide"));
+  check("a stale-listing tail is cut off", cleanDescription("15% off 6 months ago Might work") === "15% off");
+  check("page furniture is not a description", cleanDescription("10% Off Storewide at Zola w/Code Last used: 2mo ago Uses today: 1") === "");
 }
 
 console.log("\nListed at last check");
@@ -505,7 +536,7 @@ console.log("\nListed at last check");
   const T1 = "2026-11-01T00:00:00.000Z", T2 = "2026-11-05T00:00:00.000Z";
   const stores = { "currys.co.uk": { name: "Currys", checked: { savoo: T2 }, codes: [
     { code: "GONE10", sources: ["savoo"], lastSeen: T1, seenBy: { savoo: T1 } },
-    { code: "BOTH10", sources: ["savoo", "knoji"], lastSeen: T1, seenBy: { savoo: T1, knoji: T1 } },
+    { code: "BOTH10", sources: ["savoo", "hukd"], lastSeen: T1, seenBy: { savoo: T1, hukd: T1 } },
     { code: "OLDREC", sources: ["knoji"], lastSeen: T1 },
   ] } };
   markListed(stores);
@@ -520,6 +551,14 @@ console.log("\nListed at last check");
   mergeCodes(s2, [], { checked: [{ storeDomain: "currys.co.uk", via: "savoo" }] });
   markListed(s2);
   check("a look that found no codes still counts as a check", s2["currys.co.uk"].codes[0].listedAt === null);
+
+  const s3 = { "currys.co.uk": { name: "Currys", checked: { savoo: T2, knoji: T1 }, codes: [
+    { code: "HELDUP", sources: ["savoo", "knoji"], lastSeen: T1, seenBy: { savoo: T1, knoji: T1 } },
+    { code: "ONLYOLD", sources: ["knoji"], lastSeen: T1, seenBy: { knoji: T1 } },
+  ] } };
+  markListed(s3);
+  check("a retired source can't keep a dropped code listed", s3["currys.co.uk"].codes[0].listedAt === null);
+  check("a code only a retired source had stays until it ages out", s3["currys.co.uk"].codes[1].listedAt === T1);
 }
 
 console.log(`\n${passed} passed, ${failed} failed\n`);

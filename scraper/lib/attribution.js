@@ -24,7 +24,9 @@ export function normaliseName(value) {
 
 /** The retailer an offer title claims, or null when it doesn't name one. */
 export function claimedStore(title) {
-  const m = /\bat ([A-Za-z0-9&'. -]{2,40})$/.exec((title || "").trim());
+  // "Use this code at checkout." names no shop, so it comes out first.
+  const text = (title || "").replace(/\s+at\s+(?:the\s+)?(?:online\s+)?check[\s-]?out\b/gi, "").trim();
+  const m = /\bat ([A-Za-z0-9&'. -]{2,40})$/.exec(text);
   return m ? m[1].trim() : null;
 }
 

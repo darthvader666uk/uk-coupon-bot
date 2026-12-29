@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         UK Coupon Checker
 // @namespace    https://github.com/darthvader666uk/uk-coupon-bot
-// @version      2.8.1
+// @version      2.9.0
 // @description  Shows available UK coupon codes for the current store. Copies a code and fills the promo box for you — you press Apply (on eBay it presses Apply and reads the answer).
 // @updateURL    https://raw.githubusercontent.com/darthvader666uk/uk-coupon-bot/main/tampermonkey/UK%20Coupon%20Checker.user.js
 // @downloadURL  https://raw.githubusercontent.com/darthvader666uk/uk-coupon-bot/main/tampermonkey/UK%20Coupon%20Checker.user.js
@@ -226,13 +226,24 @@
     return null;
   }
 
-  /**
-   * Past its stated end date. Retailers often leave codes working afterwards,
-   * so this ranks a code last and warns — it never hides it.
-   */
+  /** Past its stated end date. */
   function isExpired(code) {
     if (!code.expiry) return false;
     return code.expiry < new Date().toISOString().slice(0, 10);
+  }
+
+  /**
+   * Codes worth showing. Leaves out the ones every source has dropped
+   * (listedAt is null) and the ones past their end date, unless someone has
+   * seen it work since. A code you marked as working always stays. Nothing is
+   * deleted: a code comes back as soon as a source lists it again.
+   */
+  function liveCodes(codes) {
+    return codes.filter((c) => {
+      if (getVote(state.domain, c.code) === "up") return true;
+      if (c.listedAt === null) return false;
+      return !isExpired(c) || (c.lastWorkedAt || "").slice(0, 10) > c.expiry.slice(0, 10);
+    });
   }
 
   function isStale(code) {
@@ -1122,6 +1133,7 @@
       <div class="ukcp-item-main" role="button" tabindex="0">
         <div class="ukcp-code">${escapeHtml(codeObj.code)}</div>
         ${codeObj.description ? `<div class="ukcp-desc" title="${escapeHtml(codeObj.description)}">${escapeHtml(codeObj.description)}</div>` : ""}
+        ${codeObj.terms ? `<div class="ukcp-desc" title="${escapeHtml(codeObj.terms)}">${escapeHtml(codeObj.terms)}</div>` : ""}
         ${tags.length ? `<div class="ukcp-tags">${tags.join("")}</div>` : ""}
       </div>
       <div class="ukcp-votes">
@@ -1218,7 +1230,7 @@
         // recovered from here.
         await fetchIndex(true).catch(() => null);
         const fresh = await fetchStore(state.domain, true);
-        state.codes = sortCodes(fresh.codes || []);
+        state.codes = sortCodes(liveCodes(fresh.codes || []));
         state.storeName = fresh.name || state.storeName;
         renderList();
         updateBadgeCount();
@@ -1303,13 +1315,13 @@
       return;
     }
 
-    // state.domain first: sortCodes reads your saved votes, which are keyed by
-    // domain, so sorting before this would rank everything as unvoted.
+    // state.domain first: liveCodes and sortCodes read your saved votes, which
+    // are keyed by domain, so before this everything looks unvoted.
     state.domain = domain;
     state.tested = loadTested();
     state.storeName = store.name || domain;
 
-    const codes = sortCodes(store.codes || []);
+    const codes = sortCodes(liveCodes(store.codes || []));
     if (codes.length === 0) return;
     state.codes = codes;
 

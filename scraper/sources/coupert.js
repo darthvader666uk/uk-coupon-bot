@@ -30,6 +30,8 @@ const GAP_MS = 5000;
  * directory (~2,500 stores) in about three days.
  */
 export const STORES_PER_RUN = 450;
+/** The directory lists ~2,500 stores. Fewer links than this is a broken page. */
+const MIN_DIRECTORY_LINKS = 500;
 /** Stop starting new stores after this, so a slow night still gets committed. */
 const RUN_DEADLINE_MS = 55 * 60 * 1000;
 
@@ -388,7 +390,11 @@ export async function scrape(stores = null) {
       // times rather than once.
       for (let attempt = 1; attempt <= 3; attempt++) {
         await page.goto(DIRECTORY_URL, { waitUntil: "domcontentloaded", timeout: 45000 });
-        const listed = await page.waitForSelector('a[href*="/promo-code/"]', { timeout: 20000 }).catch(() => null);
+        // A count, not just any link: on 2026-12-29 the page came back with
+        // none beyond the pinned stores, and the run checked only those.
+        const listed = await page.waitForFunction(
+          (min) => document.querySelectorAll('a[href*="/promo-code/"]').length >= min,
+          MIN_DIRECTORY_LINKS, { timeout: 20000 }).catch(() => null);
         if (listed) break;
         if (attempt === 3) throw new Error(`still "${await page.title().catch(() => "")}" after 3 loads`);
       }
@@ -401,7 +407,10 @@ export async function scrape(stores = null) {
       const turn = Number(process.env.GITHUB_RUN_NUMBER) || Math.floor(Date.now() / 43200000);
       storeList = [...STORES, ...selectSlice(rest, STORES_PER_RUN, turn)];
     } catch (err) {
-      console.log(`[Coupert] Directory unavailable (${err.message.split("\n")[0]}) — pinned stores only`);
+      // ::warning:: shows on the run's page, as the job itself stays green.
+      const msg = `directory unavailable (${err.message.split("\n")[0]}), pinned stores only`;
+      console.log(`::warning::[Coupert] ${msg}`);
+      errors.push(msg);
     }
   }
   console.log(`[Coupert] Scraping ${storeList.length} stores (headful Playwright)…`);

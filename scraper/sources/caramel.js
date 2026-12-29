@@ -195,7 +195,9 @@ export async function scrape(stores = null) {
       const seen = new Set();
       let found = 0;
       for (const coupon of coupons) {
-        if (coupon.expired || !isValidCode(coupon.code) || seen.has(coupon.code)) continue;
+        // "failed" is Caramel's own checkout test. Skipping it only withdraws
+        // Caramel's listing: a code another source still lists stays.
+        if (coupon.expired || coupon.status === "failed" || !isValidCode(coupon.code) || seen.has(coupon.code)) continue;
         seen.add(coupon.code);
         entries.push(normaliseCoupon(coupon, domain));
         found++;

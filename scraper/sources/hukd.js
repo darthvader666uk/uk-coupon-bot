@@ -111,6 +111,7 @@ export function toEntry(v, storeDomain, slug, now = Date.now()) {
     storeName: displayName(storeDomain, v.retailer?.name),
     storeDomain,
     description,
+    terms: v.termsAndConditions || "",
     type: guessType(`${description} ${v.caption1 || ""} ${v.caption2 || ""}`),
     value: null,
     expiry: v.endTime || null,
