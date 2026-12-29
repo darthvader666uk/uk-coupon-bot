@@ -9,23 +9,24 @@
       "type": "percentage",
       "value": 5,
       "minSpend": null,
-      "expiry": "2026-12-31T23:59:59.000Z",
+      "expiry": "2027-12-31T23:59:59.000Z",
       "source": "hukd",
       "sources": [
         "hukd",
         "wethrift",
         "latestdeals",
-        "couponio"
+        "couponio",
+        "codes-co-uk"
       ],
       "url": "https://www.hotukdeals.com/vouchers/drinksupermarket.com",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-29T14:06:31.896Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T14:06:31.896Z"
+      "listedAt": "2026-12-29T15:20:58.495Z"
     },
     {
       "code": "DSAUTUMN",
@@ -54,21 +55,22 @@
       "type": "percentage",
       "value": 5,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "couponio"
+        "couponio",
+        "codes-co-uk"
       ],
       "url": "https://www.wethrift.com/codes/drinksupermarket.com",
       "addedAt": "2026-12-11T03:15:43.552Z",
-      "lastSeen": "2026-12-29T14:06:31.896Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T14:06:31.896Z"
+      "listedAt": "2026-12-29T15:20:58.495Z"
     },
     {
       "code": "CARNIVAL5",
@@ -121,17 +123,20 @@
       "expiry": null,
       "source": "couponio",
       "sources": [
-        "couponio"
+        "couponio",
+        "codes-co-uk"
       ],
       "url": "https://couponio.uk/store/drinksupermarket.com",
       "addedAt": "2026-12-24T15:53:00.853Z",
-      "lastSeen": "2026-12-29T14:06:31.896Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T14:06:31.896Z"
+      "listedAt": "2026-12-29T15:20:58.495Z",
+      "verified": true,
+      "lastWorkedAt": "2025-06-02T15:28:00Z"
     },
     {
       "code": "DSFAM5",
@@ -142,17 +147,20 @@
       "expiry": null,
       "source": "couponio",
       "sources": [
-        "couponio"
+        "couponio",
+        "codes-co-uk"
       ],
       "url": "https://couponio.uk/store/drinksupermarket.com",
       "addedAt": "2026-12-24T15:53:00.853Z",
-      "lastSeen": "2026-12-29T14:06:31.896Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T14:06:31.896Z"
+      "listedAt": "2026-12-29T15:20:58.495Z",
+      "verified": true,
+      "lastWorkedAt": "2024-12-27T06:31:13.427000Z"
     }
   ]
 }

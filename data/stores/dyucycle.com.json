@@ -91,24 +91,25 @@
     },
     {
       "code": "DYUBFC",
-      "description": "10% off at DYU on Qualifying Orders",
+      "description": "Enjoy 10% off your entire order at Online Store! Shop now!",
       "type": "percentage",
       "value": 10,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "codes-co-uk"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/dyucycle.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-18T23:54:50.424Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-18T23:54:50.424Z"
+      "listedAt": "2026-12-29T15:20:58.495Z"
     },
     {
       "code": "DYUM20P",
@@ -119,17 +120,18 @@
       "expiry": "2026-12-31T23:59:00.000Z",
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "codes-co-uk"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/dyucycle.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-18T23:54:50.424Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-18T23:54:50.424Z"
+      "listedAt": "2026-12-29T15:20:58.495Z"
     },
     {
       "code": "TT9K",
@@ -326,20 +328,21 @@
       "type": "percentage",
       "value": 11,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2029-10-14T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.wethrift.com/codes/dyucycle.com",
       "addedAt": "2026-12-23T17:13:19.596Z",
-      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T20:39:56.232Z"
+      "listedAt": "2026-12-29T15:20:58.495Z"
     },
     {
       "code": "FLASH10",
@@ -448,24 +451,25 @@
     },
     {
       "code": "M20DYU",
-      "description": "10% off",
+      "description": "10% off DYU M20 Lite Bike voucher Code",
       "type": "percentage",
       "value": 10,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2029-09-15T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.wethrift.com/codes/dyucycle.com",
       "addedAt": "2026-12-23T17:13:19.596Z",
-      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T20:39:56.232Z"
+      "listedAt": "2026-12-29T15:20:58.495Z"
     },
     {
       "code": "DROOBY",
@@ -487,6 +491,136 @@
         "lastTested": null
       },
       "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "CPXDYU",
+      "description": "12% Off CampX Electric Wagon Voucher Code",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": "2029-09-15T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/dyucycle",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "TC1126",
+      "description": "Get £100 off T1 C2 C1 C6 ebikes when you reveal this voucher code.",
+      "type": "fixed",
+      "value": 100,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/dyucycle",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-06-16T22:15:00Z",
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "DYUZD3U",
+      "description": "Get £60 off D3F ebikes when you reveal this voucher code.",
+      "type": "fixed",
+      "value": 60,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/dyucycle",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "DYU50",
+      "description": "Apply this DYU voucher code and save £50 for all e-bikes.",
+      "type": "fixed",
+      "value": 50,
+      "minSpend": null,
+      "expiry": "2030-05-31T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/dyucycle",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2025-09-06T10:59:00Z",
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "DYU326",
+      "description": "All bicycles receive a £30 discount when you use this voucher code.",
+      "type": "fixed",
+      "value": 30,
+      "minSpend": null,
+      "expiry": "2039-03-10T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/dyucycle",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "DYUST100",
+      "description": "Enjoy £100 off your order today! Act fast!",
+      "type": "fixed",
+      "value": 100,
+      "minSpend": null,
+      "expiry": "2028-07-31T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/dyucycle",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
     }
   ]
 }

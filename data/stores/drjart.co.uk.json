@@ -12,17 +12,20 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "codes-co-uk"
       ],
       "url": "https://uk.coupert.com/promo-code/drjart",
       "addedAt": "2026-11-14T08:20:12.940Z",
-      "lastSeen": "2026-12-12T23:42:42.005Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-12T23:42:42.005Z"
+      "listedAt": "2026-12-29T15:20:58.495Z",
+      "verified": true,
+      "lastWorkedAt": "2023-07-14T04:28:57.550000Z"
     },
     {
       "code": "ETETHNNETSD",
@@ -68,6 +71,29 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "WELCOME10",
+      "description": "Activate this Dr.Jart voucher code and save 10% off your order.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/drjart",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2024-04-17T06:00:46.203000Z",
+      "listedAt": "2026-12-29T15:20:58.495Z"
     }
   ]
 }

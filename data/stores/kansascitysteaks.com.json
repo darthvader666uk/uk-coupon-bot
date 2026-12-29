@@ -12,19 +12,20 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/kansascitysteaks.com",
       "addedAt": "2026-12-19T14:20:20.578Z",
-      "lastSeen": "2026-12-24T00:45:27.207Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-12-05T13:39:09.308Z",
-      "listedAt": "2026-12-24T00:45:27.207Z"
+      "lastWorkedAt": "2026-12-10T00:00:00Z",
+      "listedAt": "2026-12-29T15:20:58.495Z"
     },
     {
       "code": "3XFREE",
@@ -35,19 +36,20 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/kansascitysteaks.com",
       "addedAt": "2026-12-19T14:20:20.578Z",
-      "lastSeen": "2026-12-24T00:45:27.207Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "lastWorkedAt": "2026-12-03T17:23:01.009Z",
-      "listedAt": "2026-12-24T00:45:27.207Z"
+      "lastWorkedAt": "2026-12-20T00:00:00Z",
+      "listedAt": "2026-12-29T15:20:58.495Z"
     },
     {
       "code": "VARIETY20",
@@ -142,17 +144,20 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/kansascitysteaks.com",
       "addedAt": "2026-12-19T14:20:20.578Z",
-      "lastSeen": "2026-12-24T00:45:27.207Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-24T00:45:27.207Z"
+      "listedAt": "2026-12-29T15:20:58.495Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-28T00:00:00Z"
     },
     {
       "code": "EMLFREEX3",
@@ -394,11 +399,12 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/kansascitysteaks.com",
       "addedAt": "2026-12-19T14:20:20.578Z",
-      "lastSeen": "2026-12-19T23:23:40.091Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -406,7 +412,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-15T19:47:00.856Z",
-      "listedAt": null
+      "listedAt": "2026-12-29T15:20:58.495Z"
     },
     {
       "code": "SAVEMORE",
@@ -514,6 +520,375 @@
         "lastTested": null
       },
       "listedAt": "2026-12-24T00:45:27.207Z"
+    },
+    {
+      "code": "ECM10FREE",
+      "description": "10% off your order with Free Shipping",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/kansascitysteaks.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "TAKE5",
+      "description": "Save 5% on Your Next Beef Tenderloin Purchase",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/kansascitysteaks.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "FLAVORS25",
+      "description": "25% Off Storewide at Kansas City Steak Co",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/kansascitysteaks.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "SAVETHEDAY",
+      "description": "Guaranteed Delivery by Christmas on Select Packs",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/kansascitysteaks.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-28T00:00:00Z",
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "SHIPMEFREE",
+      "description": "Free Shipping on Your Order Site-Wide",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/kansascitysteaks.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-28T00:00:00Z",
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "FREEONTIME",
+      "description": "Free Shipping Storewide at Kansas City Steak Co",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/kansascitysteaks.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-20T00:00:00Z",
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "6361GMHAFA",
+      "description": "Great Savings with Kansas City Steak Company Coupon Code",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/kansascitysteaks.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-28T00:00:00Z",
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "6352GMMABB",
+      "description": "Apply This Coupon For 10% Off. Grab It Fast",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/kansascitysteaks.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-28T00:00:00Z",
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "BACKYARD26",
+      "description": "No-Minimum Free Shipping at Kansas City Steak Company",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/kansascitysteaks.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "FLAVORS26",
+      "description": "Free burgers and brats with Free Shipping: The best Kansas City Steak coupon code",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/kansascitysteaks.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "ECMB1",
+      "description": "More savings are available on your purchase",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/kansascitysteaks.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "9FLAT",
+      "description": "Enjoy Free Shipping Using This Kansas City Steaks Offer",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/kansascitysteaks.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-22T00:00:00Z",
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "61ABURGER",
+      "description": "Free shipping with coupon code",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/kansascitysteaks.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "AFFSHIP",
+      "description": "Get Free Shipping on all orders when you apply this Kansas City Steaks coupon",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/kansascitysteaks.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "CHIEFS",
+      "description": "Free Shipping on Entire Order at Kansas City Steak",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/kansascitysteaks.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "SPIFF25",
+      "description": "4 free steak burgers with purchase, Free Shipping",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/kansascitysteaks.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "GRILLING25",
+      "description": "4 free steak burgers with free shipping",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/kansascitysteaks.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
     }
   ]
 }

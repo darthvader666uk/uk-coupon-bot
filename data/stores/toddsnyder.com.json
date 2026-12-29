@@ -141,17 +141,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "caramel"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/toddsnyder.com",
       "addedAt": "2026-12-24T15:53:00.853Z",
-      "lastSeen": "2026-12-25T00:37:53.308Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T00:37:53.308Z"
+      "listedAt": "2026-12-29T15:20:58.495Z"
     },
     {
       "code": "BLACKFRIDAY30",
@@ -288,17 +289,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "caramel"
       ],
       "url": "https://www.wethrift.com/codes/toddsnyder.com",
       "addedAt": "2026-12-26T16:14:55.173Z",
-      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T16:14:55.173Z"
+      "listedAt": "2026-12-29T15:20:58.495Z"
     },
     {
       "code": "CHARLES15",
@@ -309,17 +311,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "caramel"
       ],
       "url": "https://www.wethrift.com/codes/toddsnyder.com",
       "addedAt": "2026-12-26T16:14:55.173Z",
-      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T16:14:55.173Z"
+      "listedAt": "2026-12-29T15:20:58.495Z"
     },
     {
       "code": "EDWARD15",
@@ -330,17 +333,144 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "caramel"
       ],
       "url": "https://www.wethrift.com/codes/toddsnyder.com",
       "addedAt": "2026-12-26T16:14:55.173Z",
-      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T16:14:55.173Z"
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "CARL10",
+      "description": "10% Off Storewide at Todd Snyder",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/toddsnyder.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "HONEY15",
+      "description": "15% Off (Storewide) at Todd Snyder",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/toddsnyder.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "MODE15",
+      "description": "15% Off Storewide at Todd Snyder",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/toddsnyder.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "THOMAS15",
+      "description": "15% Off Storewide at Todd Snyder",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/toddsnyder.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "CAPITAL15",
+      "description": "15% Off (Storewide) at Todd Snyder",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/toddsnyder.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "MENOT15",
+      "description": "15% Off (Storewide) at Todd Snyder",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/toddsnyder.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
     }
   ]
 }

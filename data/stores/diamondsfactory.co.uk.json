@@ -9,23 +9,24 @@
       "type": "percentage",
       "value": 10,
       "minSpend": 1000,
-      "expiry": "2026-11-16T23:59:00.000Z",
+      "expiry": "2026-12-31T23:59:59.000Z",
       "source": "savoo",
       "sources": [
         "savoo",
         "hukd",
         "latestdeals",
-        "vouchercodes"
+        "vouchercodes",
+        "codes-co-uk"
       ],
       "url": "https://www.savoo.co.uk/brands/diamonds-factory-discount-codes",
       "addedAt": "2026-11-05T13:48:53.775Z",
-      "lastSeen": "2026-12-29T14:06:31.896Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T14:06:31.896Z",
+      "listedAt": "2026-12-29T15:20:58.495Z",
       "verified": true,
       "lastWorkedAt": "2026-11-27T06:26:38.860Z"
     },
@@ -253,6 +254,48 @@
       "verified": true,
       "lastWorkedAt": "2026-12-26T04:15:16.820Z",
       "listedAt": "2026-12-28T00:05:29.638Z"
+    },
+    {
+      "code": "EBF25",
+      "description": "Save 25% on Made to Order",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/diamonds-factory",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "FLASH55",
+      "description": "Save Up to 55% on Last Chance Items",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/diamonds-factory",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
     }
   ]
 }

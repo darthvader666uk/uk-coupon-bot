@@ -130,7 +130,7 @@
     },
     {
       "code": "SVCABIN12",
-      "description": "12% off",
+      "description": "Enjoy 12% off Log Cabins by using this Tiger Sheds discount code",
       "type": "percentage",
       "value": 12,
       "minSpend": null,
@@ -143,15 +143,16 @@
       ],
       "url": "https://tigersheds.knoji.com/",
       "addedAt": "2026-09-07T14:44:36.803Z",
-      "lastSeen": "2026-12-26T13:21:35.007Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-26T13:21:35.007Z",
-      "lastWorkedAt": "2026-12-15T03:41:06.243Z"
+      "listedAt": "2026-12-29T15:20:58.495Z",
+      "lastWorkedAt": "2026-12-15T03:41:06.243Z",
+      "terms": "Get a 12% discount on log cabin orders, valid for all users and cannot be used in conjunction with other offers."
     },
     {
       "code": "SPACE5",
@@ -799,6 +800,29 @@
         "lastTested": null
       },
       "listedAt": "2026-12-26T16:14:55.173Z"
+    },
+    {
+      "code": "HELLO5",
+      "description": "Save 5% on orders using this Tiger Sheds voucher code",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": "2026-12-30T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/tigersheds.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-29T03:45:33.659Z",
+      "listedAt": "2026-12-29T15:20:58.495Z"
     }
   ]
 }

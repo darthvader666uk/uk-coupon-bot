@@ -5,7 +5,7 @@
   "codes": [
     {
       "code": "10WELCOME",
-      "description": "Save 10% Off",
+      "description": "10% Off Your First Order",
       "type": "percentage",
       "value": 10,
       "minSpend": null,
@@ -13,17 +13,21 @@
       "source": "latestdeals",
       "sources": [
         "latestdeals",
-        "wethrift"
+        "wethrift",
+        "codes-co-uk",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/eleonorabonucci.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T20:39:56.232Z"
+      "listedAt": "2026-12-29T15:20:58.495Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-28T00:00:00Z"
     },
     {
       "code": "10FIRST",
@@ -66,6 +70,73 @@
         "lastTested": null
       },
       "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "SINGLE30",
+      "description": "30% Off Select FW25 Items",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/eleonorabonucci.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-06T00:00:00Z",
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "WOMAN20",
+      "description": "20% Off New Collection Products",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/eleonorabonucci.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-01-13T00:00:00Z",
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "MAY35",
+      "description": "eleonorabonucci 35% Off for All Shoppers",
+      "type": "percentage",
+      "value": 35,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/eleonorabonucci.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
     }
   ]
 }

@@ -51,10 +51,10 @@
     },
     {
       "code": "PAY20",
-      "description": "20% off",
+      "description": "20% off orders over £60 at Threadbare",
       "type": "percentage",
       "value": 20,
-      "minSpend": null,
+      "minSpend": 60,
       "expiry": null,
       "source": "knoji",
       "sources": [
@@ -63,14 +63,14 @@
       ],
       "url": "https://threadbare.knoji.com/",
       "addedAt": "2026-11-13T13:56:08.358Z",
-      "lastSeen": "2026-12-24T13:18:22.340Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": false,
-      "listedAt": "2026-12-24T13:18:22.340Z"
+      "listedAt": "2026-12-29T15:20:58.495Z"
     }
   ]
 }

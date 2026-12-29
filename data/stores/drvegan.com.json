@@ -501,20 +501,23 @@
       "type": "percentage",
       "value": 25,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
       "source": "couponio",
       "sources": [
-        "couponio"
+        "couponio",
+        "codes-co-uk"
       ],
       "url": "https://couponio.uk/store/drvegan.com",
       "addedAt": "2026-12-24T15:53:00.853Z",
-      "lastSeen": "2026-12-29T14:06:31.896Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T14:06:31.896Z"
+      "listedAt": "2026-12-29T15:20:58.495Z",
+      "verified": true,
+      "lastWorkedAt": "2024-11-07T09:21:00Z"
     },
     {
       "code": "ELEVATE",
@@ -609,17 +612,20 @@
       "expiry": null,
       "source": "couponio",
       "sources": [
-        "couponio"
+        "couponio",
+        "codes-co-uk"
       ],
       "url": "https://couponio.uk/store/drvegan.com",
       "addedAt": "2026-12-29T03:03:01.502Z",
-      "lastSeen": "2026-12-29T14:06:31.896Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T14:06:31.896Z"
+      "listedAt": "2026-12-29T15:20:58.495Z",
+      "verified": true,
+      "lastWorkedAt": "2025-09-01T21:20:00Z"
     },
     {
       "code": "SAVE8",
@@ -644,24 +650,25 @@
     },
     {
       "code": "MARK20",
-      "description": "Enjoy a 20% Discount with the Dr Vegan Voucher Code on All Purchases",
+      "description": "Save 20% at DRV+",
       "type": "unknown",
       "value": null,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
       "source": "couponio",
       "sources": [
-        "couponio"
+        "couponio",
+        "codes-co-uk"
       ],
       "url": "https://couponio.uk/store/drvegan.com",
       "addedAt": "2026-12-29T03:03:01.502Z",
-      "lastSeen": "2026-12-29T14:06:31.896Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T14:06:31.896Z"
+      "listedAt": "2026-12-29T15:20:58.495Z"
     },
     {
       "code": "LOVESARAH",
@@ -704,6 +711,29 @@
         "lastTested": null
       },
       "listedAt": "2026-12-29T14:06:31.896Z"
+    },
+    {
+      "code": "GINNYWINDER",
+      "description": "Take 15% Off at DRV+",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/dr-vegan",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2024-08-16T13:35:00Z",
+      "listedAt": "2026-12-29T15:20:58.495Z"
     }
   ]
 }

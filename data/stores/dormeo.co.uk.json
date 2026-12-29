@@ -342,18 +342,20 @@
       "source": "knoji",
       "sources": [
         "knoji",
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://dormeo.knoji.com/",
       "addedAt": "2026-11-18T14:58:03.521Z",
-      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "verified": false,
-      "listedAt": "2026-12-28T20:39:56.232Z"
+      "verified": true,
+      "listedAt": "2026-12-29T15:20:58.495Z",
+      "lastWorkedAt": "2023-06-20T07:50:11.150000Z"
     },
     {
       "code": "EARLY15",
@@ -435,17 +437,20 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.wethrift.com/codes/dormeo.co.uk",
       "addedAt": "2026-11-28T18:07:35.920Z",
-      "lastSeen": "2026-12-28T20:39:56.232Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T20:39:56.232Z"
+      "listedAt": "2026-12-29T15:20:58.495Z",
+      "verified": true,
+      "lastWorkedAt": "2023-06-20T07:57:02.663000Z"
     },
     {
       "code": "XMAS5",
@@ -635,6 +640,29 @@
         "lastTested": null
       },
       "listedAt": "2026-12-28T20:39:56.232Z"
+    },
+    {
+      "code": "SLEEP20",
+      "description": "Activate this Dormeo discount code to get £20 off orders over £250.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": 250,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/dormeo",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2023-06-20T07:40:10.230000Z",
+      "listedAt": "2026-12-29T15:20:58.495Z"
     }
   ]
 }

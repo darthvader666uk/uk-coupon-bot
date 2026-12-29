@@ -28,27 +28,6 @@
       "listedAt": "2026-12-26T12:24:25.363Z"
     },
     {
-      "code": "CYBER15",
-      "description": "Receive 15% off any purchase & in-app order at stadiumgoods.com",
-      "type": "percentage",
-      "value": 15,
-      "minSpend": null,
-      "expiry": null,
-      "source": "coupert",
-      "sources": [
-        "coupert"
-      ],
-      "url": "https://www.coupert.com/store/stadiumgoods.com",
-      "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-11-29T14:59:08.832Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "listedAt": null
-    },
-    {
       "code": "FREESHIP350",
       "description": "Free Shipping on All Orders",
       "type": "free_shipping",
@@ -118,52 +97,6 @@
       "listedAt": "2026-12-26T12:24:25.363Z"
     },
     {
-      "code": "FOG20",
-      "description": "Black Friday - 20% Off All Fear Of God Essentials Products",
-      "type": "percentage",
-      "value": 20,
-      "minSpend": null,
-      "expiry": null,
-      "source": "coupert",
-      "sources": [
-        "coupert"
-      ],
-      "url": "https://www.coupert.com/store/stadiumgoods.com",
-      "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-11-29T14:59:08.832Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": true,
-      "lastWorkedAt": "2026-11-27T00:00:00Z",
-      "listedAt": null
-    },
-    {
-      "code": "KIDS20",
-      "description": "Black Friday - 20% Off Kids Best Sellers",
-      "type": "percentage",
-      "value": 20,
-      "minSpend": null,
-      "expiry": null,
-      "source": "coupert",
-      "sources": [
-        "coupert"
-      ],
-      "url": "https://www.coupert.com/store/stadiumgoods.com",
-      "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-11-29T14:59:08.832Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": true,
-      "lastWorkedAt": "2026-11-26T00:00:00Z",
-      "listedAt": null
-    },
-    {
       "code": "WELCOME-10",
       "description": "Stadiumgoods.com Newsletter Members Enjoy 10% Off",
       "type": "percentage",
@@ -185,50 +118,6 @@
       "verified": true,
       "lastWorkedAt": "2026-12-22T00:00:00Z",
       "listedAt": "2026-12-26T12:24:25.363Z"
-    },
-    {
-      "code": "UGG20",
-      "description": "Black Friday - 20% Off All UGG Products",
-      "type": "percentage",
-      "value": 20,
-      "minSpend": null,
-      "expiry": null,
-      "source": "coupert",
-      "sources": [
-        "coupert"
-      ],
-      "url": "https://www.coupert.com/store/stadiumgoods.com",
-      "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-11-29T14:59:08.832Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "listedAt": null
-    },
-    {
-      "code": "COMFY11",
-      "description": "Get 11% Off Hoodies & Sweats",
-      "type": "percentage",
-      "value": 11,
-      "minSpend": null,
-      "expiry": null,
-      "source": "coupert",
-      "sources": [
-        "coupert"
-      ],
-      "url": "https://www.coupert.com/store/stadiumgoods.com",
-      "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-11-29T14:59:08.832Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": true,
-      "lastWorkedAt": "2026-11-27T00:00:00Z",
-      "listedAt": null
     },
     {
       "code": "RECOVERY10",
@@ -359,7 +248,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T15:17:09.279Z",
+      "listedAt": "2026-12-26T12:24:25.363Z",
       "verified": true,
       "lastWorkedAt": "2026-12-06T00:00:00Z"
     },
@@ -448,6 +337,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-26T12:24:25.363Z"
+    },
+    {
+      "code": "XMASMONEY",
+      "description": "Score 10% off your Stadium Goods order by entering this promo code at checkout.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/stadiumgoods.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
     }
   ]
 }

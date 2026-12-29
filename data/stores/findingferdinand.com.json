@@ -68,24 +68,27 @@
     },
     {
       "code": "SANDY-10",
-      "description": "10% off at Finding Ferdinand on Qualifying Orders",
+      "description": "Finding Ferdinand Stackable 10% Savings",
       "type": "percentage",
       "value": 10,
       "minSpend": null,
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/findingferdinand.com",
       "addedAt": "2026-12-18T15:03:18.210Z",
-      "lastSeen": "2026-12-18T23:54:50.424Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-18T23:54:50.424Z"
+      "listedAt": "2026-12-29T15:20:58.495Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-27T00:00:00Z"
     },
     {
       "code": "SAVE10",
@@ -110,24 +113,27 @@
     },
     {
       "code": "WELCOME10",
-      "description": "10% off at Finding Ferdinand on Qualifying Orders",
+      "description": "10% Off After Account Setup",
       "type": "percentage",
       "value": 10,
       "minSpend": null,
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/findingferdinand.com",
       "addedAt": "2026-12-18T15:03:18.210Z",
-      "lastSeen": "2026-12-18T23:54:50.424Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-18T23:54:50.424Z"
+      "listedAt": "2026-12-29T15:20:58.495Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-20T00:00:00Z"
     },
     {
       "code": "BONES10",
@@ -191,6 +197,119 @@
         "lastTested": null
       },
       "listedAt": "2026-12-18T23:54:50.424Z"
+    },
+    {
+      "code": "ATOMIC10",
+      "description": "All Shoppers Get 10% Off at Finding Ferdinand",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/findingferdinand.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-29T00:00:00Z",
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "GLORY10",
+      "description": "Finding Ferdinand 10% Off for New and Returning Shoppers",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/findingferdinand.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-29T00:00:00Z",
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "HEATHERVIP25",
+      "description": "25% OFF",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/findingferdinand.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-14T00:00:00Z",
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "JACKIE10",
+      "description": "Finding Ferdinand 10% Off for All Shoppers",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/findingferdinand.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-23T00:00:00Z",
+      "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "EASYGIFTING",
+      "description": "20% off sitewide: The best Finding Ferdinand code",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/findingferdinand.com",
+      "addedAt": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T15:20:58.495Z"
     }
   ]
 }
