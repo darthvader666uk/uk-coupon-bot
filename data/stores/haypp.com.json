@@ -22,7 +22,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-12T23:42:42.005Z"
+      "listedAt": null
     },
     {
       "code": "CAL10",
@@ -43,7 +43,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-12T23:42:42.005Z"
+      "listedAt": null
     },
     {
       "code": "NEWFUMI",
@@ -64,7 +64,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-12T23:42:42.005Z"
+      "listedAt": null
     },
     {
       "code": "LUCKY17",
@@ -85,7 +85,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-12T23:42:42.005Z"
+      "listedAt": null
     },
     {
       "code": "VPAUL50",
@@ -100,13 +100,13 @@
       ],
       "url": "https://uk.coupert.com/promo-code/haypp-com",
       "addedAt": "2026-12-12T23:42:42.005Z",
-      "lastSeen": "2026-12-12T23:42:42.005Z",
+      "lastSeen": "2026-12-29T14:06:31.896Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-12T23:42:42.005Z"
+      "listedAt": "2026-12-29T14:06:31.896Z"
     },
     {
       "code": "FEB15",
@@ -121,13 +121,13 @@
       ],
       "url": "https://uk.coupert.com/promo-code/haypp-com",
       "addedAt": "2026-12-12T23:42:42.005Z",
-      "lastSeen": "2026-12-12T23:42:42.005Z",
+      "lastSeen": "2026-12-29T14:06:31.896Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-12T23:42:42.005Z"
+      "listedAt": "2026-12-29T14:06:31.896Z"
     },
     {
       "code": "FLASH15",
@@ -138,17 +138,39 @@
       "expiry": null,
       "source": "codes-co-uk",
       "sources": [
-        "codes-co-uk"
+        "codes-co-uk",
+        "coupert"
       ],
       "url": "https://www.codes.co.uk/haypp",
       "addedAt": "2026-12-16T16:43:01.501Z",
-      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2026-12-29T14:06:31.896Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-16T16:43:01.501Z"
+      "listedAt": "2026-12-29T14:06:31.896Z"
+    },
+    {
+      "code": "THANKYOU10",
+      "description": "Secure 10% Off Haypp using Promo Code",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/haypp-com",
+      "addedAt": "2026-12-29T14:06:31.896Z",
+      "lastSeen": "2026-12-29T14:06:31.896Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T14:06:31.896Z"
     }
   ]
 }

@@ -22,7 +22,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-12T23:42:42.005Z"
+      "listedAt": null
     },
     {
       "code": "BECCAHADI",
@@ -43,7 +43,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-12T23:42:42.005Z"
+      "listedAt": null
     },
     {
       "code": "EARLYBLACK",
@@ -106,7 +106,70 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-12T23:42:42.005Z"
+      "listedAt": null
+    },
+    {
+      "code": "OURGIFT",
+      "description": "Unlock a 20% Discount with Grimfrost Promo Codes",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/grimfrost",
+      "addedAt": "2026-12-29T14:06:31.896Z",
+      "lastSeen": "2026-12-29T14:06:31.896Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T14:06:31.896Z"
+    },
+    {
+      "code": "SKIDMOREDIARIES",
+      "description": "Use Grimfrost Discount Codes for 10% Off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/grimfrost",
+      "addedAt": "2026-12-29T14:06:31.896Z",
+      "lastSeen": "2026-12-29T14:06:31.896Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T14:06:31.896Z"
+    },
+    {
+      "code": "FREESHIP",
+      "description": "Shipping offer",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/grimfrost",
+      "addedAt": "2026-12-29T14:06:31.896Z",
+      "lastSeen": "2026-12-29T14:06:31.896Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T14:06:31.896Z"
     }
   ]
 }

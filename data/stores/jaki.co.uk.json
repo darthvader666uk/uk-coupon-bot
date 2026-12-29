@@ -5,7 +5,7 @@
   "codes": [
     {
       "code": "SMS15ALCOJ4",
-      "description": "JAKI: Save 15% using Discount Code",
+      "description": "This voucher code takes 15% off at JAKI",
       "type": "percentage",
       "value": 15,
       "minSpend": null,
@@ -16,13 +16,13 @@
       ],
       "url": "https://uk.coupert.com/promo-code/jaki-co-uk",
       "addedAt": "2026-12-12T23:42:42.005Z",
-      "lastSeen": "2026-12-15T04:21:29.986Z",
+      "lastSeen": "2026-12-29T14:06:31.896Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-15T04:21:29.986Z"
+      "listedAt": "2026-12-29T14:06:31.896Z"
     },
     {
       "code": "APP10",
@@ -44,7 +44,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-15T04:21:29.986Z"
+      "listedAt": "2026-12-14T01:41:50.738Z"
     },
     {
       "code": "SMSWLWHOI",
@@ -139,17 +139,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "coupert"
       ],
       "url": "https://www.wethrift.com/codes/jaki.co.uk",
       "addedAt": "2026-12-14T01:41:50.738Z",
-      "lastSeen": "2026-12-14T01:41:50.738Z",
+      "lastSeen": "2026-12-29T14:06:31.896Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-14T01:41:50.738Z"
+      "listedAt": "2026-12-29T14:06:31.896Z"
     },
     {
       "code": "SMSNIYYBJ",
@@ -213,7 +214,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-15T04:21:29.986Z"
+      "listedAt": "2026-12-14T01:41:50.738Z"
     },
     {
       "code": "SMSPYIYKT",
@@ -276,7 +277,70 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-15T04:21:29.986Z"
+      "listedAt": null
+    },
+    {
+      "code": "SMSHBJGBR",
+      "description": "Grab 10% off with JAKI Promo Code",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/jaki-co-uk",
+      "addedAt": "2026-12-29T14:06:31.896Z",
+      "lastSeen": "2026-12-29T14:06:31.896Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T14:06:31.896Z"
+    },
+    {
+      "code": "SMSZ78IJZ",
+      "description": "Secure 10% Off JAKI using Promo Code",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/jaki-co-uk",
+      "addedAt": "2026-12-29T14:06:31.896Z",
+      "lastSeen": "2026-12-29T14:06:31.896Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T14:06:31.896Z"
+    },
+    {
+      "code": "SMSDGZLZ8",
+      "description": "Take advantage of JAKI Discount Code",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/jaki-co-uk",
+      "addedAt": "2026-12-29T14:06:31.896Z",
+      "lastSeen": "2026-12-29T14:06:31.896Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T14:06:31.896Z"
     }
   ]
 }
