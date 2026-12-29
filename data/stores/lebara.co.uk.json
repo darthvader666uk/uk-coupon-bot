@@ -16,7 +16,7 @@
       ],
       "url": "https://www.coupert.com/store/lebara.co.uk",
       "addedAt": "2026-09-16T20:47:49.537Z",
-      "lastSeen": "2026-12-26T12:24:25.363Z",
+      "lastSeen": "2026-12-29T16:39:19.753Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -24,7 +24,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-26T00:00:00Z",
-      "listedAt": "2026-12-26T12:24:25.363Z"
+      "listedAt": "2026-12-29T16:39:19.753Z"
     },
     {
       "code": "STUDENT23",
@@ -39,7 +39,7 @@
       ],
       "url": "https://www.coupert.com/store/lebara.co.uk",
       "addedAt": "2026-09-16T20:47:49.537Z",
-      "lastSeen": "2026-12-26T12:24:25.363Z",
+      "lastSeen": "2026-12-29T16:39:19.753Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -47,7 +47,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-26T00:00:00Z",
-      "listedAt": "2026-12-26T12:24:25.363Z"
+      "listedAt": "2026-12-29T16:39:19.753Z"
     },
     {
       "code": "LEBARAJACKPOT",
@@ -87,7 +87,7 @@
       ],
       "url": "https://www.coupert.com/store/lebara.co.uk",
       "addedAt": "2026-09-16T20:47:49.537Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-29T16:39:19.753Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -95,7 +95,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-21T00:00:00Z",
-      "listedAt": "2026-12-28T15:17:09.279Z"
+      "listedAt": "2026-12-29T16:39:19.753Z"
     },
     {
       "code": "LEBARA503M",
@@ -282,7 +282,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-27T00:00:00Z",
-      "listedAt": "2026-12-15T04:21:29.986Z"
+      "listedAt": null
     },
     {
       "code": "CLOUD3",
@@ -322,13 +322,13 @@
       ],
       "url": "https://uk.coupert.com/promo-code/lebara",
       "addedAt": "2026-11-11T15:56:39.426Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-29T16:39:19.753Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T15:17:09.279Z",
+      "listedAt": "2026-12-29T16:39:19.753Z",
       "verified": true,
       "lastWorkedAt": "2026-12-22T00:00:00Z"
     },
@@ -373,7 +373,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-15T04:21:29.986Z"
+      "listedAt": null
     },
     {
       "code": "HOT30",
@@ -415,7 +415,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-15T04:21:29.986Z"
+      "listedAt": null
     },
     {
       "code": "XMAS10",
@@ -436,7 +436,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-15T04:21:29.986Z"
+      "listedAt": null
     },
     {
       "code": "WOWCHER3",
@@ -503,7 +503,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-15T04:21:29.986Z"
+      "listedAt": null
     },
     {
       "code": "TECH50",
@@ -527,6 +527,48 @@
       "verified": true,
       "lastWorkedAt": "2026-12-20T00:00:00Z",
       "listedAt": null
+    },
+    {
+      "code": "LEBARA25",
+      "description": "Use Promo Code at Lebara: Save 25%",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/lebara",
+      "addedAt": "2026-12-29T16:39:19.753Z",
+      "lastSeen": "2026-12-29T16:39:19.753Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T16:39:19.753Z"
+    },
+    {
+      "code": "TOPUPSAVEUP",
+      "description": "£10 Off at Lebara with Promo Code",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/lebara",
+      "addedAt": "2026-12-29T16:39:19.753Z",
+      "lastSeen": "2026-12-29T16:39:19.753Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T16:39:19.753Z"
     }
   ]
 }

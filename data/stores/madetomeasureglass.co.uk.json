@@ -68,9 +68,9 @@
     },
     {
       "code": "MMGBOGO50",
-      "description": "Offer for your order",
-      "type": "unknown",
-      "value": null,
+      "description": "Buy one, get one 50% off",
+      "type": "percentage",
+      "value": 50,
       "minSpend": null,
       "expiry": null,
       "source": "coupert",
@@ -79,13 +79,34 @@
       ],
       "url": "https://uk.coupert.com/promo-code/made-to-measure-glass",
       "addedAt": "2026-12-15T04:21:29.986Z",
-      "lastSeen": "2026-12-24T00:45:27.207Z",
+      "lastSeen": "2026-12-29T16:39:19.753Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-24T00:45:27.207Z"
+      "listedAt": "2026-12-29T16:39:19.753Z"
+    },
+    {
+      "code": "JINGLE",
+      "description": "50% off an order or sign-up",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/made-to-measure-glass",
+      "addedAt": "2026-12-29T16:39:19.753Z",
+      "lastSeen": "2026-12-29T16:39:19.753Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-29T16:39:19.753Z"
     }
   ]
 }
