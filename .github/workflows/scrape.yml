@@ -103,6 +103,10 @@ jobs:
     steps:
       - name: Checkout repo
         uses: actions/checkout@v7
+        # The newest main, not the commit this run started from: a NAS scrape
+        # that saved in the meantime made the rebase below conflict.
+        with:
+          ref: main
 
       - name: Setup Node.js
         uses: actions/setup-node@v7
