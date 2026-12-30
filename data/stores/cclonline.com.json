@@ -116,20 +116,21 @@
       "type": "percentage",
       "value": 5,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-01-09T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "vouchercodes"
       ],
       "url": "https://www.wethrift.com/codes/cclonline.com",
       "addedAt": "2026-12-12T03:11:13.596Z",
-      "lastSeen": "2026-12-19T15:31:56.884Z",
+      "lastSeen": "2026-12-30T16:07:37.517Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-19T15:31:56.884Z"
+      "listedAt": "2026-12-30T16:07:37.517Z"
     },
     {
       "code": "MVC40",

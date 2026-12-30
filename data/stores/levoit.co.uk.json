@@ -33,17 +33,18 @@
       "expiry": null,
       "source": "savoo",
       "sources": [
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.savoo.co.uk/brands/levoit-discount-codes",
       "addedAt": "2026-12-02T00:35:44.303Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-30T16:07:37.517Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T15:17:09.279Z"
+      "listedAt": "2026-12-30T16:07:37.517Z"
     },
     {
       "code": "LEVOITAWIN15",
@@ -54,17 +55,18 @@
       "expiry": null,
       "source": "vouchercodes",
       "sources": [
-        "vouchercodes"
+        "vouchercodes",
+        "latestdeals"
       ],
       "url": "https://www.vouchercodes.co.uk/levoit.co.uk",
       "addedAt": "2026-12-28T18:53:19.132Z",
-      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-30T16:07:37.517Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T18:53:19.132Z"
+      "listedAt": "2026-12-30T16:07:37.517Z"
     },
     {
       "code": "VCLEVOIT15",
@@ -86,6 +88,48 @@
         "lastTested": null
       },
       "listedAt": "2026-12-28T18:53:19.132Z"
+    },
+    {
+      "code": "203ZZ95KX",
+      "description": "£3 off Orders at Levoit",
+      "type": "fixed",
+      "value": 3,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/levoit.co.uk",
+      "addedAt": "2026-12-30T16:07:37.517Z",
+      "lastSeen": "2026-12-30T16:07:37.517Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T16:07:37.517Z"
+    },
+    {
+      "code": "MVCLEVOIT15",
+      "description": "15% off Qualifying Items at Levoit UK",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/levoit.co.uk",
+      "addedAt": "2026-12-30T16:07:37.517Z",
+      "lastSeen": "2026-12-30T16:07:37.517Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T16:07:37.517Z"
     }
   ]
 }

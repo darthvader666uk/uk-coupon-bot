@@ -44,6 +44,27 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "HTL10",
+      "description": "This voucher code takes 10% off at Wingie",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/wingie-co-uk",
+      "addedAt": "2026-12-30T16:07:37.517Z",
+      "lastSeen": "2026-12-30T16:07:37.517Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T16:07:37.517Z"
     }
   ]
 }

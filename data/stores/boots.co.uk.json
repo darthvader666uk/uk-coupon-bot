@@ -25,7 +25,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-21T11:37:24.042Z",
-      "listedAt": "2026-12-30T01:42:46.205Z"
+      "listedAt": null
     },
     {
       "code": "FITNESS100",
@@ -647,17 +647,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "vouchercodes"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/boots.co.uk",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-17T01:21:07.936Z",
+      "lastSeen": "2026-12-30T16:07:37.517Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-30T16:07:37.517Z"
     },
     {
       "code": "DREAM22",
@@ -1083,7 +1084,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-16T08:37:23.292Z",
-      "listedAt": "2026-12-30T01:42:46.205Z"
+      "listedAt": null
     },
     {
       "code": "THERAFNDD",
@@ -1282,13 +1283,13 @@
       ],
       "url": "https://www.latestdeals.co.uk/retailers/boots.co.uk",
       "addedAt": "2026-12-20T14:31:03.189Z",
-      "lastSeen": "2026-12-30T01:42:46.205Z",
+      "lastSeen": "2026-12-30T16:07:37.517Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-30T01:42:46.205Z",
+      "listedAt": "2026-12-30T16:07:37.517Z",
       "verified": true,
       "lastWorkedAt": "2026-12-21T11:25:40.618Z",
       "terms": "All customers can save with this 20% discount with no minimum spend on Collection makeup at Boots. There is no cap with the 20% discount. Eligible products are marked on the promotional page."
@@ -1314,7 +1315,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-30T01:42:46.205Z",
+      "listedAt": "2026-12-28T00:05:29.638Z",
       "verified": true,
       "lastWorkedAt": "2026-12-21T11:22:32.313Z"
     },
@@ -1360,7 +1361,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-30T01:42:46.205Z",
+      "listedAt": "2026-12-28T00:05:29.638Z",
       "verified": true,
       "lastWorkedAt": "2026-12-21T11:20:45.084Z"
     },
@@ -1745,7 +1746,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-25T00:00:00Z",
-      "listedAt": "2026-12-30T01:42:46.205Z",
+      "listedAt": "2026-12-29T15:20:58.495Z",
       "terms": "This offer is valid for all customers with no minimum spend to get this 15% saving. There is no cap to the discount amount either. Eligible products will be found on the code's promotional page."
     },
     {
@@ -1999,6 +2000,216 @@
         "lastTested": null
       },
       "listedAt": "2026-12-28T00:05:29.638Z"
+    },
+    {
+      "code": "NIQUITIN25",
+      "description": "25% off Selected NiQuitin Clear Patch Orders at Boots",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/boots.com",
+      "addedAt": "2026-12-30T16:07:37.517Z",
+      "lastSeen": "2026-12-30T16:07:37.517Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T16:07:37.517Z"
+    },
+    {
+      "code": "WELL50",
+      "description": "50% off Selected Vitabiotic Orders at Boots",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/boots.com",
+      "addedAt": "2026-12-30T16:07:37.517Z",
+      "lastSeen": "2026-12-30T16:07:37.517Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T16:07:37.517Z"
+    },
+    {
+      "code": "HYPERICE130",
+      "description": "£130 off Selected Hyperice Orders at Boots",
+      "type": "fixed",
+      "value": 130,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/boots.com",
+      "addedAt": "2026-12-30T16:07:37.517Z",
+      "lastSeen": "2026-12-30T16:07:37.517Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T16:07:37.517Z"
+    },
+    {
+      "code": "WELL15",
+      "description": "15% off Selected Vitabiotic Orders at Boots",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/boots.com",
+      "addedAt": "2026-12-30T16:07:37.517Z",
+      "lastSeen": "2026-12-30T16:07:37.517Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T16:07:37.517Z"
+    },
+    {
+      "code": "SYMP33",
+      "description": "33% off Selected Symprove Orders at Boots",
+      "type": "percentage",
+      "value": 33,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/boots.com",
+      "addedAt": "2026-12-30T16:07:37.517Z",
+      "lastSeen": "2026-12-30T16:07:37.517Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T16:07:37.517Z"
+    },
+    {
+      "code": "CENT20",
+      "description": "20% off Selected Centrum Orders at Boots",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/boots.com",
+      "addedAt": "2026-12-30T16:07:37.517Z",
+      "lastSeen": "2026-12-30T16:07:37.517Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T16:07:37.517Z"
+    },
+    {
+      "code": "ACTIVE3",
+      "description": "£3 off Active Iron Capsule Orders at Boots",
+      "type": "fixed",
+      "value": 3,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/boots.com",
+      "addedAt": "2026-12-30T16:07:37.517Z",
+      "lastSeen": "2026-12-30T16:07:37.517Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T16:07:37.517Z"
+    },
+    {
+      "code": "BACH20",
+      "description": "20% off Selected Bach Orders at Boots",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/boots.com",
+      "addedAt": "2026-12-30T16:07:37.517Z",
+      "lastSeen": "2026-12-30T16:07:37.517Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T16:07:37.517Z"
+    },
+    {
+      "code": "GOT2B15",
+      "description": "15% off Selected Got2B Orders at Boots",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/boots.com",
+      "addedAt": "2026-12-30T16:07:37.517Z",
+      "lastSeen": "2026-12-30T16:07:37.517Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T16:07:37.517Z"
+    },
+    {
+      "code": "BOOTS20",
+      "description": "20% off Selected Vitamin Gummie Orders at Boots",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/boots.com",
+      "addedAt": "2026-12-30T16:07:37.517Z",
+      "lastSeen": "2026-12-30T16:07:37.517Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T16:07:37.517Z"
     }
   ]
 }
