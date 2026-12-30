@@ -1,0 +1,70 @@
+{
+  "domain": "flagsconnections.com",
+  "name": "Flags Connections",
+  "category": "general",
+  "codes": [
+    {
+      "code": "15OFF",
+      "description": "£15 off Orders over £100 at Flags Connections",
+      "type": "fixed",
+      "value": 15,
+      "minSpend": 100,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/flagsconnections.com",
+      "addedAt": "2026-12-30T01:42:46.205Z",
+      "lastSeen": "2026-12-30T01:42:46.205Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T01:42:46.205Z"
+    },
+    {
+      "code": "VETERAN10",
+      "description": "10% off All Orders at Flags Connections",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/flagsconnections.com",
+      "addedAt": "2026-12-30T01:42:46.205Z",
+      "lastSeen": "2026-12-30T01:42:46.205Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T01:42:46.205Z"
+    },
+    {
+      "code": "10MIL",
+      "description": "Up to 10% off Orders at Flags Connections",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/flagsconnections.com",
+      "addedAt": "2026-12-30T01:42:46.205Z",
+      "lastSeen": "2026-12-30T01:42:46.205Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T01:42:46.205Z"
+    }
+  ]
+}

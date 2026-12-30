@@ -1,0 +1,72 @@
+{
+  "domain": "fromvineyardsdirect.com",
+  "name": "From Vineyards Direct",
+  "category": "general",
+  "codes": [
+    {
+      "code": "FESTIVE20",
+      "description": "£20 off Orders over £150 at from Vineyards Direct",
+      "type": "fixed",
+      "value": 20,
+      "minSpend": 150,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/fromvineyardsdirect.com",
+      "addedAt": "2026-12-30T01:42:46.205Z",
+      "lastSeen": "2026-12-30T01:42:46.205Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-11-18T14:32:23.123Z",
+      "listedAt": "2026-12-30T01:42:46.205Z"
+    },
+    {
+      "code": "FINE10",
+      "description": "10% off Fine Wines",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/fromvineyardsdirect.com",
+      "addedAt": "2026-12-30T01:42:46.205Z",
+      "lastSeen": "2026-12-30T01:42:46.205Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T01:42:46.205Z"
+    },
+    {
+      "code": "FREEFIZZ",
+      "description": "Free Champagne When You Spend £200 or More",
+      "type": "fixed",
+      "value": 200,
+      "minSpend": 200,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/fromvineyardsdirect.com",
+      "addedAt": "2026-12-30T01:42:46.205Z",
+      "lastSeen": "2026-12-30T01:42:46.205Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T01:42:46.205Z"
+    }
+  ]
+}

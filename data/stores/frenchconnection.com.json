@@ -110,6 +110,48 @@
         "lastTested": null
       },
       "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "VIPBF30",
+      "description": "30% off Orders",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/frenchconnection.com",
+      "addedAt": "2026-12-30T01:42:46.205Z",
+      "lastSeen": "2026-12-30T01:42:46.205Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T01:42:46.205Z"
+    },
+    {
+      "code": "EXTRA20",
+      "description": "French Connection Extra 20% Off Sale Code",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/frenchconnection.com",
+      "addedAt": "2026-12-30T01:42:46.205Z",
+      "lastSeen": "2026-12-30T01:42:46.205Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T01:42:46.205Z"
     }
   ]
 }

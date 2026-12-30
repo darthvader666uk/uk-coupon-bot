@@ -13,11 +13,12 @@
       "source": "coupert",
       "sources": [
         "coupert",
-        "latestdeals"
+        "latestdeals",
+        "couponio"
       ],
       "url": "https://www.coupert.com/store/inkredible.co.uk",
       "addedAt": "2026-09-16T20:47:49.537Z",
-      "lastSeen": "2026-12-29T14:06:31.896Z",
+      "lastSeen": "2026-12-30T01:42:46.205Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -25,7 +26,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-15T00:00:00Z",
-      "listedAt": "2026-12-29T14:06:31.896Z"
+      "listedAt": "2026-12-30T01:42:46.205Z"
     },
     {
       "code": "EPAH10G",
@@ -36,11 +37,12 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "couponio"
       ],
       "url": "https://www.coupert.com/store/inkredible.co.uk",
       "addedAt": "2026-09-16T20:47:49.537Z",
-      "lastSeen": "2026-12-26T12:24:25.363Z",
+      "lastSeen": "2026-12-30T01:42:46.205Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -48,7 +50,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-09T00:00:00Z",
-      "listedAt": "2026-12-26T12:24:25.363Z"
+      "listedAt": "2026-12-30T01:42:46.205Z"
     },
     {
       "code": "PGTA75T",
@@ -99,24 +101,25 @@
     },
     {
       "code": "BFGEBQ15",
-      "description": "",
+      "description": "Use This Coupon in Your Cart to Get up to 15% off",
       "type": "percentage",
       "value": 15,
       "minSpend": null,
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "couponio"
       ],
       "url": "https://uk.coupert.com/promo-code/inkredible-co-uk",
       "addedAt": "2026-12-12T23:42:42.005Z",
-      "lastSeen": "2026-12-26T12:24:25.363Z",
+      "lastSeen": "2026-12-30T01:42:46.205Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T12:24:25.363Z"
+      "listedAt": "2026-12-30T01:42:46.205Z"
     },
     {
       "code": "YMSUWY10",
@@ -310,6 +313,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-29T14:06:31.896Z"
+    },
+    {
+      "code": "STINK20",
+      "description": "This Coupon's 20% off Applies Only to Full-priced Items",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/inkredible.co.uk",
+      "addedAt": "2026-12-30T01:42:46.205Z",
+      "lastSeen": "2026-12-30T01:42:46.205Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T01:42:46.205Z"
     }
   ]
 }

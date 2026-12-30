@@ -269,18 +269,19 @@
       "sources": [
         "knoji",
         "wethrift",
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://flowerstation.knoji.com/",
       "addedAt": "2026-10-29T12:14:25.904Z",
-      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-30T01:42:46.205Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-29T15:20:58.495Z"
+      "listedAt": "2026-12-30T01:42:46.205Z"
     },
     {
       "code": "FS5DISCOUNT",
@@ -436,20 +437,63 @@
       "type": "percentage",
       "value": 10,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-31T15:56:00.000Z",
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "latestdeals"
       ],
       "url": "https://grabcaramel.com/coupons/flowerstation.co.uk",
       "addedAt": "2026-12-29T15:20:58.495Z",
-      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-30T01:42:46.205Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T15:20:58.495Z"
+      "listedAt": "2026-12-30T01:42:46.205Z"
+    },
+    {
+      "code": "XMASSIVE",
+      "description": "Have Yourself a Merry Little Plant Sale at Flower Station",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": "2026-12-31T15:58:00.000Z",
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/flowerstation.co.uk",
+      "addedAt": "2026-12-30T01:42:46.205Z",
+      "lastSeen": "2026-12-30T01:42:46.205Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T01:42:46.205Z"
+    },
+    {
+      "code": "PNK15",
+      "description": "15% off on All Pink Flowers",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/flowerstation.co.uk",
+      "addedAt": "2026-12-30T01:42:46.205Z",
+      "lastSeen": "2026-12-30T01:42:46.205Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T01:42:46.205Z"
     }
   ]
 }

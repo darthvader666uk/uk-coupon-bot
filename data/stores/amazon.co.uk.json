@@ -2600,6 +2600,27 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "HAUL10",
+      "description": "10% off First Haul Orders at Amazon.co.uk",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2027-01-03T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/amazon.co.uk",
+      "addedAt": "2026-12-30T01:42:46.205Z",
+      "lastSeen": "2026-12-30T01:42:46.205Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T01:42:46.205Z"
     }
   ]
 }

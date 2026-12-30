@@ -1,0 +1,49 @@
+{
+  "domain": "flamingo.shop",
+  "name": "Flamingo",
+  "category": "general",
+  "codes": [
+    {
+      "code": "AFF2023",
+      "description": "10% off Orders over £59 at Flamingo",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": 59,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/flamingo.shop",
+      "addedAt": "2026-12-30T01:42:46.205Z",
+      "lastSeen": "2026-12-30T01:42:46.205Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T01:42:46.205Z"
+    },
+    {
+      "code": "SAS10",
+      "description": "Extra 10% off Orders at Flamingo",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/flamingo.shop",
+      "addedAt": "2026-12-30T01:42:46.205Z",
+      "lastSeen": "2026-12-30T01:42:46.205Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T01:42:46.205Z"
+    }
+  ]
+}
