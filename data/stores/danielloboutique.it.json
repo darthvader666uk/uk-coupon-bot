@@ -25,6 +25,27 @@
       "verified": true,
       "lastWorkedAt": "2023-11-20T09:48:49.620000Z",
       "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "WELCOME10",
+      "description": "Use this code when you make your first purchase at D'aniello Boutique and get 10% off your order.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/danielloboutique.it",
+      "addedAt": "2026-12-30T13:36:01.530Z",
+      "lastSeen": "2026-12-30T13:36:01.530Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T13:36:01.530Z"
     }
   ]
 }

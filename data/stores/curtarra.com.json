@@ -306,17 +306,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "caramel"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/curtarra.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-29T16:39:19.753Z",
+      "lastSeen": "2026-12-30T13:36:01.530Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T16:39:19.753Z"
+      "listedAt": "2026-12-30T13:36:01.530Z"
     },
     {
       "code": "DE12",
@@ -443,6 +444,69 @@
         "lastTested": null
       },
       "listedAt": "2026-12-29T16:39:19.753Z"
+    },
+    {
+      "code": "MBB21",
+      "description": "21% Off (Storewide) (With Some Exclusions) at Curtarra",
+      "type": "percentage",
+      "value": 21,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/curtarra.com",
+      "addedAt": "2026-12-30T13:36:01.530Z",
+      "lastSeen": "2026-12-30T13:36:01.530Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T13:36:01.530Z"
+    },
+    {
+      "code": "FB26",
+      "description": "40% Off (Storewide) at Curtarra",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/curtarra.com",
+      "addedAt": "2026-12-30T13:36:01.530Z",
+      "lastSeen": "2026-12-30T13:36:01.530Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T13:36:01.530Z"
+    },
+    {
+      "code": "AUT30",
+      "description": "30% Off (Storewide) at Curtarra",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/curtarra.com",
+      "addedAt": "2026-12-30T13:36:01.530Z",
+      "lastSeen": "2026-12-30T13:36:01.530Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T13:36:01.530Z"
     }
   ]
 }

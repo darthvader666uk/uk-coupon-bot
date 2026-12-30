@@ -26,24 +26,25 @@
     },
     {
       "code": "SAFESALE25",
-      "description": "25% off Your Purchase at F-Secure",
+      "description": "Save 25% off on any order sitewide",
       "type": "percentage",
       "value": 25,
       "minSpend": null,
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "caramel"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/f-secure.com",
       "addedAt": "2026-12-18T15:03:18.210Z",
-      "lastSeen": "2026-12-30T01:42:46.205Z",
+      "lastSeen": "2026-12-30T13:36:01.530Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-30T01:42:46.205Z"
+      "listedAt": "2026-12-30T13:36:01.530Z"
     },
     {
       "code": "BESAFEANDSAVE",
@@ -265,17 +266,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "caramel"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/f-secure.com",
       "addedAt": "2026-12-18T15:03:18.210Z",
-      "lastSeen": "2026-12-30T01:42:46.205Z",
+      "lastSeen": "2026-12-30T13:36:01.530Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-30T01:42:46.205Z"
+      "listedAt": "2026-12-30T13:36:01.530Z"
     },
     {
       "code": "FSECURE55",
@@ -492,6 +494,90 @@
         "lastTested": null
       },
       "listedAt": "2026-12-30T01:42:46.205Z"
+    },
+    {
+      "code": "DEAL2020",
+      "description": "Utilize this promo code to save 50% on your F-Secure purchase.",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/f-secure.com",
+      "addedAt": "2026-12-30T13:36:01.530Z",
+      "lastSeen": "2026-12-30T13:36:01.530Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T13:36:01.530Z"
+    },
+    {
+      "code": "BLACKWEEK",
+      "description": "Save 50% off with coupon",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/f-secure.com",
+      "addedAt": "2026-12-30T13:36:01.530Z",
+      "lastSeen": "2026-12-30T13:36:01.530Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T13:36:01.530Z"
+    },
+    {
+      "code": "AVMAGL",
+      "description": "now theres a mac av mrkt there must be a mac v dark mrkt consumer F-Secure AV for Mac: -Use code AVMAGL",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/f-secure.com",
+      "addedAt": "2026-12-30T13:36:01.530Z",
+      "lastSeen": "2026-12-30T13:36:01.530Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T13:36:01.530Z"
+    },
+    {
+      "code": "SUMMER40",
+      "description": "Save 40% at F-Secure when you apply this coupon code at checkout.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/f-secure.com",
+      "addedAt": "2026-12-30T13:36:01.530Z",
+      "lastSeen": "2026-12-30T13:36:01.530Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T13:36:01.530Z"
     }
   ]
 }

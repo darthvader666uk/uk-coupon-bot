@@ -298,20 +298,22 @@
       "type": "percentage",
       "value": 15,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2026-12-31T23:59:59.000Z",
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "hukd"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/flooringsuperstore.com",
       "addedAt": "2026-12-30T01:42:46.205Z",
-      "lastSeen": "2026-12-30T01:42:46.205Z",
+      "lastSeen": "2026-12-30T13:36:01.530Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-30T01:42:46.205Z"
+      "listedAt": "2026-12-30T13:36:01.530Z",
+      "terms": "Save 15% off, valid for all users and applicable to sale items only. This code cannot be used in conjunction with other offers."
     },
     {
       "code": "FLASH10",

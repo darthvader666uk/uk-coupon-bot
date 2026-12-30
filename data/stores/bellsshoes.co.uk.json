@@ -1,0 +1,30 @@
+{
+  "domain": "bellsshoes.co.uk",
+  "name": "Bells Shoes",
+  "category": "general",
+  "codes": [
+    {
+      "code": "GIFT10",
+      "description": "Get £10 off all orders over £70 when you use this discount code at Bells Shoes.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": 70,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/bells-shoes",
+      "addedAt": "2026-12-30T13:36:01.530Z",
+      "lastSeen": "2026-12-30T13:36:01.530Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2020-01-28T02:54:28.630000Z",
+      "listedAt": "2026-12-30T13:36:01.530Z"
+    }
+  ]
+}

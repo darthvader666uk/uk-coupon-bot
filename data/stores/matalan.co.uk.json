@@ -131,13 +131,13 @@
       ],
       "url": "https://grabcaramel.com/coupons/matalan.co.uk",
       "addedAt": "2026-10-21T10:58:47.715Z",
-      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-30T13:36:01.530Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T15:20:58.495Z"
+      "listedAt": "2026-12-30T13:36:01.530Z"
     },
     {
       "code": "KIDS20",
@@ -573,22 +573,24 @@
       "type": "percentage",
       "value": 20,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-01-04T23:59:59.000Z",
       "source": "savoo",
       "sources": [
         "savoo",
         "latestdeals",
-        "vouchercodes"
+        "vouchercodes",
+        "hukd"
       ],
       "url": "https://www.savoo.co.uk/brands/matalan-discount-codes",
       "addedAt": "2026-12-08T17:30:03.340Z",
-      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-30T13:36:01.530Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T18:53:19.132Z"
+      "listedAt": "2026-12-30T13:36:01.530Z",
+      "terms": "Enjoy 20% off selected app orders without any minimum spending requirement. Open to new app customers, this offer comes with no cap on the total discount amount."
     },
     {
       "code": "EASTER",
@@ -649,13 +651,13 @@
       ],
       "url": "https://grabcaramel.com/coupons/matalan.co.uk",
       "addedAt": "2026-12-13T20:41:39.017Z",
-      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-30T13:36:01.530Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T15:20:58.495Z"
+      "listedAt": "2026-12-30T13:36:01.530Z"
     },
     {
       "code": "UNLOCK25",
@@ -663,7 +665,7 @@
       "type": "percentage",
       "value": 25,
       "minSpend": 50,
-      "expiry": "2026-12-18T23:59:59.000Z",
+      "expiry": "2026-12-30T23:59:59.000Z",
       "source": "savoo",
       "sources": [
         "savoo",
@@ -674,15 +676,16 @@
       ],
       "url": "https://www.savoo.co.uk/brands/matalan-discount-codes",
       "addedAt": "2026-12-13T20:41:39.017Z",
-      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-30T13:36:01.530Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T18:53:19.132Z",
+      "listedAt": "2026-12-30T13:36:01.530Z",
       "verified": true,
-      "lastWorkedAt": "2026-12-23T15:30:20.860Z"
+      "lastWorkedAt": "2026-12-29T15:40:55.846Z",
+      "terms": "This code entitles you to 25% off your order, when UNLOCK25 is entered at checkout. A minimum basket spend of £50 applies. Cannot be used in conjunction with any other promotional offers, colleague"
     },
     {
       "code": "COUNTDOWN",
@@ -888,13 +891,13 @@
       ],
       "url": "https://grabcaramel.com/coupons/matalan.co.uk",
       "addedAt": "2026-12-28T15:17:09.279Z",
-      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-30T13:36:01.530Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T15:20:58.495Z"
+      "listedAt": "2026-12-30T13:36:01.530Z"
     },
     {
       "code": "GIFT2YOU",
@@ -930,13 +933,35 @@
       ],
       "url": "https://grabcaramel.com/coupons/matalan.co.uk",
       "addedAt": "2026-12-29T15:20:58.495Z",
-      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2026-12-30T13:36:01.530Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T15:20:58.495Z"
+      "listedAt": "2026-12-30T13:36:01.530Z"
+    },
+    {
+      "code": "SOCIAL5OFF",
+      "description": "Get £5 off selected orders with this Matalan discount code",
+      "terms": "Benefit from a £5 price reduction on selected items without a minimum basket requirement. Available to everyone, with no upper limit on the discount amount.",
+      "type": "fixed",
+      "value": 5,
+      "minSpend": null,
+      "expiry": "2027-01-04T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/matalan.co.uk",
+      "addedAt": "2026-12-30T13:36:01.530Z",
+      "lastSeen": "2026-12-30T13:36:01.530Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-30T13:36:01.530Z"
     }
   ]
 }
