@@ -5,9 +5,9 @@
   "codes": [
     {
       "code": "MEMBERS30",
-      "description": "Get a 30% discount when you checkout with this Mars The Label discount code",
-      "type": "unknown",
-      "value": null,
+      "description": "30% off Qualifying Items at Mars the Label",
+      "type": "percentage",
+      "value": 30,
       "minSpend": null,
       "expiry": "2026-12-04T23:59:59.000Z",
       "source": "hukd",
@@ -18,7 +18,7 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/marsthelabel.com",
       "addedAt": "2026-11-27T15:50:24.942Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-31T01:23:02.860Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -26,7 +26,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-27T03:22:03.708Z",
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-31T01:23:02.860Z"
     },
     {
       "code": "MARS10",
@@ -42,13 +42,13 @@
       ],
       "url": "https://www.wethrift.com/codes/marsthelabel.com",
       "addedAt": "2026-12-08T21:57:46.037Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-31T01:23:02.860Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-31T01:23:02.860Z"
     },
     {
       "code": "SAVE10",
@@ -170,13 +170,13 @@
       ],
       "url": "https://www.wethrift.com/codes/marsthelabel.com",
       "addedAt": "2026-12-08T21:57:46.037Z",
-      "lastSeen": "2026-12-26T00:26:18.236Z",
+      "lastSeen": "2026-12-31T01:23:02.860Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T00:26:18.236Z"
+      "listedAt": "2026-12-31T01:23:02.860Z"
     },
     {
       "code": "CART10",
@@ -254,13 +254,13 @@
       ],
       "url": "https://www.latestdeals.co.uk/retailers/marsthelabel.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-31T01:23:02.860Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-31T01:23:02.860Z"
     },
     {
       "code": "MTL25",
@@ -275,13 +275,13 @@
       ],
       "url": "https://www.latestdeals.co.uk/retailers/marsthelabel.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-31T01:23:02.860Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-31T01:23:02.860Z"
     },
     {
       "code": "SB-O24-DATD2KNTX3VS",
@@ -296,13 +296,13 @@
       ],
       "url": "https://www.latestdeals.co.uk/retailers/marsthelabel.com",
       "addedAt": "2026-12-21T17:54:33.463Z",
-      "lastSeen": "2026-12-21T17:54:33.463Z",
+      "lastSeen": "2026-12-31T01:23:02.860Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-21T17:54:33.463Z"
+      "listedAt": "2026-12-31T01:23:02.860Z"
     },
     {
       "code": "MARS15",
@@ -324,6 +324,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-26T00:26:18.236Z"
+    },
+    {
+      "code": "BIRTHDAY30",
+      "description": "30% off Today Only at Mars the Label",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/marsthelabel.com",
+      "addedAt": "2026-12-31T01:23:02.860Z",
+      "lastSeen": "2026-12-31T01:23:02.860Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T01:23:02.860Z"
     }
   ]
 }

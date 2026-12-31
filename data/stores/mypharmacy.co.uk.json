@@ -1,0 +1,49 @@
+{
+  "domain": "mypharmacy.co.uk",
+  "name": "MyPharmacy",
+  "category": "general",
+  "codes": [
+    {
+      "code": "EMCXTEN",
+      "description": "10% off Your next Consultation at MyPharmacy",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/mypharmacy.co.uk",
+      "addedAt": "2026-12-31T01:23:02.860Z",
+      "lastSeen": "2026-12-31T01:23:02.860Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T01:23:02.860Z"
+    },
+    {
+      "code": "WELCOME10",
+      "description": "Get 10% off Orders over £10",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": 10,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/mypharmacy.co.uk",
+      "addedAt": "2026-12-31T01:23:02.860Z",
+      "lastSeen": "2026-12-31T01:23:02.860Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T01:23:02.860Z"
+    }
+  ]
+}

@@ -26,7 +26,7 @@
     },
     {
       "code": "GROUP10",
-      "description": "Save 10% on 7 Days Performance with Discount Code",
+      "description": "Unlock 10% Off with Your 7 Days Performance Discount Code",
       "type": "percentage",
       "value": 10,
       "minSpend": null,
@@ -37,13 +37,13 @@
       ],
       "url": "https://uk.coupert.com/promo-code/7daysperformance-co-uk",
       "addedAt": "2026-11-18T06:00:27.323Z",
-      "lastSeen": "2026-12-12T10:44:13.857Z",
+      "lastSeen": "2026-12-31T01:23:02.860Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-31T01:23:02.860Z"
     },
     {
       "code": "THANKYOU10",
@@ -148,7 +148,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T18:53:19.132Z"
+      "listedAt": null
     },
     {
       "code": "COUPERT10",
@@ -169,7 +169,49 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T18:53:19.132Z"
+      "listedAt": null
+    },
+    {
+      "code": "CHEERS25",
+      "description": "Grab 25% Discount with 7 Days Performance Discount Code",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/7daysperformance-co-uk",
+      "addedAt": "2026-12-31T01:23:02.860Z",
+      "lastSeen": "2026-12-31T01:23:02.860Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T01:23:02.860Z"
+    },
+    {
+      "code": "THANKYOU20",
+      "description": "Get 7 Days Performance 25% Off using Discount Code",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/7daysperformance-co-uk",
+      "addedAt": "2026-12-31T01:23:02.860Z",
+      "lastSeen": "2026-12-31T01:23:02.860Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T01:23:02.860Z"
     }
   ]
 }

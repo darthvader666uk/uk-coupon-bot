@@ -74,7 +74,7 @@
       "type": "percentage",
       "value": 30,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-01-26T23:59:59.000Z",
       "source": "wethrift",
       "sources": [
         "wethrift",
@@ -84,13 +84,13 @@
       ],
       "url": "https://www.wethrift.com/codes/habitat.co.uk",
       "addedAt": "2026-11-10T09:24:39.308Z",
-      "lastSeen": "2026-12-30T13:36:01.530Z",
+      "lastSeen": "2026-12-31T01:23:02.860Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-30T13:36:01.530Z"
+      "listedAt": "2026-12-31T01:23:02.860Z"
     },
     {
       "code": "TVUNIT20",
@@ -357,7 +357,7 @@
       "type": "percentage",
       "value": 10,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-01-26T23:59:59.000Z",
       "source": "caramel",
       "sources": [
         "caramel",
@@ -365,13 +365,13 @@
       ],
       "url": "https://grabcaramel.com/coupons/habitat.co.uk",
       "addedAt": "2026-12-20T11:29:31.180Z",
-      "lastSeen": "2026-12-30T13:36:01.530Z",
+      "lastSeen": "2026-12-31T01:23:02.860Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-30T13:36:01.530Z"
+      "listedAt": "2026-12-31T01:23:02.860Z"
     },
     {
       "code": "HOME25",
@@ -414,6 +414,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-30T13:36:01.530Z"
+    },
+    {
+      "code": "FURN20",
+      "description": "20% off Selected Furniture Orders at Habitat",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": "2027-01-26T23:59:59.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/habitat.co.uk",
+      "addedAt": "2026-12-31T01:23:02.860Z",
+      "lastSeen": "2026-12-31T01:23:02.860Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T01:23:02.860Z"
     }
   ]
 }
