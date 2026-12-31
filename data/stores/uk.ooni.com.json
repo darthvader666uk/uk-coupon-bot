@@ -1,0 +1,31 @@
+{
+  "domain": "uk.ooni.com",
+  "name": "Ooni",
+  "category": "general",
+  "codes": [
+    {
+      "code": "PRO-WELCOME20",
+      "description": "New customers can get 20% off orders over £100 with this Ooni discount code",
+      "terms": "Get 20% off with a minimum spend of £100, valid for new users and applicable to full-priced items only. This code cannot be used in conjunction with any other offers.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": 100,
+      "expiry": "2027-01-13T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/uk.ooni.com",
+      "addedAt": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-30T05:17:46.315Z",
+      "listedAt": "2026-12-31T13:57:32.379Z"
+    }
+  ]
+}

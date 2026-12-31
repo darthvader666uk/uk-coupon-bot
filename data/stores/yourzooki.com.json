@@ -5,28 +5,29 @@
   "codes": [
     {
       "code": "ZOOKI15100",
-      "description": "15% off",
+      "description": "Get 15% off when you spend over £100 online at Zooki.com when you paste this voucher code.",
       "type": "percentage",
       "value": 15,
-      "minSpend": null,
+      "minSpend": 100,
       "expiry": "2030-01-01T23:59:59.000Z",
       "source": "codes-co-uk",
       "sources": [
-        "codes-co-uk"
+        "codes-co-uk",
+        "caramel"
       ],
       "url": "https://www.codes.co.uk/yourzooki",
       "addedAt": "2026-12-23T13:09:26.453Z",
-      "lastSeen": "2026-12-23T13:09:26.453Z",
+      "lastSeen": "2026-12-31T13:57:32.379Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T13:09:26.453Z"
+      "listedAt": "2026-12-31T13:57:32.379Z"
     },
     {
       "code": "LOVEZOOKI10",
-      "description": "10% off",
+      "description": "Get 10% off your first order at Zooki.com when you reveal this voucher code.",
       "type": "percentage",
       "value": 10,
       "minSpend": null,
@@ -37,13 +38,97 @@
       ],
       "url": "https://www.codes.co.uk/yourzooki",
       "addedAt": "2026-12-23T13:09:26.453Z",
-      "lastSeen": "2026-12-23T13:09:26.453Z",
+      "lastSeen": "2026-12-31T13:57:32.379Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T13:09:26.453Z"
+      "listedAt": "2026-12-31T13:57:32.379Z"
+    },
+    {
+      "code": "NEWYEAR",
+      "description": "By using this YourZooki discount code at checkout, you can save 20% across the entire Zooki range.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/yourzooki.com",
+      "addedAt": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T13:57:32.379Z"
+    },
+    {
+      "code": "AYURELLE",
+      "description": "20% Off Storewide at YourZooki",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/yourzooki.com",
+      "addedAt": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T13:57:32.379Z"
+    },
+    {
+      "code": "SABRINA20",
+      "description": "20% Off (Storewide) at YourZooki",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/yourzooki.com",
+      "addedAt": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T13:57:32.379Z"
+    },
+    {
+      "code": "NEWZOOKI10",
+      "description": "Save 10% off with discount code",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "caramel",
+      "sources": [
+        "caramel"
+      ],
+      "url": "https://grabcaramel.com/coupons/yourzooki.com",
+      "addedAt": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T13:57:32.379Z"
     }
   ]
 }

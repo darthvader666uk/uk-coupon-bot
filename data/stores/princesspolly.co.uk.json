@@ -145,13 +145,14 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/princesspolly.co.uk",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-31T13:57:32.379Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T15:17:09.279Z"
+      "listedAt": "2026-12-31T13:57:32.379Z",
+      "terms": "The extra 10% discount applies specifically to already-reduced items in the Princess Polly Sale section. It is available to all customers without a minimum spend or maximum saving."
     },
     {
       "code": "BFE25",
@@ -445,13 +446,13 @@
       ],
       "url": "https://www.wethrift.com/codes/princesspolly.co.uk",
       "addedAt": "2026-12-20T15:50:18.778Z",
-      "lastSeen": "2026-12-30T13:36:01.530Z",
+      "lastSeen": "2026-12-31T13:57:32.379Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-30T13:36:01.530Z"
+      "listedAt": "2026-12-31T13:57:32.379Z"
     },
     {
       "code": "EXTRA1O",
@@ -999,7 +1000,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-23T09:35:29.182Z",
-      "listedAt": "2026-12-28T15:17:09.279Z"
+      "listedAt": null
     },
     {
       "code": "25SAVE",
@@ -1007,20 +1008,42 @@
       "type": "percentage",
       "value": 25,
       "minSpend": null,
-      "expiry": "2026-12-27T23:59:59.000Z",
+      "expiry": "2027-01-04T23:59:00.000Z",
       "source": "hukd",
       "sources": [
         "hukd"
       ],
       "url": "https://www.hotukdeals.com/vouchers/princesspolly.co.uk",
       "addedAt": "2026-12-26T12:24:25.363Z",
-      "lastSeen": "2026-12-26T13:21:35.007Z",
+      "lastSeen": "2026-12-31T13:57:32.379Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-31T13:57:32.379Z",
+      "terms": "Excludes sale items and gift cards. No minimum spend specified. valid on\\n\\nfull-price items."
+    },
+    {
+      "code": "4YOU25",
+      "description": "Get 25% off everything",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": "2027-01-01T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/princesspolly.co.uk",
+      "addedAt": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T13:57:32.379Z"
     }
   ]
 }

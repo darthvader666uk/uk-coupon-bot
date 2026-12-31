@@ -718,6 +718,28 @@
         "lastTested": null
       },
       "listedAt": "2026-12-25T17:10:02.932Z"
+    },
+    {
+      "code": "BETWIXMAS",
+      "description": "£10 off orders over £50 with this Patch Plants discount code",
+      "terms": "Cannot be used with another offer or discount code. Not valid on gift cards, delivery or Plant Doctor consultations.",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": 50,
+      "expiry": "2026-12-31T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/patchplants.com",
+      "addedAt": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T13:57:32.379Z"
     }
   ]
 }
