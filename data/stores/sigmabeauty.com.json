@@ -54,17 +54,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/sigmabeauty.com",
       "addedAt": "2026-12-25T15:52:01.839Z",
-      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T18:53:19.132Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "IN_MIR",
@@ -181,17 +182,18 @@
       "source": "latestdeals",
       "sources": [
         "latestdeals",
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/sigmabeauty.com",
       "addedAt": "2026-12-25T15:52:01.839Z",
-      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T18:53:19.132Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "CHECKMATE10",
@@ -496,17 +498,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/sigmabeauty.com",
       "addedAt": "2026-12-25T15:52:01.839Z",
-      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T18:53:19.132Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "AMELIAHARTLEY",
@@ -517,17 +520,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/sigmabeauty.com",
       "addedAt": "2026-12-25T15:52:01.839Z",
-      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T18:53:19.132Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "SAVE30",
@@ -538,17 +542,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/sigmabeauty.com",
       "addedAt": "2026-12-26T12:24:25.363Z",
-      "lastSeen": "2026-12-26T13:21:35.007Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "FACE35",
@@ -675,6 +680,342 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "QUIMIMO",
+      "description": "10% off sitewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sigmabeauty.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "FLEX10",
+      "description": "10% off sitewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sigmabeauty.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "EVANGELINE",
+      "description": "10% off new mod palette",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sigmabeauty.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "SANTAMARIA",
+      "description": "Apply code SANTAMARIA10 to save 10% at Sigma Beauty.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sigmabeauty.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "MORGANTURNER10",
+      "description": "Apply the discount code MORGANTURNER10 to save 10% on your order at Sigma Beauty.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sigmabeauty.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "BOGOF80",
+      "description": "Get a buy one get one free offer on the Iconic F80 Brush at Sigma Beauty with code BOGOF80.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sigmabeauty.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "EXTRA20",
+      "description": "Get 20% off sale items at Sigma Beauty with code EXTRA20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sigmabeauty.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "BOGOLIP",
+      "description": "Get a buy one, get one free deal at Sigma Beauty with code BOGOLIP.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sigmabeauty.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "THETAYLORCHERIE",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sigmabeauty.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "SHANYGNE",
+      "description": "Apply code SHANYGNE to save 10% at Sigma Beauty.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sigmabeauty.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "KBELLA",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sigmabeauty.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "INFL20",
+      "description": "Get an extra 20% off Influencer Sets at Sigma Beauty with code INFL20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sigmabeauty.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "ANGESCHKA",
+      "description": "Apply the discount code ANGESCHKA to save on your order at Sigma Beauty.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sigmabeauty.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "SITEABANDON15ZAM0HL",
+      "description": "15% off the ultimate upgrade",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sigmabeauty.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "CART20FVQIR5",
+      "description": "20% off",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sigmabeauty.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "BEAUTYMAKEUPWITHIRIS",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/sigmabeauty.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
     }
   ]
 }

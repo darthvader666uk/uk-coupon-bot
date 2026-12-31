@@ -12,17 +12,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/skinnycoffeeclub.com",
       "addedAt": "2026-12-25T15:52:01.839Z",
-      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T18:53:19.132Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "LOVE10",
@@ -33,17 +34,438 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/skinnycoffeeclub.com",
       "addedAt": "2026-12-25T15:52:01.839Z",
-      "lastSeen": "2026-12-26T00:26:18.236Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "2FORTUESDAY",
+      "description": "Buy 1, Get 1 Free Storewide",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/skinnycoffeeclub.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "THANKS20",
+      "description": "20% off storewide",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/skinnycoffeeclub.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "SUNSET20",
+      "description": "20% off storewide",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/skinnycoffeeclub.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "WEIGHT10",
+      "description": "10% off storewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/skinnycoffeeclub.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "JULY4",
+      "description": "10% off storewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/skinnycoffeeclub.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "SPRING20",
+      "description": "20% off storewide",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/skinnycoffeeclub.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "GET10",
+      "description": "10% Off Storewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/skinnycoffeeclub.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "HALLOWEEN5",
+      "description": "2% off storewide",
+      "type": "percentage",
+      "value": 2,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/skinnycoffeeclub.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "EASTER10",
+      "description": "10% off storewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/skinnycoffeeclub.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "BF33",
+      "description": "33% off storewide - Coffee",
+      "type": "percentage",
+      "value": 33,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/skinnycoffeeclub.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "SKINNY60",
+      "description": "60% off Intensive 7 Day Weight Loss Program",
+      "type": "percentage",
+      "value": 60,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/skinnycoffeeclub.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "PINTEREST10",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/skinnycoffeeclub.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "SB25",
+      "description": "25% off Skinny Bundle Weight Loss Program",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/skinnycoffeeclub.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "MORE40",
+      "description": "Save 40% on your order at Skinny Coffee Club with code MORE40.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/skinnycoffeeclub.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "COMEBACK50",
+      "description": "Get 50% off your order at Skinny Coffee Club with code COMEBACK50.",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/skinnycoffeeclub.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "30OFF",
+      "description": "Save 30% on your order at Skinny Coffee Club with code 30OFF.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/skinnycoffeeclub.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "WELCOMEBACK50",
+      "description": "Get 50% off your order at Skinny Coffee Club with code WELCOMEBACK50.",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/skinnycoffeeclub.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "KJYYUNYTH",
+      "description": "Save 25% on your order at Skinny Coffee Club with code KJYYUNYTH.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/skinnycoffeeclub.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "SKINNYGOALS30",
+      "description": "Save 30% on your order at Skinny Coffee Club with code SKINNYGOALS30.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/skinnycoffeeclub.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "MARCH30",
+      "description": "Save 30% on your order at Skinny Coffee Club with code MARCH30.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/skinnycoffeeclub.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
     }
   ]
 }

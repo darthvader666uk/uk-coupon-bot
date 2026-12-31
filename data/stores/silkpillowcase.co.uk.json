@@ -12,38 +12,40 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/silkpillowcase.co.uk",
       "addedAt": "2026-12-25T15:52:01.839Z",
-      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T18:53:19.132Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "BANK15",
-      "description": "15% Off",
+      "description": "Save 15% at Silk Pillowcases with code BANK15.",
       "type": "percentage",
       "value": 15,
       "minSpend": null,
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/silkpillowcase.co.uk",
       "addedAt": "2026-12-25T15:52:01.839Z",
-      "lastSeen": "2026-12-26T00:26:18.236Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "HAIR10",
@@ -54,17 +56,396 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/silkpillowcase.co.uk",
       "addedAt": "2026-12-25T15:52:01.839Z",
-      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T18:53:19.132Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "SKIN10",
+      "description": "10% off Silk Pillowcases",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/silkpillowcase.co.uk",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "SILK20",
+      "description": "20% off 2 pillowcases, Free Shipping",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/silkpillowcase.co.uk",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "RELAX15",
+      "description": "15% off",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/silkpillowcase.co.uk",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "SILK15",
+      "description": "15% off",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/silkpillowcase.co.uk",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "GLOW10",
+      "description": "10% off silk pillowcases",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/silkpillowcase.co.uk",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "GET10",
+      "description": "Extra 10% off all silk products",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/silkpillowcase.co.uk",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "WEEKEND10",
+      "description": "10% off silk pillowcases",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/silkpillowcase.co.uk",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "NOCOTTON",
+      "description": "10% off silk pillowcases",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/silkpillowcase.co.uk",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "BETTERSKIN",
+      "description": "10% off silk pillowcases",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/silkpillowcase.co.uk",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "SUMMER10",
+      "description": "10% off pillowcases and scrunchies",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/silkpillowcase.co.uk",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "WEDDING15",
+      "description": "15% off 2 pillowcases",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/silkpillowcase.co.uk",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "DAD10",
+      "description": "10% off pillowcases and eye masks",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/silkpillowcase.co.uk",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "EXTRA15",
+      "description": "15% off everything in store",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/silkpillowcase.co.uk",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "LUXURY10",
+      "description": "10% off all pillowcases",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/silkpillowcase.co.uk",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "MUM10",
+      "description": "10% off storewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/silkpillowcase.co.uk",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "TOWEL5",
+      "description": "5% Off Plus FREE Bath Mat",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/silkpillowcase.co.uk",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "PAYDAY20",
+      "description": "20% off 2 pillowcases Free Shipping",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/silkpillowcase.co.uk",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "BANKHOLIDAY15",
+      "description": "15% off everything in the store, Free Shipping",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/silkpillowcase.co.uk",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
     }
   ]
 }

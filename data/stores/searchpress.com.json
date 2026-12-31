@@ -33,17 +33,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/searchpress.com",
       "addedAt": "2026-12-25T15:52:01.839Z",
-      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T18:53:19.132Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "BLACK26",
@@ -54,17 +55,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/searchpress.com",
       "addedAt": "2026-12-25T15:52:01.839Z",
-      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T18:53:19.132Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "AUGUST",
@@ -107,6 +109,195 @@
         "lastTested": null
       },
       "listedAt": "2026-12-28T18:53:19.132Z"
+    },
+    {
+      "code": "WIN25",
+      "description": "Save 10% on all books at Search Press with code WIN25.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/searchpress.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "ALFRESCO",
+      "description": "Save 30% on selected art titles at Search Press with code ALFRESCO.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/searchpress.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "ART30",
+      "description": "Save 30% on full-price books at Search Press with code ART30.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/searchpress.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "SUM26",
+      "description": "Save 10% on your order at Search Press with code SUM26.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/searchpress.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "MATTHEW25",
+      "description": "Get 25% off Matthew Palmer at Search Press with promo code MATTHEW25.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/searchpress.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "MANGADAY",
+      "description": "Save 40% on Manga, Comic Art, and Fantasy Drawing Books at Search Press with code MANGADAY.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/searchpress.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "FELTBLOOMS",
+      "description": "Get 20% off All-New Twenty to Make: Felt Flowers at Search Press with code FELTBLOOMS.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/searchpress.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "DD102",
+      "description": "Get 20% off full price books at Search Press with code DD102.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/searchpress.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "BLACK26HY",
+      "description": "Save 35% off everything at Search Press with code BLACK26HY.",
+      "type": "percentage",
+      "value": 35,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/searchpress.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
     }
   ]
 }

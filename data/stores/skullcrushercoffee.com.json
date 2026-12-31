@@ -26,18 +26,19 @@
     },
     {
       "code": "WELCOME",
-      "description": "10% off on Orders",
+      "description": "Save 10% on your order at Skull Crusher Coffee with code WELCOME.",
       "type": "percentage",
       "value": 10,
       "minSpend": null,
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/skullcrushercoffee.com",
       "addedAt": "2026-12-25T15:52:01.839Z",
-      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -45,7 +46,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-11T16:59:21.561Z",
-      "listedAt": "2026-12-28T18:53:19.132Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "SETUPEDIA",
@@ -56,38 +57,40 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/skullcrushercoffee.com",
       "addedAt": "2026-12-25T15:52:01.839Z",
-      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T18:53:19.132Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "SKULL10",
-      "description": "Enjoy a 10% Discount with Skull Crusher Coffee Promo Code",
+      "description": "Save 10% on your order at Skull Crusher Coffee with code SKULL10.",
       "type": "unknown",
       "value": null,
       "minSpend": null,
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/skullcrushercoffee.com",
       "addedAt": "2026-12-25T15:52:01.839Z",
-      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T18:53:19.132Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     }
   ]
 }

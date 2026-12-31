@@ -75,17 +75,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/scoutandcokids.com",
       "addedAt": "2026-12-25T15:52:01.839Z",
-      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T18:53:19.132Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "MSS26",
@@ -128,6 +129,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-28T18:53:19.132Z"
+    },
+    {
+      "code": "ROTY40",
+      "description": "40% off Moulin Roty",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/scoutandcokids.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
     }
   ]
 }

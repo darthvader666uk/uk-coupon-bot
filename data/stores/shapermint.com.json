@@ -343,25 +343,26 @@
     },
     {
       "code": "25JOY",
-      "description": "Save 25%",
-      "type": "unknown",
-      "value": null,
+      "description": "Take 25% off at Shapermint with code 25JOY.",
+      "type": "percentage",
+      "value": 25,
       "minSpend": null,
       "expiry": null,
       "source": "latestdeals",
       "sources": [
         "latestdeals",
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/shapermint.com",
       "addedAt": "2026-12-25T15:52:01.839Z",
-      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T18:53:19.132Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "10OUT",
@@ -743,24 +744,25 @@
     },
     {
       "code": "WKALERT10",
-      "description": "Save £10",
+      "description": "Save £10 on your order at Shapermint with code WKALERT10.",
       "type": "fixed",
       "value": 10,
       "minSpend": null,
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/shapermint.com",
       "addedAt": "2026-12-26T00:26:18.236Z",
-      "lastSeen": "2026-12-28T18:53:19.132Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-28T18:53:19.132Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "HELP25",
@@ -771,17 +773,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/shapermint.com",
       "addedAt": "2026-12-26T12:24:25.363Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "KAYLASHM20",
@@ -813,17 +816,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/shapermint.com",
       "addedAt": "2026-12-26T12:24:25.363Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "CART20",
@@ -1275,17 +1279,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/shapermint.com",
       "addedAt": "2026-12-26T12:24:25.363Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "TARENSHM20",
@@ -1359,17 +1364,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/shapermint.com",
       "addedAt": "2026-12-26T12:24:25.363Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "BIG20",
@@ -1506,17 +1512,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/shapermint.com",
       "addedAt": "2026-12-26T12:24:25.363Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "BRANDICEVD20",
@@ -1716,17 +1723,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/shapermint.com",
       "addedAt": "2026-12-26T12:24:25.363Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "SLEIGH10",
@@ -1737,17 +1745,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/shapermint.com",
       "addedAt": "2026-12-26T12:24:25.363Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "1COMFY",
@@ -1968,17 +1977,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/shapermint.com",
       "addedAt": "2026-12-26T12:24:25.363Z",
-      "lastSeen": "2026-12-26T13:21:35.007Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "SAVE20",
@@ -2430,17 +2440,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/shapermint.com",
       "addedAt": "2026-12-26T12:24:25.363Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "GILDASHM20",
@@ -2472,17 +2483,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/shapermint.com",
       "addedAt": "2026-12-26T12:24:25.363Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "SUPER20",
@@ -2780,24 +2792,25 @@
     },
     {
       "code": "REWARDS25",
-      "description": "Enter this Shapermint discount code at checkout to receive 25% off your order.",
+      "description": "Apply code REWARDS25 to save 25% off at Shapermint.",
       "type": "percentage",
       "value": 25,
       "minSpend": null,
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/shapermint.com",
       "addedAt": "2026-12-28T15:17:09.279Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "NIZZYSHM20",
@@ -3032,24 +3045,25 @@
     },
     {
       "code": "RUNIT20",
-      "description": "Receive an extra 20% off your Shapermint order when this discount code is applied at checkout.",
+      "description": "Take an extra 20% off at Shapermint with code RUNIT20.",
       "type": "percentage",
       "value": 20,
       "minSpend": null,
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/shapermint.com",
       "addedAt": "2026-12-30T13:36:01.530Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "YEAR20",
@@ -3060,17 +3074,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/shapermint.com",
       "addedAt": "2026-12-30T13:36:01.530Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "20RECAP",
@@ -3123,17 +3138,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/shapermint.com",
       "addedAt": "2026-12-30T13:36:01.530Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2026-12-31T17:51:30.450Z"
     },
     {
       "code": "SPECIAL20",
@@ -3176,6 +3192,279 @@
         "lastTested": null
       },
       "listedAt": "2026-12-31T13:57:32.379Z"
+    },
+    {
+      "code": "YESTO20",
+      "description": "Take an extra 20% off at Shapermint with code YESTO20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/shapermint.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "8OUT",
+      "description": "Get 50% off plus an extra £8 off at Shapermint with code 8OUT.",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/shapermint.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "DBXMAS10",
+      "description": "Get £10 off your order at Shapermint with code DBXMAS10.",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/shapermint.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "XMAS9SZN",
+      "description": "Save £9 on your order at Shapermint with code XMAS9SZN.",
+      "type": "fixed",
+      "value": 9,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/shapermint.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "XMAS8",
+      "description": "Save £2 on your order at Shapermint with code XMAS8.",
+      "type": "fixed",
+      "value": 2,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/shapermint.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "FUZZY8",
+      "description": "Get £8 off plus free fuzzy socks on your order at Shapermint with code FUZZY8.",
+      "type": "fixed",
+      "value": 8,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/shapermint.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "FREESHIPP",
+      "description": "Get Buy 1 Get 1 FREE plus free shipping at Shapermint with code FREESHIPP.",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/shapermint.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "HOLIDAYVAULT9",
+      "description": "Save £9 on your order at Shapermint with code HOLIDAYVAULT9.",
+      "type": "fixed",
+      "value": 9,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/shapermint.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "JAHNIKCREW20",
+      "description": "Take 20% off at Shapermint with code JAHNIKCREW20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/shapermint.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "MERRYDROP8",
+      "description": "Save £8 on Holiday doorbusters at Shapermint with code MERRYDROP8.",
+      "type": "fixed",
+      "value": 8,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/shapermint.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "BONUSRCVED8",
+      "description": "Get £8 off at Shapermint with code BONUSRCVED8.",
+      "type": "fixed",
+      "value": 8,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/shapermint.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "ROBBINCREW20",
+      "description": "Use discount code ROBBINCREW20 to save on your order at Shapermint.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/shapermint.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
+    },
+    {
+      "code": "15BOGO",
+      "description": "Get Buy One Get One Free at Shapermint with code 15BOGO.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/shapermint.com",
+      "addedAt": "2026-12-31T17:51:30.450Z",
+      "lastSeen": "2026-12-31T17:51:30.450Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2026-12-31T17:51:30.450Z"
     }
   ]
 }
