@@ -56,17 +56,20 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "codes-co-uk"
       ],
       "url": "https://uk.coupert.com/promo-code/fab-finds",
       "addedAt": "2026-11-06T15:41:40.358Z",
-      "lastSeen": "2026-12-09T04:45:20.967Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2027-01-01T14:27:27.153Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-31T10:04:38Z"
     },
     {
       "code": "FREESHIP40",
@@ -78,17 +81,18 @@
       "source": "coupert",
       "sources": [
         "coupert",
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://uk.coupert.com/promo-code/fab-finds",
       "addedAt": "2026-11-14T08:20:12.940Z",
-      "lastSeen": "2026-12-27T16:53:35.502Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-27T16:53:35.502Z"
+      "listedAt": "2027-01-01T14:27:27.153Z"
     },
     {
       "code": "WELCOME10",
@@ -693,6 +697,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-30T01:42:46.205Z"
+    },
+    {
+      "code": "CODE12",
+      "description": "Codes.co.uk Exclusive! Get 12% off on all orders when you paste this voucher code.",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/fabfinds",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T14:27:27.153Z"
     }
   ]
 }

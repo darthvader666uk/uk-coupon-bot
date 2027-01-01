@@ -9,20 +9,20 @@
       "type": "percentage",
       "value": 30,
       "minSpend": null,
-      "expiry": "2026-12-30T23:59:00.000Z",
+      "expiry": "2027-01-03T23:59:00.000Z",
       "source": "hukd",
       "sources": [
         "hukd"
       ],
       "url": "https://www.hotukdeals.com/vouchers/avonshop.co.uk",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T15:20:58.495Z",
+      "listedAt": "2027-01-01T14:27:27.153Z",
       "verified": true,
       "lastWorkedAt": "2026-12-21T02:08:50.828Z",
       "terms": "This offer is valid for all customers and applies to selected items with no minimum spend required. Customers can enjoy 30% off on your next orders with no cap on the discount amount."
@@ -69,7 +69,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T15:20:58.495Z",
+      "listedAt": null,
       "verified": true,
       "lastWorkedAt": "2026-12-08T04:41:31.965Z",
       "terms": "Reserved for new customers placing their first order and valid across all items, with no minimum spend required."
@@ -80,20 +80,20 @@
       "type": "unknown",
       "value": null,
       "minSpend": null,
-      "expiry": "2026-12-30T23:59:00.000Z",
+      "expiry": "2027-01-03T23:59:00.000Z",
       "source": "hukd",
       "sources": [
         "hukd"
       ],
       "url": "https://www.hotukdeals.com/vouchers/avonshop.co.uk",
       "addedAt": "2026-11-12T14:26:09.672Z",
-      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T15:20:58.495Z",
+      "listedAt": "2027-01-01T14:27:27.153Z",
       "verified": true,
       "lastWorkedAt": "2026-12-09T01:26:23.772Z",
       "terms": "No minimum spend is required. Valid for all users. Valid on all items. Cannot be used with other offers."
@@ -187,6 +187,48 @@
       "verified": true,
       "lastWorkedAt": "2026-12-19T09:12:03.923Z",
       "listedAt": null
+    },
+    {
+      "code": "HOLIDAY20",
+      "description": "Redeem the Avon voucher code to get 20% off on your purchases",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": "2027-01-04T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/avonshop.co.uk",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "SURPRISE10",
+      "description": "Get 10% off on selected lines when you use the Avon discount code",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2027-01-01T23:59:59.000Z",
+      "source": "hukd",
+      "sources": [
+        "hukd"
+      ],
+      "url": "https://www.hotukdeals.com/vouchers/avonshop.co.uk",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T14:27:27.153Z"
     }
   ]
 }

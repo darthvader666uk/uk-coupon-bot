@@ -12,17 +12,20 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/otiumberg.com",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2027-01-01T14:27:27.153Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-30T00:00:00Z"
     },
     {
       "code": "SMXOTI",
@@ -33,17 +36,83 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/otiumberg.com",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2027-01-01T14:27:27.153Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-30T00:00:00Z"
+    },
+    {
+      "code": "SENDLOVE",
+      "description": "Buy One Get One Free on Notecards",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/otiumberg.com",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "VIPEXCLUSIVE40",
+      "description": "Save 40% On Your Purchase",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/otiumberg.com",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "WEEKEND",
+      "description": "Get Offer When Using Code",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/otiumberg.com",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T14:27:27.153Z"
     }
   ]
 }

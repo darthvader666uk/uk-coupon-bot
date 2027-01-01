@@ -55,17 +55,20 @@
       "source": "latestdeals",
       "sources": [
         "latestdeals",
-        "wethrift"
+        "wethrift",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/otticanet.com",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T17:10:02.932Z"
+      "listedAt": "2027-01-01T14:27:27.153Z",
+      "verified": true,
+      "lastWorkedAt": "2027-01-01T00:00:00Z"
     },
     {
       "code": "XMAS15",
@@ -98,17 +101,20 @@
       "source": "latestdeals",
       "sources": [
         "latestdeals",
-        "wethrift"
+        "wethrift",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/otticanet.com",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T17:10:02.932Z"
+      "listedAt": "2027-01-01T14:27:27.153Z",
+      "verified": true,
+      "lastWorkedAt": "2027-01-01T00:00:00Z"
     },
     {
       "code": "GIFT20",
@@ -120,17 +126,20 @@
       "source": "latestdeals",
       "sources": [
         "latestdeals",
-        "wethrift"
+        "wethrift",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/otticanet.com",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T17:10:02.932Z"
+      "listedAt": "2027-01-01T14:27:27.153Z",
+      "verified": true,
+      "lastWorkedAt": "2027-01-01T00:00:00Z"
     },
     {
       "code": "DIOR20",
@@ -225,17 +234,217 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "coupert"
       ],
       "url": "https://www.wethrift.com/codes/otticanet.com",
       "addedAt": "2026-12-25T17:10:02.932Z",
-      "lastSeen": "2026-12-25T17:10:02.932Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-25T17:10:02.932Z"
+      "listedAt": "2027-01-01T14:27:27.153Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "code": "WELCOME",
+      "description": "10% Off Any Order",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/otticanet.com",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2027-01-01T00:00:00Z",
+      "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "BACKTOCART",
+      "description": "5% Off at Otticanet",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/otticanet.com",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2027-01-01T00:00:00Z",
+      "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "GLOW15",
+      "description": "15% Off at Otticanet",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/otticanet.com",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "XMAS26OTTICANET",
+      "description": "20% Off at Otticanet",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/otticanet.com",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-18T00:00:00Z",
+      "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "BELLACIAO",
+      "description": "12% off select items",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/otticanet.com",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2024-11-14T00:00:00Z",
+      "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "LASTTOR",
+      "description": "Last Call Holiday - Take 10% off Torrid Gift Cards",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/otticanet.com",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "SALE2021",
+      "description": "Extra 10% off any Otticanet order",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/otticanet.com",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "GOLD15",
+      "description": "15% Off Select Items at Otticanet",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/otticanet.com",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "FREESHIP",
+      "description": "Free Shipping on All Orders",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/otticanet.com",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T14:27:27.153Z"
     }
   ]
 }

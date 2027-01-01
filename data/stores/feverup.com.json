@@ -347,17 +347,18 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "codes-co-uk"
       ],
       "url": "https://www.coupert.com/store/feverup.com",
       "addedAt": "2026-12-29T15:20:58.495Z",
-      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T15:20:58.495Z"
+      "listedAt": "2027-01-01T14:27:27.153Z"
     },
     {
       "code": "BEVERLYIR",
@@ -660,6 +661,50 @@
         "lastTested": null
       },
       "listedAt": "2026-12-29T15:20:58.495Z"
+    },
+    {
+      "code": "GOODLUCK25",
+      "description": "Grab 25% off select orders when you apply this Fever discount code at checkout.",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/fever",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "WGWARX",
+      "description": "Enter this Fever voucher code to save £5 off 2 or more General Admission tickets.",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/fever",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2024-03-02T02:53:54.377000Z",
+      "listedAt": "2027-01-01T14:27:27.153Z"
     }
   ]
 }

@@ -57,17 +57,20 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "caramel"
+        "caramel",
+        "coupert"
       ],
       "url": "https://www.wethrift.com/codes/pier1.com",
       "addedAt": "2026-12-22T17:31:37.342Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2027-01-01T14:27:27.153Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-31T00:00:00Z"
     },
     {
       "code": "WELCOME15",
@@ -79,17 +82,20 @@
       "source": "wethrift",
       "sources": [
         "wethrift",
-        "caramel"
+        "caramel",
+        "coupert"
       ],
       "url": "https://www.wethrift.com/codes/pier1.com",
       "addedAt": "2026-12-22T17:31:37.342Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2027-01-01T14:27:27.153Z",
+      "verified": true,
+      "lastWorkedAt": "2027-01-01T00:00:00Z"
     },
     {
       "code": "10SPECIAL",
@@ -100,17 +106,20 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "coupert"
       ],
       "url": "https://grabcaramel.com/coupons/pier1.com",
       "addedAt": "2026-12-23T13:09:26.453Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2027-01-01T14:27:27.153Z",
+      "verified": true,
+      "lastWorkedAt": "2027-01-01T00:00:00Z"
     },
     {
       "code": "TAKE5",
@@ -121,17 +130,20 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "coupert"
       ],
       "url": "https://grabcaramel.com/coupons/pier1.com",
       "addedAt": "2026-12-23T13:09:26.453Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2027-01-01T14:27:27.153Z",
+      "verified": true,
+      "lastWorkedAt": "2027-01-01T00:00:00Z"
     },
     {
       "code": "FURNITURE25",
@@ -300,6 +312,153 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "COZY30",
+      "description": "30% Off Rugs, Pillows, Throw Blankets & Poufs At Pier 1 Imports",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/pier1.com",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "1DAYNY2023",
+      "description": "Pier 1 Promo Code: Unlock Current Discounts Today",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/pier1.com",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "5UN64Y",
+      "description": "Save Up To 85% + Free Sitewide Shipping",
+      "type": "percentage",
+      "value": 85,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/pier1.com",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "S453BG",
+      "description": "Up to 80% off everything! FREE SHIPPING",
+      "type": "percentage",
+      "value": 80,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/pier1.com",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "NFL54N",
+      "description": "NFL season is here! Get up to 75% off essentials with free shipping",
+      "type": "percentage",
+      "value": 75,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/pier1.com",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "FRI198F",
+      "description": "Free Sitewide Shipping",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/pier1.com",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "L1FREE",
+      "description": "Buy 3 Get 3 Free",
+      "type": "bogo",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/pier1.com",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T14:27:27.153Z"
     }
   ]
 }

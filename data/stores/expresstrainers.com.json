@@ -278,7 +278,7 @@
     },
     {
       "code": "YEP40",
-      "description": "40% off",
+      "description": "Save 40% Sitewide",
       "type": "percentage",
       "value": 40,
       "minSpend": null,
@@ -287,18 +287,19 @@
       "sources": [
         "knoji",
         "hukd",
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://expresstrainers.knoji.com/",
       "addedAt": "2026-11-14T12:52:43.546Z",
-      "lastSeen": "2026-12-27T16:53:35.502Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2026-12-27T16:53:35.502Z",
+      "listedAt": "2027-01-01T14:27:27.153Z",
       "lastWorkedAt": "2026-11-16T02:32:38.449Z"
     },
     {
@@ -1757,6 +1758,50 @@
       "verified": true,
       "lastWorkedAt": "2026-12-28T03:09:10.455Z",
       "terms": "This code is valid for all users and applicable to Bench hoodie orders only. This code cannot be used in conjunction with any other offers."
+    },
+    {
+      "code": "AMAZE40",
+      "description": "Recieve extra 40% Off on Clearance Items when you redeem this voucher code at Express Trainers.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/express-trainers",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2022-08-10T07:52:59.967000Z",
+      "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "GRAB25",
+      "description": "Enjoy 25% Off Clearance",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/express-trainers",
+      "addedAt": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T14:27:27.153Z"
     }
   ]
 }
