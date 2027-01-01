@@ -12,17 +12,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/pjpauljones.com",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T00:50:55.407Z"
+      "listedAt": "2027-01-01T18:04:43.962Z"
     },
     {
       "code": "SUPERSAVINGS",
@@ -33,17 +34,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/pjpauljones.com",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T00:50:55.407Z"
+      "listedAt": "2027-01-01T18:04:43.962Z"
     },
     {
       "code": "ALVARO",
@@ -75,17 +77,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/pjpauljones.com",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T00:50:55.407Z"
+      "listedAt": "2027-01-01T18:04:43.962Z"
     },
     {
       "code": "FIRSTORDER53",
@@ -110,24 +113,25 @@
     },
     {
       "code": "MEHDIBEN",
-      "description": "20% off All Purchases at PJ Paul Jones",
+      "description": "Take 20% off at PJ Paul Jones with code MEHDIBEN.",
       "type": "percentage",
       "value": 20,
       "minSpend": null,
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/pjpauljones.com",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T00:50:55.407Z"
+      "listedAt": "2027-01-01T18:04:43.962Z"
     },
     {
       "code": "WELCOME15",
@@ -191,6 +195,468 @@
         "lastTested": null
       },
       "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "BUYNOW48",
+      "description": "Save 12% on your order at PJ Paul Jones with code BUYNOW48.",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "PROMO15",
+      "description": "Save 12% on your order at PJ Paul Jones with code PROMO15.",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "FIRSTPOWER",
+      "description": "Save 12% on your order at PJ Paul Jones with code FIRSTPOWER.",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "DISCOUNT12",
+      "description": "Save 12% on your order at PJ Paul Jones with code DISCOUNT12%.",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "SUMMERSALE",
+      "description": "Save 12% on your order at PJ Paul Jones with code SUMMERSALE.",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "MEN12",
+      "description": "Save 12% on your order at PJ Paul Jones with code Men12%.",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "PAUU12",
+      "description": "Save 12% on your order at PJ Paul Jones with code pauu12.",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "PROMOCODE",
+      "description": "Save 12% on your order at PJ Paul Jones with code PROMOCODE.",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "SPECIALS",
+      "description": "Save 12% on your order at PJ Paul Jones with code SPECIALS.",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "HALLOWEEN",
+      "description": "Save 12% on your order at PJ Paul Jones with code HALLOWEEN.",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "SHOPSAVE",
+      "description": "Save 12% on your order at PJ Paul Jones with code SHOPSAVE.",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "CHRISTMAS67",
+      "description": "Save 12% on your order at PJ Paul Jones with code CHRISTMAS67.",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "NEWYEAR",
+      "description": "Save 12% on your order at PJ Paul Jones with code NEWYEAR.",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "SHOPPING",
+      "description": "Save 12% on your order at PJ Paul Jones with code SHOPPING.",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "MERRYCHRISTMAS",
+      "description": "Save 12% on your order at PJ Paul Jones with code MERRYCHRISTMAS.",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "GSRDGRDFG",
+      "description": "Save 15% on your order at PJ Paul Jones with code GSRDGRDFG.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "BFCM39",
+      "description": "Save 12% on your order at PJ Paul Jones with code BFCM39.",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "CYBERMONDAY",
+      "description": "Save 12% on your order at PJ Paul Jones with code CYBERMONDAY.",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "PJPAULJONES",
+      "description": "Take 20% off at PJ Paul Jones with code PJPAULJONES.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "HDTFGHTDFCG",
+      "description": "Save 15% on your order at PJ Paul Jones with code HDTFGHTDFCG.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "OLIFREOLIVERA",
+      "description": "Save 15% on your order at PJ Paul Jones with code OLIFREOLIVERA.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "WELCONMIIII12",
+      "description": "12% off storewide",
+      "type": "percentage",
+      "value": 12,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pjpauljones.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
     }
   ]
 }

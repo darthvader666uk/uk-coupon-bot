@@ -12,38 +12,40 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/proto-col.com",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T00:50:55.407Z"
+      "listedAt": "2027-01-01T18:04:43.962Z"
     },
     {
       "code": "PROTOCOL20",
-      "description": "20% off Orders",
+      "description": "Take 20% off at Proto Col with code protocol20.",
       "type": "percentage",
       "value": 20,
       "minSpend": null,
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/proto-col.com",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2026-12-23T00:50:55.407Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-23T00:50:55.407Z"
+      "listedAt": "2027-01-01T18:04:43.962Z"
     },
     {
       "code": "FLASH40",
@@ -107,6 +109,363 @@
         "lastTested": null
       },
       "listedAt": "2026-12-23T00:50:55.407Z"
+    },
+    {
+      "code": "MICHELLEN15",
+      "description": "15% off",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/proto-col.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "ALIGNANDBLOOMPILATES",
+      "description": "10% off Beauty Collagen",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/proto-col.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "VONNYLANG",
+      "description": "10% off extra with 50% off sale",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/proto-col.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "HANBEAUTY10",
+      "description": "10% off UK's Best Collagen Supplements",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/proto-col.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "RABIHAUGCCREATOR",
+      "description": "10% off your order",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/proto-col.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "MARIAAM_UGC",
+      "description": "15% off",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/proto-col.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "KIMBERLIANNE",
+      "description": "10% off all products",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/proto-col.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "REVIEWS5",
+      "description": "£5 off Pure Collagen",
+      "type": "fixed",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/proto-col.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "THANKS30",
+      "description": "Save 30% on your order at Proto Col with code thanks30.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/proto-col.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "PRO20",
+      "description": "Take 20% off at Proto Col with code PRO20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/proto-col.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "AYURELLE",
+      "description": "Save 10% on your order at Proto Col with code AYURELLE.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/proto-col.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "KARLIES15",
+      "description": "Save 15% on your order at Proto Col with code KARLIES15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/proto-col.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "AMYWILLIAMS",
+      "description": "Save 15% on your order at Proto Col with code AMYWILLIAMS.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/proto-col.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "VOUCHERCODES10",
+      "description": "Save 10% on your order at Proto Col with code VOUCHERCODES10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/proto-col.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "LUUELLAHH10",
+      "description": "Save 10% on your order at Proto Col with code LUUELLAHH10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/proto-col.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "TASTE30",
+      "description": "Save 30% on Beauty Collagen at Proto Col with code TASTE30.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/proto-col.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "TURTLE",
+      "description": "Save 40% on select items at Proto Col with code TURTLE.",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/proto-col.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
     }
   ]
 }

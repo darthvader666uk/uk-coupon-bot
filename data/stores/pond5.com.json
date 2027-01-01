@@ -163,14 +163,14 @@
       ],
       "url": "https://grabcaramel.com/coupons/pond5.com",
       "addedAt": "2026-09-16T20:47:49.537Z",
-      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2027-01-01T14:27:27.153Z",
+      "listedAt": "2027-01-01T18:04:43.962Z",
       "lastWorkedAt": "2026-11-24T00:00:00Z"
     },
     {
@@ -206,18 +206,19 @@
       "source": "caramel",
       "sources": [
         "caramel",
-        "knoji"
+        "knoji",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/pond5.com",
       "addedAt": "2026-09-16T20:47:49.537Z",
-      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2027-01-01T14:27:27.153Z"
+      "listedAt": "2027-01-01T18:04:43.962Z"
     },
     {
       "code": "PN4DX25",
@@ -309,14 +310,14 @@
       ],
       "url": "https://pond5.knoji.com/",
       "addedAt": "2026-09-29T12:01:38.582Z",
-      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2027-01-01T14:27:27.153Z",
+      "listedAt": "2027-01-01T18:04:43.962Z",
       "lastWorkedAt": "2026-12-12T00:00:00Z"
     },
     {
@@ -474,7 +475,7 @@
       ],
       "url": "https://www.coupert.com/store/pond5.com",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -482,7 +483,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-24T00:00:00Z",
-      "listedAt": "2027-01-01T14:27:27.153Z"
+      "listedAt": "2027-01-01T18:04:43.962Z"
     },
     {
       "code": "HONEY20",
@@ -752,17 +753,18 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "wethrift"
       ],
       "url": "https://www.coupert.com/store/pond5.com",
       "addedAt": "2026-12-19T11:26:01.758Z",
-      "lastSeen": "2026-12-26T12:24:25.363Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T12:24:25.363Z"
+      "listedAt": "2027-01-01T18:04:43.962Z"
     },
     {
       "code": "DDP20",
@@ -826,6 +828,48 @@
         "lastTested": null
       },
       "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "LORENA67370",
+      "description": "20% off resources",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pond5.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "CAUSE10",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pond5.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
     }
   ]
 }

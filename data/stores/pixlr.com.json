@@ -55,17 +55,18 @@
       "source": "latestdeals",
       "sources": [
         "latestdeals",
-        "coupert"
+        "coupert",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/pixlr.com",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2027-01-01T14:27:27.153Z",
+      "listedAt": "2027-01-01T18:04:43.962Z",
       "verified": true,
       "lastWorkedAt": "2026-12-31T00:00:00Z"
     },
@@ -326,6 +327,27 @@
         "lastTested": null
       },
       "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "PIXLR24BF",
+      "description": "60% off Premium plan",
+      "type": "percentage",
+      "value": 60,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pixlr.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
     }
   ]
 }

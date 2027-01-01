@@ -210,17 +210,18 @@
       "source": "latestdeals",
       "sources": [
         "latestdeals",
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/pocketmags.com",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2027-01-01T14:27:27.153Z"
+      "listedAt": "2027-01-01T18:04:43.962Z"
     },
     {
       "code": "BASKET-36837",
@@ -378,17 +379,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/pocketmags.com",
       "addedAt": "2026-12-23T13:09:26.453Z",
-      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2027-01-01T14:27:27.153Z"
+      "listedAt": "2027-01-01T18:04:43.962Z"
     },
     {
       "code": "BASKET-89283",
@@ -578,6 +580,27 @@
         "lastTested": null
       },
       "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "LUXEFREE",
+      "description": "Get a free issue at Pocketmags with code LUXEFREE.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/pocketmags.com",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
     }
   ]
 }

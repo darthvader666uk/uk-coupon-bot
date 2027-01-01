@@ -47,24 +47,25 @@
     },
     {
       "code": "PS20GTA",
-      "description": "Take 20% Off with Planet Ice Promo Code",
+      "description": "Get 20% off public skating at planeticeuk with code PS20GTA for online bookings.",
       "type": "percentage",
       "value": 20,
       "minSpend": null,
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "wethrift"
       ],
       "url": "https://uk.coupert.com/promo-code/planet-ice",
       "addedAt": "2026-12-11T00:53:26.131Z",
-      "lastSeen": "2026-12-13T08:35:23.812Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2027-01-01T18:04:43.962Z"
     },
     {
       "code": "FREEHIRE30",
@@ -100,13 +101,13 @@
       ],
       "url": "https://www.wethrift.com/codes/planet-ice.co.uk",
       "addedAt": "2026-12-20T15:50:18.778Z",
-      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T17:31:37.342Z"
+      "listedAt": "2027-01-01T18:04:43.962Z"
     },
     {
       "code": "PSBDAY30",
@@ -121,13 +122,13 @@
       ],
       "url": "https://www.wethrift.com/codes/planet-ice.co.uk",
       "addedAt": "2026-12-20T15:50:18.778Z",
-      "lastSeen": "2026-12-22T17:31:37.342Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T17:31:37.342Z"
+      "listedAt": "2027-01-01T18:04:43.962Z"
     },
     {
       "code": "ALL30",
@@ -212,6 +213,48 @@
         "lastTested": null
       },
       "listedAt": "2027-01-01T16:42:00.902Z"
+    },
+    {
+      "code": "HOLLY10",
+      "description": "Get 10% off ice skating at Planet Ice with code HOLLY10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/planet-ice.co.uk",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
+    },
+    {
+      "code": "SANTA25",
+      "description": "Get free public ice skating admission at Planet Ice with code SANTA25, limited to the first 25 uses.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/planet-ice.co.uk",
+      "addedAt": "2027-01-01T18:04:43.962Z",
+      "lastSeen": "2027-01-01T18:04:43.962Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T18:04:43.962Z"
     }
   ]
 }
