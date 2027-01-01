@@ -12,17 +12,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "couponio"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/cloud10beauty.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-29T16:39:19.753Z",
+      "lastSeen": "2027-01-01T01:39:55.427Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T16:39:19.753Z"
+      "listedAt": "2027-01-01T01:39:55.427Z"
     },
     {
       "code": "SPOTLIGHT",
@@ -37,13 +38,13 @@
       ],
       "url": "https://www.latestdeals.co.uk/retailers/cloud10beauty.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-29T16:39:19.753Z",
+      "lastSeen": "2027-01-01T01:39:55.427Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T16:39:19.753Z"
+      "listedAt": "2027-01-01T01:39:55.427Z"
     },
     {
       "code": "PUREOLOGY",
@@ -58,13 +59,76 @@
       ],
       "url": "https://www.latestdeals.co.uk/retailers/cloud10beauty.com",
       "addedAt": "2026-12-17T01:21:07.936Z",
-      "lastSeen": "2026-12-29T16:39:19.753Z",
+      "lastSeen": "2027-01-01T01:39:55.427Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T16:39:19.753Z"
+      "listedAt": "2027-01-01T01:39:55.427Z"
+    },
+    {
+      "code": "C10BLUE",
+      "description": "Score 10% off with coupon code",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/cloud10beauty.com",
+      "addedAt": "2027-01-01T01:39:55.427Z",
+      "lastSeen": "2027-01-01T01:39:55.427Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T01:39:55.427Z"
+    },
+    {
+      "code": "C10XORLAGH",
+      "description": "Take 15% off with coupon",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/cloud10beauty.com",
+      "addedAt": "2027-01-01T01:39:55.427Z",
+      "lastSeen": "2027-01-01T01:39:55.427Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T01:39:55.427Z"
+    },
+    {
+      "code": "C10XDANIJELAP",
+      "description": "'25% off Storewide + free shipping",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "couponio",
+      "sources": [
+        "couponio"
+      ],
+      "url": "https://couponio.uk/store/cloud10beauty.com",
+      "addedAt": "2027-01-01T01:39:55.427Z",
+      "lastSeen": "2027-01-01T01:39:55.427Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T01:39:55.427Z"
     }
   ]
 }

@@ -98,29 +98,6 @@
       "verified": false
     },
     {
-      "code": "BFCM15",
-      "description": "15% off",
-      "type": "percentage",
-      "value": 15,
-      "minSpend": null,
-      "expiry": "2026-11-30T23:59:59.000Z",
-      "source": "knoji",
-      "sources": [
-        "knoji",
-        "hukd"
-      ],
-      "url": "https://travelup.knoji.com/",
-      "addedAt": "2026-11-06T13:48:54.663Z",
-      "lastSeen": "2026-12-02T00:35:44.303Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "verified": true,
-      "listedAt": null
-    },
-    {
       "code": "SAVOO20",
       "description": "Exclusive Extra £20 off Hotel Bookings over £400 at Travel Up",
       "type": "fixed",
@@ -210,27 +187,6 @@
       },
       "listedAt": null,
       "verified": false
-    },
-    {
-      "code": "BFCM50",
-      "description": "Save up to £50 on bookings over £1,000",
-      "type": "fixed",
-      "value": 50,
-      "minSpend": 1,
-      "expiry": "2026-11-30T23:59:59.000Z",
-      "source": "hukd",
-      "sources": [
-        "hukd"
-      ],
-      "url": "https://www.hotukdeals.com/vouchers/travelup.co.uk",
-      "addedAt": "2026-11-25T16:23:21.938Z",
-      "lastSeen": "2026-12-02T00:35:44.303Z",
-      "testResults": {
-        "total": 0,
-        "worked": 0,
-        "lastTested": null
-      },
-      "listedAt": null
     },
     {
       "code": "CANADA15",

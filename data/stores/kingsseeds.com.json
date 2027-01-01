@@ -22,7 +22,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-15T04:21:29.986Z"
+      "listedAt": null
     },
     {
       "code": "KINGS60",
@@ -43,7 +43,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-15T04:21:29.986Z"
+      "listedAt": null
     },
     {
       "code": "30BLFR",
@@ -128,7 +128,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-15T04:21:29.986Z"
+      "listedAt": null
     },
     {
       "code": "BOXING20",
@@ -139,17 +139,165 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "coupert"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/kingsseeds.com",
       "addedAt": "2026-12-30T16:07:37.517Z",
-      "lastSeen": "2026-12-30T16:07:37.517Z",
+      "lastSeen": "2027-01-01T01:39:55.427Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-30T16:07:37.517Z"
+      "listedAt": "2027-01-01T01:39:55.427Z"
+    },
+    {
+      "code": "UPC20",
+      "description": "Use this voucher code to save 20% at Kings Seeds",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kingsseeds-com",
+      "addedAt": "2027-01-01T01:39:55.427Z",
+      "lastSeen": "2027-01-01T01:39:55.427Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T01:39:55.427Z"
+    },
+    {
+      "code": "NAWEEK",
+      "description": "Kings Seeds Savings: Activate Promo Code",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kingsseeds-com",
+      "addedAt": "2027-01-01T01:39:55.427Z",
+      "lastSeen": "2027-01-01T01:39:55.427Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T01:39:55.427Z"
+    },
+    {
+      "code": "KINGS25",
+      "description": "Apply Discount Code: Save 25% at Kings Seeds",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kingsseeds-com",
+      "addedAt": "2027-01-01T01:39:55.427Z",
+      "lastSeen": "2027-01-01T01:39:55.427Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T01:39:55.427Z"
+    },
+    {
+      "code": "FLOWERHERB40",
+      "description": "Unlock 40% Off with Your Kings Seeds Discount Code",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kingsseeds-com",
+      "addedAt": "2027-01-01T01:39:55.427Z",
+      "lastSeen": "2027-01-01T01:39:55.427Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T01:39:55.427Z"
+    },
+    {
+      "code": "KINGS20",
+      "description": "Exclusive 20% Savings Using Kings Seeds Discount Code",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kingsseeds-com",
+      "addedAt": "2027-01-01T01:39:55.427Z",
+      "lastSeen": "2027-01-01T01:39:55.427Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T01:39:55.427Z"
+    },
+    {
+      "code": "OFFER10",
+      "description": "Save £10 with this Exclusive Kings Seeds Discount Code",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kingsseeds-com",
+      "addedAt": "2027-01-01T01:39:55.427Z",
+      "lastSeen": "2027-01-01T01:39:55.427Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T01:39:55.427Z"
+    },
+    {
+      "code": "FREESHIP",
+      "description": "Free Delivery Available at Kings Seeds",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kingsseeds-com",
+      "addedAt": "2027-01-01T01:39:55.427Z",
+      "lastSeen": "2027-01-01T01:39:55.427Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T01:39:55.427Z"
     }
   ]
 }

@@ -67,6 +67,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-19T15:31:56.884Z"
+    },
+    {
+      "code": "WELCOME10",
+      "description": "Save 10% off Purchase",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/childrensalon.com",
+      "addedAt": "2027-01-01T01:39:55.427Z",
+      "lastSeen": "2027-01-01T01:39:55.427Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T01:39:55.427Z"
     }
   ]
 }

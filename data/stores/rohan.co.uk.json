@@ -300,19 +300,20 @@
     },
     {
       "code": "CLR3B79L",
-      "description": "Get £3.25 off your orders with this Rohan voucher code",
+      "description": "£3.25 off Orders Over £40 at Rohan",
       "terms": "Save £3.25, valid for all users and applicable to all items. This code cannot be used in conjunction with other offers.",
       "type": "fixed",
       "value": 3.25,
-      "minSpend": null,
+      "minSpend": 40,
       "expiry": "2027-01-05T23:59:59.000Z",
       "source": "hukd",
       "sources": [
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://www.hotukdeals.com/vouchers/rohan.co.uk",
       "addedAt": "2026-12-31T13:57:32.379Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2027-01-01T01:39:55.427Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -320,7 +321,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-31T03:31:30.901Z",
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2027-01-01T01:39:55.427Z"
     }
   ]
 }

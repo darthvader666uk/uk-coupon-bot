@@ -688,17 +688,18 @@
       "source": "latestdeals",
       "sources": [
         "latestdeals",
-        "hukd"
+        "hukd",
+        "vouchercodes"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/rodial.com",
       "addedAt": "2026-12-23T00:50:55.407Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2027-01-01T01:39:55.427Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2027-01-01T01:39:55.427Z"
     },
     {
       "code": "LORI15",
@@ -846,6 +847,27 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "COUNTDOWN",
+      "description": "27% off and Declining on Full Price Order at Rodial",
+      "type": "percentage",
+      "value": 27,
+      "minSpend": null,
+      "expiry": "2027-01-02T05:59:00.000Z",
+      "source": "vouchercodes",
+      "sources": [
+        "vouchercodes"
+      ],
+      "url": "https://www.vouchercodes.co.uk/rodial.co.uk",
+      "addedAt": "2027-01-01T01:39:55.427Z",
+      "lastSeen": "2027-01-01T01:39:55.427Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T01:39:55.427Z"
     }
   ]
 }

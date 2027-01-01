@@ -5,7 +5,7 @@
   "codes": [
     {
       "code": "DISNEYFULL",
-      "description": "Save on your order with KX Tickets Discount Code",
+      "description": "Discount on selected tickets",
       "type": "unknown",
       "value": null,
       "minSpend": null,
@@ -16,13 +16,13 @@
       ],
       "url": "https://uk.coupert.com/promo-code/kx-tickets",
       "addedAt": "2026-10-07T15:02:54.550Z",
-      "lastSeen": "2026-12-26T00:26:18.236Z",
+      "lastSeen": "2027-01-01T01:39:55.427Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T00:26:18.236Z"
+      "listedAt": "2027-01-01T01:39:55.427Z"
     },
     {
       "code": "CHAKAFINAL20",
@@ -44,7 +44,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T00:26:18.236Z"
+      "listedAt": "2026-11-27T19:31:51.605Z"
     },
     {
       "code": "CHAKAFEST20",
@@ -66,7 +66,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T00:26:18.236Z"
+      "listedAt": "2026-11-27T19:31:51.605Z"
     },
     {
       "code": "STAGECOACH10",
@@ -151,6 +151,27 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "CABIN20",
+      "description": "Discount on selected tickets",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/kx-tickets",
+      "addedAt": "2027-01-01T01:39:55.427Z",
+      "lastSeen": "2027-01-01T01:39:55.427Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T01:39:55.427Z"
     }
   ]
 }
