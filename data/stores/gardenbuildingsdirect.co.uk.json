@@ -78,17 +78,18 @@
       "source": "savoo",
       "sources": [
         "savoo",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.savoo.co.uk/brands/garden-buildings-direct-discount-codes",
       "addedAt": "2026-10-20T10:57:42.385Z",
-      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2027-01-01T16:42:00.902Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T15:20:58.495Z"
+      "listedAt": "2027-01-01T16:42:00.902Z"
     },
     {
       "code": "END45",
@@ -101,17 +102,18 @@
       "sources": [
         "wethrift",
         "savoo",
-        "codes-co-uk"
+        "codes-co-uk",
+        "latestdeals"
       ],
       "url": "https://www.wethrift.com/codes/gardenbuildingsdirect.co.uk",
       "addedAt": "2026-11-12T18:07:21.916Z",
-      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2027-01-01T16:42:00.902Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-29T15:20:58.495Z"
+      "listedAt": "2027-01-01T16:42:00.902Z"
     },
     {
       "code": "END4",
@@ -464,11 +466,12 @@
       "sources": [
         "hukd",
         "savoo",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/gardenbuildingsdirect.co.uk",
       "addedAt": "2026-11-29T14:59:08.832Z",
-      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2027-01-01T16:42:00.902Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -476,7 +479,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-28T01:35:11.863Z",
-      "listedAt": "2026-12-29T15:20:58.495Z"
+      "listedAt": "2027-01-01T16:42:00.902Z"
     },
     {
       "code": "DEC40",
@@ -491,11 +494,12 @@
         "wethrift",
         "caramel",
         "codes-co-uk",
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/gardenbuildingsdirect.co.uk",
       "addedAt": "2026-12-03T05:49:52.303Z",
-      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2027-01-01T16:42:00.902Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -503,7 +507,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-01T04:25:18.519Z",
-      "listedAt": "2026-12-29T15:20:58.495Z"
+      "listedAt": "2027-01-01T16:42:00.902Z"
     },
     {
       "code": "HOLIDAY40",
@@ -581,17 +585,18 @@
       "source": "caramel",
       "sources": [
         "caramel",
-        "codes-co-uk"
+        "codes-co-uk",
+        "latestdeals"
       ],
       "url": "https://grabcaramel.com/coupons/gardenbuildingsdirect.co.uk",
       "addedAt": "2026-12-29T15:20:58.495Z",
-      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-01T16:42:00.902Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2027-01-01T14:27:27.153Z"
+      "listedAt": "2027-01-01T16:42:00.902Z"
     },
     {
       "code": "NY30",
@@ -613,6 +618,111 @@
         "lastTested": null
       },
       "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "BONFIRE30",
+      "description": "EXTRA 30% off Sitewide",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gardenbuildingsdirect.co.uk",
+      "addedAt": "2027-01-01T16:42:00.902Z",
+      "lastSeen": "2027-01-01T16:42:00.902Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T16:42:00.902Z"
+    },
+    {
+      "code": "SEASON15",
+      "description": "Extra 15% off Orders at Garden Buildings Direct",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gardenbuildingsdirect.co.uk",
+      "addedAt": "2027-01-01T16:42:00.902Z",
+      "lastSeen": "2027-01-01T16:42:00.902Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T16:42:00.902Z"
+    },
+    {
+      "code": "BONFIRE30BONFIRE",
+      "description": "30% off Orders at Garden Buildings Direct",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gardenbuildingsdirect.co.uk",
+      "addedAt": "2027-01-01T16:42:00.902Z",
+      "lastSeen": "2027-01-01T16:42:00.902Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T16:42:00.902Z"
+    },
+    {
+      "code": "STORE15",
+      "description": "Extra 15% off Plastic and Metal Sheds Sale at Garden Buildings Direct",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gardenbuildingsdirect.co.uk",
+      "addedAt": "2027-01-01T16:42:00.902Z",
+      "lastSeen": "2027-01-01T16:42:00.902Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T16:42:00.902Z"
+    },
+    {
+      "code": "AUTUMN10",
+      "description": "10% off All Orders, plus Free Shipping at Garden Buildings Direct",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gardenbuildingsdirect.co.uk",
+      "addedAt": "2027-01-01T16:42:00.902Z",
+      "lastSeen": "2027-01-01T16:42:00.902Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-01T16:42:00.902Z"
     }
   ]
 }
