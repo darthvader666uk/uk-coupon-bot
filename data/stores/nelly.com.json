@@ -56,17 +56,585 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/nelly.com",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "FRIDA20",
+      "description": "Take 20% off NELLY's own brand at NELLY.COM with code FRIDA20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "LANA20",
+      "description": "Get 20% off Nelly's own brand with code LANA20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "ELLA20",
+      "description": "Get 20% off Nelly's own brand at Nelly with code ELLA20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "20JANA",
+      "description": "Take 20% off NELLY's own brand at nellycom with code 20JANA.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "20LARA",
+      "description": "20% off select styles by Nelly",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "15MARIA",
+      "description": "Get 15% off at nellycom with code 15MARIA.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "15LISA",
+      "description": "Get 15% off Nelly's own brand with code 15LISA.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "MIA20",
+      "description": "20% off",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "AGNES20",
+      "description": "Get 20% off Nelly's own brand with code AGNES20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "FILIPPA15",
+      "description": "Save 15% off NELLY's own brand at nellycom with code FILIPPA15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "15JULIE",
+      "description": "Save 15% off Nelly's own brand with code 15JULIE.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "ALICIA20",
+      "description": "Take 20% off Nelly's own brand at NELLY.COM with code ALICIA20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "LINA20",
+      "description": "Take 20% off NELLY's own brand at NELLY.COM with code LINA20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "EIJA10",
+      "description": "Get 10% extra off Black Friday offers at NELLY.COM with code EIJA10.",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "IBA06",
+      "description": "Apply code IBA06 to save 5% at NELLY.",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "20NATALIE",
+      "description": "Take 20% off NELLY's own brand with code 20NATALIE.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "20ALBERTE",
+      "description": "Take 20% off NELLY's own brand with code 20ALBERTE.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "BIANCA20",
+      "description": "Take 20% off Nelly's own brand at NELLY with code BIANCA20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "LUNA20",
+      "description": "Get 20% off at nellycom with code LUNA20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "20JENNI",
+      "description": "Apply code 20JENNI to get 20% off NELLY's own brand at Nelly.com.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "NELLYINF",
+      "description": "Get 30% off at NELLY with code NELLYINF.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "ISA20",
+      "description": "Apply code ISA20 to save 20% at NELLY.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "20MATHILDE",
+      "description": "Take 20% off Nelly's own brand at NELLY with code 20MATHILDE.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "20MARIGONA",
+      "description": "Take 20% off Nelly's own brand at NELLY with code 20MARIGONA.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "20EMMA",
+      "description": "Take 20% off Nelly's own brand at nellycom with code 20EMMA.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "FILIPPA20",
+      "description": "Get 20% off NELLYs own brand at nellycom with code FILIPPA20.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "20LUCY",
+      "description": "Take 20% off your NELLY favorites with code 20LUCY.",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nelly.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
     }
   ]
 }

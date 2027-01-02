@@ -54,17 +54,18 @@
       "expiry": "2027-01-06T23:59:59.000Z",
       "source": "vouchercodes",
       "sources": [
-        "vouchercodes"
+        "vouchercodes",
+        "wethrift"
       ],
       "url": "https://www.vouchercodes.co.uk/onluxy.com",
       "addedAt": "2026-12-26T23:52:49.582Z",
-      "lastSeen": "2027-01-01T16:42:00.902Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2027-01-01T16:42:00.902Z"
+      "listedAt": "2027-01-02T16:54:57.952Z"
     },
     {
       "code": "LUCKY30",
@@ -75,17 +76,81 @@
       "expiry": null,
       "source": "vouchercodes",
       "sources": [
-        "vouchercodes"
+        "vouchercodes",
+        "wethrift"
       ],
       "url": "https://www.vouchercodes.co.uk/onluxy.com",
       "addedAt": "2026-12-26T23:52:49.582Z",
-      "lastSeen": "2027-01-01T16:42:00.902Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2027-01-01T16:42:00.902Z"
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "WETHRIFT",
+      "description": "40% off",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/onluxy.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "CRS40",
+      "description": "40% off",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/onluxy.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "CYBER40",
+      "description": "40% off Luxy Black Membership",
+      "type": "percentage",
+      "value": 40,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/onluxy.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
     }
   ]
 }

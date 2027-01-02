@@ -194,6 +194,27 @@
         "lastTested": null
       },
       "listedAt": "2027-01-02T13:05:40.424Z"
+    },
+    {
+      "code": "GARYEXS330",
+      "description": "10% off select items",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/newegg.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
     }
   ]
 }

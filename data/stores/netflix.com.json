@@ -54,17 +54,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/netflix.com",
       "addedAt": "2026-12-22T13:25:03.836Z",
-      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2027-01-02T13:05:40.424Z"
+      "listedAt": "2027-01-02T16:54:57.952Z"
     },
     {
       "code": "NETFLIXINTERNAL",
@@ -285,17 +286,18 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/netflix.com",
       "addedAt": "2026-12-22T13:25:03.836Z",
-      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2027-01-02T13:05:40.424Z"
+      "listedAt": "2027-01-02T16:54:57.952Z"
     },
     {
       "code": "AC10",
@@ -341,24 +343,25 @@
     },
     {
       "code": "CYBERWEEK30",
-      "description": "30% off at netflix.com",
+      "description": "30% off storewide",
       "type": "percentage",
       "value": 30,
       "minSpend": null,
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/netflix.com",
       "addedAt": "2026-12-22T13:25:03.836Z",
-      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2027-01-02T13:05:40.424Z"
+      "listedAt": "2027-01-02T16:54:57.952Z"
     },
     {
       "code": "WELCOME15",
@@ -425,24 +428,25 @@
     },
     {
       "code": "STUDENT",
-      "description": "10% off at netflix.com",
+      "description": "10% off storewide",
       "type": "percentage",
       "value": 10,
       "minSpend": null,
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "wethrift"
       ],
       "url": "https://grabcaramel.com/coupons/netflix.com",
       "addedAt": "2026-12-22T13:25:03.836Z",
-      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2027-01-02T13:05:40.424Z"
+      "listedAt": "2027-01-02T16:54:57.952Z"
     },
     {
       "code": "WNBA39",
@@ -632,6 +636,258 @@
         "lastTested": null
       },
       "listedAt": "2027-01-02T13:05:40.424Z"
+    },
+    {
+      "code": "LAYDOWN",
+      "description": "20% off",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/netflix.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "FULLSWING",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/netflix.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "COBRAKAI5",
+      "description": "10% off promo in the taproom or online",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/netflix.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "HB20",
+      "description": "20% off",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/netflix.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "WAKEUPCHRISSY",
+      "description": "5% off",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/netflix.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "WITCHER25",
+      "description": "25% off",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/netflix.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "AVERAGESOCIALITETHEMOTHER",
+      "description": "free tickets",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/netflix.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "AVATAR",
+      "description": "25% off select items",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/netflix.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "NETFLIX",
+      "description": "15% off",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/netflix.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "VALERIESANDERS10",
+      "description": "10% off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/netflix.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "BACK2SCHOOL",
+      "description": "20% off sitewide",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/netflix.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "NETFLIX20",
+      "description": "20% off",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/netflix.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
     }
   ]
 }

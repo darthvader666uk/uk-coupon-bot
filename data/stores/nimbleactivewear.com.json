@@ -516,17 +516,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/nimbleactivewear.com",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2027-01-02T16:54:57.952Z"
     },
     {
       "code": "LISAD15",
@@ -537,17 +538,18 @@
       "expiry": null,
       "source": "latestdeals",
       "sources": [
-        "latestdeals"
+        "latestdeals",
+        "wethrift"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/nimbleactivewear.com",
       "addedAt": "2026-12-22T02:41:48.056Z",
-      "lastSeen": "2026-12-22T02:41:48.056Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-22T02:41:48.056Z"
+      "listedAt": "2027-01-02T16:54:57.952Z"
     },
     {
       "code": "HANNAH15",
@@ -632,6 +634,111 @@
         "lastTested": null
       },
       "listedAt": "2026-12-22T02:41:48.056Z"
+    },
+    {
+      "code": "SARAHB15",
+      "description": "Save on your order at Nimble Activewear with code SARAHB15.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nimbleactivewear.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "EMKELLY15",
+      "description": "Save on your order at Nimble Activewear with code EMKELLY15.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nimbleactivewear.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "JASMINA15",
+      "description": "Use code JASMINA15 to save on your order at Nimble Activewear.",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nimbleactivewear.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "LUCYS15",
+      "description": "Take 15% off at nimbleactivewear with code LUCYS15.",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nimbleactivewear.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
+    },
+    {
+      "code": "NICOLE10",
+      "description": "Get up to 30% off your order at Nimble Activewear with code NICOLE10.",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "wethrift",
+      "sources": [
+        "wethrift"
+      ],
+      "url": "https://www.wethrift.com/codes/nimbleactivewear.com",
+      "addedAt": "2027-01-02T16:54:57.952Z",
+      "lastSeen": "2027-01-02T16:54:57.952Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T16:54:57.952Z"
     }
   ]
 }
