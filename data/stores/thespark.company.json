@@ -97,17 +97,20 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "coupert"
       ],
       "url": "https://www.wethrift.com/codes/thespark.company",
       "addedAt": "2026-12-26T16:14:55.173Z",
-      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T16:14:55.173Z"
+      "listedAt": "2027-01-02T13:05:40.424Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-30T00:00:00Z"
     },
     {
       "code": "DLEX2",
@@ -118,17 +121,20 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "coupert"
       ],
       "url": "https://www.wethrift.com/codes/thespark.company",
       "addedAt": "2026-12-26T16:14:55.173Z",
-      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T16:14:55.173Z"
+      "listedAt": "2027-01-02T13:05:40.424Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-30T00:00:00Z"
     },
     {
       "code": "SPARKLE15",
@@ -265,17 +271,20 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "coupert"
       ],
       "url": "https://www.wethrift.com/codes/thespark.company",
       "addedAt": "2026-12-26T16:14:55.173Z",
-      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T16:14:55.173Z"
+      "listedAt": "2027-01-02T13:05:40.424Z",
+      "verified": true,
+      "lastWorkedAt": "2027-01-02T00:00:00Z"
     },
     {
       "code": "JULIETTE10",
@@ -370,17 +379,20 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "coupert"
       ],
       "url": "https://www.wethrift.com/codes/thespark.company",
       "addedAt": "2026-12-26T16:14:55.173Z",
-      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T16:14:55.173Z"
+      "listedAt": "2027-01-02T13:05:40.424Z",
+      "verified": true,
+      "lastWorkedAt": "2027-01-02T00:00:00Z"
     },
     {
       "code": "PICK3",
@@ -391,17 +403,18 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "coupert"
       ],
       "url": "https://www.wethrift.com/codes/thespark.company",
       "addedAt": "2026-12-26T16:14:55.173Z",
-      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T16:14:55.173Z"
+      "listedAt": "2027-01-02T13:05:40.424Z"
     },
     {
       "code": "THRIFT5",
@@ -454,17 +467,175 @@
       "expiry": null,
       "source": "wethrift",
       "sources": [
-        "wethrift"
+        "wethrift",
+        "coupert"
       ],
       "url": "https://www.wethrift.com/codes/thespark.company",
       "addedAt": "2026-12-26T16:14:55.173Z",
-      "lastSeen": "2026-12-26T16:14:55.173Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-26T16:14:55.173Z"
+      "listedAt": "2027-01-02T13:05:40.424Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "code": "FROSTY",
+      "description": "15% Off Everything in Winter Sale",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/thespark.company",
+      "addedAt": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-30T00:00:00Z",
+      "listedAt": "2027-01-02T13:05:40.424Z"
+    },
+    {
+      "code": "XGPR1",
+      "description": "10% Off Storewide at The Spark Company",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/thespark.company",
+      "addedAt": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2027-01-02T00:00:00Z",
+      "listedAt": "2027-01-02T13:05:40.424Z"
+    },
+    {
+      "code": "LUCKY10",
+      "description": "The Spark Company 10% Off Without a Minimum",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/thespark.company",
+      "addedAt": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-29T00:00:00Z",
+      "listedAt": "2027-01-02T13:05:40.424Z"
+    },
+    {
+      "code": "MF295",
+      "description": "10% Off Storewide at The Spark Company",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/thespark.company",
+      "addedAt": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T13:05:40.424Z"
+    },
+    {
+      "code": "TREAT10",
+      "description": "Benefit from 10% off today",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/thespark.company",
+      "addedAt": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-30T00:00:00Z",
+      "listedAt": "2027-01-02T13:05:40.424Z"
+    },
+    {
+      "code": "YIELD5",
+      "description": "Special Offer: thespark.company Products Up To 5% Off",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/thespark.company",
+      "addedAt": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T13:05:40.424Z"
+    },
+    {
+      "code": "SP822",
+      "description": "Promo Code: Enjoy Free Shipping Next Purchase Checkout",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://www.coupert.com/store/thespark.company",
+      "addedAt": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T13:05:40.424Z"
     }
   ]
 }

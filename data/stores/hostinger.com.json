@@ -226,26 +226,27 @@
     },
     {
       "code": "DEMAND10",
-      "description": "10% off",
+      "description": "Save 10% on Plans",
       "type": "percentage",
       "value": 10,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-12-31T23:59:59.000Z",
       "source": "knoji",
       "sources": [
         "knoji",
-        "coupert"
+        "coupert",
+        "codes-co-uk"
       ],
       "url": "https://hostinger.knoji.com/",
       "addedAt": "2026-11-09T14:41:34.419Z",
-      "lastSeen": "2026-12-04T06:44:57.759Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": null,
+      "listedAt": "2027-01-02T13:05:40.424Z",
       "lastWorkedAt": "2026-10-15T00:00:00Z"
     },
     {
@@ -389,17 +390,18 @@
         "hukd",
         "couponio",
         "latestdeals",
-        "coupert"
+        "coupert",
+        "codes-co-uk"
       ],
       "url": "https://www.hotukdeals.com/vouchers/hostinger.co.uk",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2027-01-02T01:40:28.390Z",
+      "listedAt": "2027-01-02T13:05:40.424Z",
       "verified": true,
       "lastWorkedAt": "2026-12-26T00:00:00Z"
     },
@@ -442,13 +444,13 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/hostinger.co.uk",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2027-01-02T01:40:28.390Z",
+      "listedAt": "2027-01-02T13:05:40.424Z",
       "verified": true,
       "lastWorkedAt": "2026-12-04T17:20:41.183Z",
       "terms": "Enjoy 10% off hosting plans with no discount cap, available to all users with no minimum spend required. This code can be used in conjunction with other offers. The code REWIRS offers the same"
@@ -469,13 +471,13 @@
       ],
       "url": "https://www.hotukdeals.com/vouchers/hostinger.co.uk",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2027-01-02T01:40:28.390Z",
+      "listedAt": "2027-01-02T13:05:40.424Z",
       "verified": true,
       "lastWorkedAt": "2026-11-29T00:00:00Z"
     },
@@ -618,11 +620,12 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "codes-co-uk"
       ],
       "url": "https://www.coupert.com/store/hostinger.com",
       "addedAt": "2026-11-30T17:43:12.233Z",
-      "lastSeen": "2026-12-18T12:04:15.403Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -630,7 +633,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-18T00:00:00Z",
-      "listedAt": null
+      "listedAt": "2027-01-02T13:05:40.424Z"
     },
     {
       "code": "CIARANDOYLE",
@@ -687,11 +690,12 @@
       "expiry": null,
       "source": "coupert",
       "sources": [
-        "coupert"
+        "coupert",
+        "codes-co-uk"
       ],
       "url": "https://www.coupert.com/store/hostinger.com",
       "addedAt": "2026-12-04T06:44:57.759Z",
-      "lastSeen": "2026-12-26T13:21:35.007Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -699,7 +703,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-20T00:00:00Z",
-      "listedAt": "2026-12-26T13:21:35.007Z"
+      "listedAt": "2027-01-02T13:05:40.424Z"
     },
     {
       "code": "HOSTADVICEVPS",
@@ -734,11 +738,12 @@
       "source": "coupert",
       "sources": [
         "coupert",
-        "latestdeals"
+        "latestdeals",
+        "codes-co-uk"
       ],
       "url": "https://www.coupert.com/store/hostinger.com",
       "addedAt": "2026-12-04T06:44:57.759Z",
-      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -746,7 +751,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-03T00:00:00Z",
-      "listedAt": "2027-01-02T01:40:28.390Z"
+      "listedAt": "2027-01-02T13:05:40.424Z"
     },
     {
       "code": "DISCOUNT7",
@@ -861,24 +866,25 @@
     },
     {
       "code": "BNBOT7",
-      "description": "Enjoy a 7% Discount with Our Hostinger Voucher Code for Your Order!",
+      "description": "Save 7% on Plans",
       "type": "unknown",
       "value": null,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-12-31T23:59:59.000Z",
       "source": "couponio",
       "sources": [
-        "couponio"
+        "couponio",
+        "codes-co-uk"
       ],
       "url": "https://couponio.uk/store/hostinger.com",
       "addedAt": "2026-12-17T15:25:18.729Z",
-      "lastSeen": "2026-12-30T16:07:37.517Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-30T16:07:37.517Z"
+      "listedAt": "2027-01-02T13:05:40.424Z"
     },
     {
       "code": "ADD20OFF",
@@ -1238,17 +1244,20 @@
       "expiry": null,
       "source": "caramel",
       "sources": [
-        "caramel"
+        "caramel",
+        "codes-co-uk"
       ],
       "url": "https://grabcaramel.com/coupons/hostinger.com",
       "addedAt": "2026-12-19T11:26:01.758Z",
-      "lastSeen": "2026-12-25T13:01:28.156Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2027-01-02T13:05:40.424Z",
+      "verified": true,
+      "lastWorkedAt": "2024-11-05T03:24:25.277000Z"
     },
     {
       "code": "REWIRS",
@@ -1508,6 +1517,211 @@
         "lastTested": null
       },
       "listedAt": "2026-12-26T13:21:35.007Z"
+    },
+    {
+      "code": "HSAVINGS10",
+      "description": "Save 10% Sitewide",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": "2027-12-31T23:59:59.000Z",
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/hostinger",
+      "addedAt": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T13:05:40.424Z"
+    },
+    {
+      "code": "BIRDS15",
+      "description": "Recieve up to 82% Off when you redeem this discount code at Hostinger.",
+      "type": "percentage",
+      "value": 82,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/hostinger",
+      "addedAt": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2022-10-26T08:18:33.427000Z",
+      "listedAt": "2027-01-02T13:05:40.424Z"
+    },
+    {
+      "code": "CNET8",
+      "description": "Up to 82% Off",
+      "type": "percentage",
+      "value": 82,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/hostinger",
+      "addedAt": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2022-10-26T08:20:51.077000Z",
+      "listedAt": "2027-01-02T13:05:40.424Z"
+    },
+    {
+      "code": "STUDENT15",
+      "description": "Up to 82% Off",
+      "type": "percentage",
+      "value": 82,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/hostinger",
+      "addedAt": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2022-10-26T08:22:06.560000Z",
+      "listedAt": "2027-01-02T13:05:40.424Z"
+    },
+    {
+      "code": "DARKNET",
+      "description": "Up to 81% Off",
+      "type": "percentage",
+      "value": 81,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/hostinger",
+      "addedAt": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2022-10-26T08:25:34.103000Z",
+      "listedAt": "2027-01-02T13:05:40.424Z"
+    },
+    {
+      "code": "DOMESPOSITO",
+      "description": "Up to 81% Off",
+      "type": "percentage",
+      "value": 81,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/hostinger",
+      "addedAt": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2022-10-26T08:27:43.030000Z",
+      "listedAt": "2027-01-02T13:05:40.424Z"
+    },
+    {
+      "code": "VC7OFF",
+      "description": "Recieve up to 81% Off when you redeem this discount code at Hostinger.",
+      "type": "percentage",
+      "value": 81,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/hostinger",
+      "addedAt": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2022-10-26T08:26:48.633000Z",
+      "listedAt": "2027-01-02T13:05:40.424Z"
+    },
+    {
+      "code": "LATEST111",
+      "description": "Recieve up to 81% Off when you redeem this discount code at Hostinger.",
+      "type": "percentage",
+      "value": 81,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/hostinger",
+      "addedAt": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2022-10-26T08:24:42.957000Z",
+      "listedAt": "2027-01-02T13:05:40.424Z"
+    },
+    {
+      "code": "CFOLLOW10",
+      "description": "10% Off",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/hostinger",
+      "addedAt": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2024-11-05T03:25:32.920000Z",
+      "listedAt": "2027-01-02T13:05:40.424Z"
     }
   ]
 }

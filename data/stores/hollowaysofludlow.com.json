@@ -137,21 +137,22 @@
       "type": "unknown",
       "value": null,
       "minSpend": null,
-      "expiry": null,
+      "expiry": "2027-12-31T23:59:59.000Z",
       "source": "latestdeals",
       "sources": [
         "latestdeals",
-        "wethrift"
+        "wethrift",
+        "codes-co-uk"
       ],
       "url": "https://www.latestdeals.co.uk/retailers/hollowaysofludlow.com",
       "addedAt": "2026-12-19T14:20:20.578Z",
-      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2027-01-02T01:40:28.390Z"
+      "listedAt": "2027-01-02T13:05:40.424Z"
     },
     {
       "code": "FREEGIFT",

@@ -712,11 +712,12 @@
       "sources": [
         "caramel",
         "hukd",
-        "wethrift"
+        "wethrift",
+        "savoo"
       ],
       "url": "https://grabcaramel.com/coupons/yankeecandle.co.uk",
       "addedAt": "2026-12-11T22:46:29.478Z",
-      "lastSeen": "2026-12-29T15:20:58.495Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -724,7 +725,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-11T03:30:42.156Z",
-      "listedAt": "2026-12-15T07:21:33.159Z"
+      "listedAt": "2027-01-02T13:05:40.424Z"
     },
     {
       "code": "CHRISTMAS",
@@ -793,6 +794,27 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "CHRISTMAS25",
+      "description": "Signature Candles for £25 at Yankee Candle",
+      "type": "fixed",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "savoo",
+      "sources": [
+        "savoo"
+      ],
+      "url": "https://www.savoo.co.uk/brands/yankee-candle-discount-codes",
+      "addedAt": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T13:05:40.424Z"
     }
   ]
 }

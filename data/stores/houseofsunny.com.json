@@ -254,6 +254,27 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "HOS-20047",
+      "description": "Receive 10% Sitewide Discount",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "codes-co-uk",
+      "sources": [
+        "codes-co-uk"
+      ],
+      "url": "https://www.codes.co.uk/house-of-sunny",
+      "addedAt": "2027-01-02T13:05:40.424Z",
+      "lastSeen": "2027-01-02T13:05:40.424Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T13:05:40.424Z"
     }
   ]
 }
