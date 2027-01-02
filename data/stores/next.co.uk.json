@@ -44,7 +44,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2027-01-02T01:40:28.390Z"
+      "listedAt": "2026-12-28T15:17:09.279Z"
     },
     {
       "code": "E91-705",
@@ -65,7 +65,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2027-01-02T01:40:28.390Z"
+      "listedAt": "2026-12-28T15:17:09.279Z"
     },
     {
       "code": "30STARNEXT",
@@ -357,6 +357,48 @@
       "verified": true,
       "lastWorkedAt": "2026-12-27T00:00:00Z",
       "listedAt": "2026-12-28T15:17:09.279Z"
+    },
+    {
+      "code": "BEAUTY20",
+      "description": "Save big with a 20% discount",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/next",
+      "addedAt": "2027-01-02T15:28:00.032Z",
+      "lastSeen": "2027-01-02T15:28:00.032Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T15:28:00.032Z"
+    },
+    {
+      "code": "ALLYSSA",
+      "description": "Save More Today, Get 50% Off Your Entire Order Instantly",
+      "type": "percentage",
+      "value": 50,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/next",
+      "addedAt": "2027-01-02T15:28:00.032Z",
+      "lastSeen": "2027-01-02T15:28:00.032Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T15:28:00.032Z"
     }
   ]
 }
