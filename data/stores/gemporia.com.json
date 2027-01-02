@@ -33,17 +33,375 @@
       "expiry": "2026-12-31T23:59:59.000Z",
       "source": "codes-co-uk",
       "sources": [
-        "codes-co-uk"
+        "codes-co-uk",
+        "latestdeals"
       ],
       "url": "https://www.codes.co.uk/gemporia",
       "addedAt": "2026-12-16T16:43:01.501Z",
-      "lastSeen": "2026-12-16T16:43:01.501Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "FLASH25",
+      "description": "25% off Orders",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gemporia.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "TREAT25",
+      "description": "Save 25% across the Site",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gemporia.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "GM20",
+      "description": "20% off Sitewide",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gemporia.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "NAUGHTY",
+      "description": "Mystery Discount at the Checkout",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gemporia.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "CM25",
+      "description": "Save 25% across the Site",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gemporia.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "BFSUN20",
+      "description": "Save 20% off",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gemporia.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "BFSAT25",
+      "description": "Save 25% across the Site",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gemporia.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "GEM20",
+      "description": "Black Friday offer:Save 20% Off",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gemporia.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "FREEDEL",
+      "description": "Free Delivery on Orders",
+      "type": "free_shipping",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gemporia.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "FIREWORKS",
+      "description": "20% off Sitewide",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gemporia.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "SURPRISE",
+      "description": "Mystery Saving",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gemporia.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "WEEKEND20",
+      "description": "Save up to 20% Off",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gemporia.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "BOX20",
+      "description": "Get 20% off the Boxing Day Sale with Gemporia Coupon",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gemporia.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "EVENING",
+      "description": "30% off Nearly Everything at Gemporia",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gemporia.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "BF30",
+      "description": "Save 30% with the Gemporia Promo Code This Black Friday",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gemporia.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "EARLYBIRD",
+      "description": "Save 20% off on Christmas Stocking Fillers",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gemporia.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "EXTRA10",
+      "description": "Enjoy 10% off Sale with a Gemporia Coupon",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gemporia.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
     }
   ]
 }

@@ -12,11 +12,12 @@
       "expiry": null,
       "source": "codes-co-uk",
       "sources": [
-        "codes-co-uk"
+        "codes-co-uk",
+        "latestdeals"
       ],
       "url": "https://www.codes.co.uk/giftsdirect",
       "addedAt": "2026-12-16T16:43:01.501Z",
-      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -24,7 +25,93 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-19T10:19:36Z",
-      "listedAt": "2027-01-01T14:27:27.153Z"
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "SAVE10",
+      "description": "Enjoy a 10% Discount on Your next Purchase £80+",
+      "type": "fixed",
+      "value": 80,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/giftsdirect.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "VIP10",
+      "description": "10% off All Items Sitewide at Gifts Direct",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/giftsdirect.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-14T19:26:57.470Z",
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "CYBTEN",
+      "description": "10% off Orders over £79",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": 79,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/giftsdirect.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "TENOFF",
+      "description": "Extra Saving off £79+ Spend",
+      "type": "fixed",
+      "value": 79,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/giftsdirect.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
     }
   ]
 }

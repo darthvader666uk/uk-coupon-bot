@@ -335,11 +335,12 @@
       "source": "hukd",
       "sources": [
         "hukd",
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://www.hotukdeals.com/vouchers/gray-nicolls.co.uk",
       "addedAt": "2026-11-29T14:59:08.832Z",
-      "lastSeen": "2026-12-30T13:36:01.530Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -347,7 +348,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-27T08:39:57.709Z",
-      "listedAt": "2026-12-30T13:36:01.530Z"
+      "listedAt": "2027-01-02T01:40:28.390Z"
     },
     {
       "code": "WELCOME10",
@@ -393,6 +394,48 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "GOLDEN",
+      "description": "Mystery Discount on Purchase",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gray-nicolls.co.uk",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "HBKQTJL7GQ",
+      "description": "Extra 20% off Orders at Gray-Nicolls",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/gray-nicolls.co.uk",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
     }
   ]
 }

@@ -23,6 +23,111 @@
         "lastTested": null
       },
       "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "XMAS20",
+      "description": "Enjoy 15% Off",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/golfgarb.co.uk",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "EVERYTHING20",
+      "description": "20% off EVERYTHING When You Spend over £40",
+      "type": "percentage",
+      "value": 20,
+      "minSpend": 40,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/golfgarb.co.uk",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "HAPPY20",
+      "description": "0% off Orders over £200",
+      "type": "percentage",
+      "value": 0,
+      "minSpend": 200,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/golfgarb.co.uk",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "HAPPY15",
+      "description": "15% off Orders over £50",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": 50,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/golfgarb.co.uk",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "10WELCOME",
+      "description": "£10.00 off at Golf Garb on Qualifying Orders",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/golfgarb.co.uk",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
     }
   ]
 }

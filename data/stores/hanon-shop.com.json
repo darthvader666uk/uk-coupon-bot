@@ -1,0 +1,49 @@
+{
+  "domain": "hanon-shop.com",
+  "name": "Hanon",
+  "category": "general",
+  "codes": [
+    {
+      "code": "FREESHIP100",
+      "description": "Free Shipping on Orders over £100 at Hanon",
+      "type": "fixed",
+      "value": 100,
+      "minSpend": 100,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/hanon-shop.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "EXTRA30",
+      "description": "30% off HANON Brand on Two or More Items at Hanon",
+      "type": "percentage",
+      "value": 30,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/hanon-shop.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    }
+  ]
+}

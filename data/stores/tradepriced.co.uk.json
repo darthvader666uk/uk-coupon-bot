@@ -1,0 +1,28 @@
+{
+  "domain": "tradepriced.co.uk",
+  "name": "Trade Priced",
+  "category": "general",
+  "codes": [
+    {
+      "code": "5OFF",
+      "description": "5% Off Using Trade Priced Promo Code",
+      "type": "percentage",
+      "value": 5,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/tradepriced-co-uk",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    }
+  ]
+}

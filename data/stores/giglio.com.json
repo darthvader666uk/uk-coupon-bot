@@ -126,7 +126,7 @@
     },
     {
       "code": "FINAL20",
-      "description": "20% off",
+      "description": "Extra 20% off Sale",
       "type": "percentage",
       "value": 20,
       "minSpend": null,
@@ -136,11 +136,12 @@
         "knoji",
         "caramel",
         "coupert",
-        "savoo"
+        "savoo",
+        "latestdeals"
       ],
       "url": "https://giglio.knoji.com/",
       "addedAt": "2026-09-15T10:50:48.606Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -148,7 +149,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-15T00:00:00Z",
-      "listedAt": null
+      "listedAt": "2027-01-02T01:40:28.390Z"
     },
     {
       "code": "FINAL15",
@@ -634,17 +635,18 @@
       "sources": [
         "caramel",
         "savoo",
-        "knoji"
+        "knoji",
+        "latestdeals"
       ],
       "url": "https://grabcaramel.com/coupons/giglio.com",
       "addedAt": "2026-11-12T10:55:05.747Z",
-      "lastSeen": "2026-12-28T15:17:09.279Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null,
+      "listedAt": "2027-01-02T01:40:28.390Z",
       "verified": false
     },
     {
@@ -947,6 +949,27 @@
         "lastTested": null
       },
       "listedAt": null
+    },
+    {
+      "code": "FINAL25",
+      "description": "Giglio.com 25% Extra Discount Code",
+      "type": "unknown",
+      "value": null,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/giglio.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
     }
   ]
 }

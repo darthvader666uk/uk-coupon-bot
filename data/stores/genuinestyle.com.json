@@ -100,11 +100,12 @@
       "expiry": "2027-01-21T23:59:59.000Z",
       "source": "codes-co-uk",
       "sources": [
-        "codes-co-uk"
+        "codes-co-uk",
+        "latestdeals"
       ],
       "url": "https://www.codes.co.uk/genuine-style",
       "addedAt": "2026-12-16T16:43:01.501Z",
-      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -112,7 +113,70 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-11-19T07:59:00Z",
-      "listedAt": "2027-01-01T14:27:27.153Z"
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "OUTLET15",
+      "description": "Extra 15% off Outlet Styles",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/genuinestyle.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "BOLLE15",
+      "description": "15% off Any Bolle Sunglasses",
+      "type": "percentage",
+      "value": 15,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/genuinestyle.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "RAYBAN10",
+      "description": "10% off Any Ray-Ban Frame",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/genuinestyle.com",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
     }
   ]
 }

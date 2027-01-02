@@ -1,0 +1,51 @@
+{
+  "domain": "greenplanetbeauty.co.uk",
+  "name": "Green Planet Beauty",
+  "category": "general",
+  "codes": [
+    {
+      "code": "BD25",
+      "description": "25% off Any Order over £30",
+      "type": "percentage",
+      "value": 25,
+      "minSpend": 30,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/greenplanetbeauty.co.uk",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    },
+    {
+      "code": "BOO10",
+      "description": "£10 off Storewide Orders over £30 at Green Planet Beauty",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": 30,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/greenplanetbeauty.co.uk",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-15T00:24:13.419Z",
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    }
+  ]
+}

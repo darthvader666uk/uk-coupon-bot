@@ -1,0 +1,28 @@
+{
+  "domain": "grafuk.co.uk",
+  "name": "GRAF UK",
+  "category": "general",
+  "codes": [
+    {
+      "code": "SUBSCRIBER10",
+      "description": "Extra 10% off Sale",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/grafuk.co.uk",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
+    }
+  ]
+}

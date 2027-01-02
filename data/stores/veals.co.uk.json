@@ -45,7 +45,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-30T16:07:37.517Z"
+      "listedAt": null
     },
     {
       "code": "CM10",
@@ -60,13 +60,13 @@
       ],
       "url": "https://www.coupert.com/store/veals.co.uk",
       "addedAt": "2026-12-13T20:41:39.017Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2027-01-02T01:40:28.390Z"
     },
     {
       "code": "SHIP24",
@@ -82,13 +82,13 @@
       ],
       "url": "https://www.coupert.com/store/veals.co.uk",
       "addedAt": "2026-12-13T20:41:39.017Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2027-01-02T01:40:28.390Z"
     },
     {
       "code": "GEM10",
@@ -103,13 +103,13 @@
       ],
       "url": "https://www.coupert.com/store/veals.co.uk",
       "addedAt": "2026-12-13T20:41:39.017Z",
-      "lastSeen": "2026-12-30T16:07:37.517Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-30T16:07:37.517Z"
+      "listedAt": "2027-01-02T01:40:28.390Z"
     },
     {
       "code": "SAVE20",
@@ -131,7 +131,7 @@
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-30T16:07:37.517Z"
+      "listedAt": "2026-12-25T00:37:53.308Z"
     },
     {
       "code": "SPOOL20",
@@ -147,13 +147,13 @@
       ],
       "url": "https://www.coupert.com/store/veals.co.uk",
       "addedAt": "2026-12-20T11:29:31.180Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2027-01-02T01:40:28.390Z"
     },
     {
       "code": "XMAS10",
@@ -259,6 +259,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-25T00:37:53.308Z"
+    },
+    {
+      "code": "NYS10",
+      "description": "10% Off with Veals Mail Order Promo Code",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "coupert",
+      "sources": [
+        "coupert"
+      ],
+      "url": "https://uk.coupert.com/promo-code/veals-mail-order",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
     }
   ]
 }

@@ -202,17 +202,20 @@
       "source": "caramel",
       "sources": [
         "caramel",
-        "codes-co-uk"
+        "codes-co-uk",
+        "latestdeals"
       ],
       "url": "https://grabcaramel.com/coupons/golfgeardirect.co.uk",
       "addedAt": "2026-09-16T20:47:49.537Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": null
+      "listedAt": "2027-01-02T01:40:28.390Z",
+      "verified": true,
+      "lastWorkedAt": "2026-12-15T17:20:03.833Z"
     },
     {
       "code": "SAVE20",
@@ -311,18 +314,20 @@
       "sources": [
         "knoji",
         "caramel",
-        "codes-co-uk"
+        "codes-co-uk",
+        "latestdeals"
       ],
       "url": "https://golfgeardirect.knoji.com/",
       "addedAt": "2026-11-23T16:49:22.916Z",
-      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
       "verified": true,
-      "listedAt": "2027-01-01T14:27:27.153Z"
+      "listedAt": "2027-01-02T01:40:28.390Z",
+      "lastWorkedAt": "2026-12-15T17:20:35.579Z"
     },
     {
       "code": "EXTRA5",
@@ -424,17 +429,20 @@
       "expiry": "2027-01-28T23:59:59.000Z",
       "source": "codes-co-uk",
       "sources": [
-        "codes-co-uk"
+        "codes-co-uk",
+        "latestdeals"
       ],
       "url": "https://www.codes.co.uk/golf-gear-direct",
       "addedAt": "2027-01-01T14:27:27.153Z",
-      "lastSeen": "2027-01-01T14:27:27.153Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
       "testResults": {
         "total": 0,
         "worked": 0,
         "lastTested": null
       },
-      "listedAt": "2027-01-01T14:27:27.153Z"
+      "listedAt": "2027-01-02T01:40:28.390Z",
+      "verified": true,
+      "lastWorkedAt": "2026-11-23T05:50:53.408Z"
     },
     {
       "code": "ACTIVATED",
@@ -456,6 +464,29 @@
         "lastTested": null
       },
       "listedAt": "2027-01-01T14:27:27.153Z"
+    },
+    {
+      "code": "GGDR10",
+      "description": "£10 off Orders at Golf Gear Direct",
+      "type": "fixed",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/golfgeardirect.co.uk",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "verified": true,
+      "lastWorkedAt": "2026-12-15T17:18:46.665Z",
+      "listedAt": "2027-01-02T01:40:28.390Z"
     }
   ]
 }

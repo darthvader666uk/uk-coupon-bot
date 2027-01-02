@@ -337,11 +337,12 @@
       "source": "coupert",
       "sources": [
         "coupert",
-        "wethrift"
+        "wethrift",
+        "latestdeals"
       ],
       "url": "https://www.coupert.com/store/greyhaze.co.uk",
       "addedAt": "2026-12-26T12:24:25.363Z",
-      "lastSeen": "2026-12-31T13:57:32.379Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
       "testResults": {
         "total": 0,
         "worked": 0,
@@ -349,7 +350,7 @@
       },
       "verified": true,
       "lastWorkedAt": "2026-12-31T00:00:00Z",
-      "listedAt": "2026-12-31T13:57:32.379Z"
+      "listedAt": "2027-01-02T01:40:28.390Z"
     },
     {
       "code": "WEEKENDI0O",
@@ -434,6 +435,27 @@
         "lastTested": null
       },
       "listedAt": "2026-12-31T13:57:32.379Z"
+    },
+    {
+      "code": "HAZEHELLO10",
+      "description": "Save 10% off Purchase",
+      "type": "percentage",
+      "value": 10,
+      "minSpend": null,
+      "expiry": null,
+      "source": "latestdeals",
+      "sources": [
+        "latestdeals"
+      ],
+      "url": "https://www.latestdeals.co.uk/retailers/greyhaze.co.uk",
+      "addedAt": "2027-01-02T01:40:28.390Z",
+      "lastSeen": "2027-01-02T01:40:28.390Z",
+      "testResults": {
+        "total": 0,
+        "worked": 0,
+        "lastTested": null
+      },
+      "listedAt": "2027-01-02T01:40:28.390Z"
     }
   ]
 }
